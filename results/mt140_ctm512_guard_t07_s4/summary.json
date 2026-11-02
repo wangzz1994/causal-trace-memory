@@ -1,0 +1,3130 @@
+{
+  "temperature": 0.7,
+  "seed": 4,
+  "env": "alfworld",
+  "sw_prompt": null,
+  "sw_action_align": false,
+  "memory": "ctm",
+  "model": "/workspace/models/Qwen2.5-7B-Instruct",
+  "show_admissible": false,
+  "episodes": [
+    {
+      "idx": 0,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514/game.tw-pddl",
+      "won": true,
+      "n_steps": 13,
+      "elapsed": 12.063508033752441,
+      "total_prompt_tokens": 20716,
+      "max_prompt_tokens": 1830,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 13
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 1,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-AlarmClock-None-DeskLamp-323/trial_T20190909_044715_250790/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 123.87748670578003,
+      "total_prompt_tokens": 184407,
+      "max_prompt_tokens": 2154,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 2,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-CounterTop-8/trial_T20190909_105559_983897/game.tw-pddl",
+      "won": true,
+      "n_steps": 55,
+      "elapsed": 72.46140909194946,
+      "total_prompt_tokens": 130985,
+      "max_prompt_tokens": 2506,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 25
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 3,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060234_011675/game.tw-pddl",
+      "won": true,
+      "n_steps": 12,
+      "elapsed": 12.19830846786499,
+      "total_prompt_tokens": 23805,
+      "max_prompt_tokens": 2254,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 4,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_044933_815840/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 99.00450420379639,
+      "total_prompt_tokens": 211818,
+      "max_prompt_tokens": 2464,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 5,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855/game.tw-pddl",
+      "won": true,
+      "n_steps": 13,
+      "elapsed": 15.152013063430786,
+      "total_prompt_tokens": 25267,
+      "max_prompt_tokens": 2162,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 13
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 6,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139/game.tw-pddl",
+      "won": true,
+      "n_steps": 7,
+      "elapsed": 5.959934711456299,
+      "total_prompt_tokens": 10846,
+      "max_prompt_tokens": 1702,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 7
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 7,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274/game.tw-pddl",
+      "won": true,
+      "n_steps": 16,
+      "elapsed": 14.763326168060303,
+      "total_prompt_tokens": 30790,
+      "max_prompt_tokens": 2219,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 16
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 8,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301/game.tw-pddl",
+      "won": true,
+      "n_steps": 9,
+      "elapsed": 11.496699333190918,
+      "total_prompt_tokens": 20692,
+      "max_prompt_tokens": 2641,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 9
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 9,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848/game.tw-pddl",
+      "won": true,
+      "n_steps": 15,
+      "elapsed": 16.542927980422974,
+      "total_prompt_tokens": 31259,
+      "max_prompt_tokens": 2246,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 10,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289/game.tw-pddl",
+      "won": true,
+      "n_steps": 12,
+      "elapsed": 14.349942922592163,
+      "total_prompt_tokens": 27447,
+      "max_prompt_tokens": 2476,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 11,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "won": true,
+      "n_steps": 47,
+      "elapsed": 49.887696743011475,
+      "total_prompt_tokens": 96975,
+      "max_prompt_tokens": 2171,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 17
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 12,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329/game.tw-pddl",
+      "won": true,
+      "n_steps": 9,
+      "elapsed": 9.264635562896729,
+      "total_prompt_tokens": 14483,
+      "max_prompt_tokens": 1784,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 9
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 13,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704/game.tw-pddl",
+      "won": true,
+      "n_steps": 6,
+      "elapsed": 7.467020273208618,
+      "total_prompt_tokens": 10490,
+      "max_prompt_tokens": 1844,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 6
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 14,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-Drawer-2/trial_T20190908_121728_511866/game.tw-pddl",
+      "won": true,
+      "n_steps": 12,
+      "elapsed": 14.295420169830322,
+      "total_prompt_tokens": 26671,
+      "max_prompt_tokens": 2407,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 15,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026/game.tw-pddl",
+      "won": true,
+      "n_steps": 11,
+      "elapsed": 12.294371366500854,
+      "total_prompt_tokens": 22695,
+      "max_prompt_tokens": 2260,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 16,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489/game.tw-pddl",
+      "won": true,
+      "n_steps": 19,
+      "elapsed": 21.54235863685608,
+      "total_prompt_tokens": 44111,
+      "max_prompt_tokens": 2508,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 19
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 17,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 93.20860147476196,
+      "total_prompt_tokens": 185801,
+      "max_prompt_tokens": 2174,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 18,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Box-None-Dresser-224/trial_T20190907_164104_229696/game.tw-pddl",
+      "won": true,
+      "n_steps": 17,
+      "elapsed": 16.25135087966919,
+      "total_prompt_tokens": 29505,
+      "max_prompt_tokens": 2021,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 17
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 19,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-Box-None-DeskLamp-205/trial_T20190907_074425_330493/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 84.24739646911621,
+      "total_prompt_tokens": 180305,
+      "max_prompt_tokens": 2139,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 20,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776/game.tw-pddl",
+      "won": true,
+      "n_steps": 78,
+      "elapsed": 112.98666286468506,
+      "total_prompt_tokens": 190957,
+      "max_prompt_tokens": 2593,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 21,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733/game.tw-pddl",
+      "won": true,
+      "n_steps": 11,
+      "elapsed": 12.330152750015259,
+      "total_prompt_tokens": 20672,
+      "max_prompt_tokens": 2097,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 22,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817/game.tw-pddl",
+      "won": true,
+      "n_steps": 49,
+      "elapsed": 61.95768761634827,
+      "total_prompt_tokens": 118702,
+      "max_prompt_tokens": 2543,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 19
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 23,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627/game.tw-pddl",
+      "won": true,
+      "n_steps": 80,
+      "elapsed": 90.89708304405212,
+      "total_prompt_tokens": 171387,
+      "max_prompt_tokens": 2222,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 20
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 24,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973/game.tw-pddl",
+      "won": true,
+      "n_steps": 46,
+      "elapsed": 51.75588941574097,
+      "total_prompt_tokens": 79888,
+      "max_prompt_tokens": 1895,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 16
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 25,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-302/trial_T20190907_154618_526741/game.tw-pddl",
+      "won": true,
+      "n_steps": 18,
+      "elapsed": 18.09490156173706,
+      "total_prompt_tokens": 34301,
+      "max_prompt_tokens": 2123,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 26,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-Drawer-8/trial_T20190909_124425_112757/game.tw-pddl",
+      "won": true,
+      "n_steps": 40,
+      "elapsed": 51.3601131439209,
+      "total_prompt_tokens": 95561,
+      "max_prompt_tokens": 2527,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 27,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-26/trial_T20190909_062333_424779/game.tw-pddl",
+      "won": true,
+      "n_steps": 10,
+      "elapsed": 10.328356266021729,
+      "total_prompt_tokens": 19345,
+      "max_prompt_tokens": 2099,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 28,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874/game.tw-pddl",
+      "won": true,
+      "n_steps": 22,
+      "elapsed": 21.607823371887207,
+      "total_prompt_tokens": 49260,
+      "max_prompt_tokens": 2486,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 22
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 29,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-CD-None-Drawer-304/trial_T20190907_230232_832893/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 105.06181001663208,
+      "total_prompt_tokens": 182480,
+      "max_prompt_tokens": 2164,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 30,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "won": true,
+      "n_steps": 16,
+      "elapsed": 16.667080640792847,
+      "total_prompt_tokens": 26478,
+      "max_prompt_tokens": 1918,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 16
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 31,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-314/trial_T20190907_114323_767231/game.tw-pddl",
+      "won": true,
+      "n_steps": 17,
+      "elapsed": 15.002886295318604,
+      "total_prompt_tokens": 32506,
+      "max_prompt_tokens": 2104,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 17
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 32,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Cloth-None-Cabinet-405/trial_T20190907_080903_889497/game.tw-pddl",
+      "won": true,
+      "n_steps": 21,
+      "elapsed": 21.68934655189514,
+      "total_prompt_tokens": 44918,
+      "max_prompt_tokens": 2344,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 21
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 33,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "won": true,
+      "n_steps": 38,
+      "elapsed": 41.81818723678589,
+      "total_prompt_tokens": 80480,
+      "max_prompt_tokens": 2314,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 8
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 34,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949/game.tw-pddl",
+      "won": true,
+      "n_steps": 10,
+      "elapsed": 11.610311508178711,
+      "total_prompt_tokens": 21683,
+      "max_prompt_tokens": 2300,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 35,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715/game.tw-pddl",
+      "won": true,
+      "n_steps": 18,
+      "elapsed": 18.560506582260132,
+      "total_prompt_tokens": 35635,
+      "max_prompt_tokens": 2161,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 36,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-429/trial_T20190908_052232_887934/game.tw-pddl",
+      "won": true,
+      "n_steps": 6,
+      "elapsed": 5.766785621643066,
+      "total_prompt_tokens": 8932,
+      "max_prompt_tokens": 1596,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 6
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 37,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "won": true,
+      "n_steps": 75,
+      "elapsed": 69.18882036209106,
+      "total_prompt_tokens": 147898,
+      "max_prompt_tokens": 2122,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 38,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653/game.tw-pddl",
+      "won": true,
+      "n_steps": 17,
+      "elapsed": 18.787628412246704,
+      "total_prompt_tokens": 37165,
+      "max_prompt_tokens": 2397,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 17
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 39,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432/game.tw-pddl",
+      "won": true,
+      "n_steps": 38,
+      "elapsed": 50.06203031539917,
+      "total_prompt_tokens": 82212,
+      "max_prompt_tokens": 2331,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 8
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 40,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192817_654400/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 112.95564699172974,
+      "total_prompt_tokens": 219837,
+      "max_prompt_tokens": 2556,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 41,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240/game.tw-pddl",
+      "won": true,
+      "n_steps": 74,
+      "elapsed": 77.5665693283081,
+      "total_prompt_tokens": 156166,
+      "max_prompt_tokens": 2215,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 42,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-CellPhone-None-ArmChair-318/trial_T20190909_120047_968274/game.tw-pddl",
+      "won": true,
+      "n_steps": 17,
+      "elapsed": 14.880141973495483,
+      "total_prompt_tokens": 28769,
+      "max_prompt_tokens": 1953,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 17
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 43,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "won": true,
+      "n_steps": 38,
+      "elapsed": 33.58508110046387,
+      "total_prompt_tokens": 75441,
+      "max_prompt_tokens": 2152,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 8
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 44,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 102.5291543006897,
+      "total_prompt_tokens": 202677,
+      "max_prompt_tokens": 2372,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 45,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 93.92915797233582,
+      "total_prompt_tokens": 188729,
+      "max_prompt_tokens": 2202,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 46,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997/game.tw-pddl",
+      "won": true,
+      "n_steps": 8,
+      "elapsed": 7.86034631729126,
+      "total_prompt_tokens": 16109,
+      "max_prompt_tokens": 2195,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 8
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 47,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737/game.tw-pddl",
+      "won": true,
+      "n_steps": 18,
+      "elapsed": 20.814642667770386,
+      "total_prompt_tokens": 37093,
+      "max_prompt_tokens": 2288,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 48,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528/game.tw-pddl",
+      "won": true,
+      "n_steps": 17,
+      "elapsed": 14.79471731185913,
+      "total_prompt_tokens": 28307,
+      "max_prompt_tokens": 1911,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 17
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 49,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-Laptop-None-DeskLamp-328/trial_T20190908_201550_622420/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 92.00924944877625,
+      "total_prompt_tokens": 175660,
+      "max_prompt_tokens": 2135,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 50,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068/game.tw-pddl",
+      "won": true,
+      "n_steps": 27,
+      "elapsed": 28.41601538658142,
+      "total_prompt_tokens": 60086,
+      "max_prompt_tokens": 2373,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 27
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 51,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070946_578973/game.tw-pddl",
+      "won": true,
+      "n_steps": 39,
+      "elapsed": 45.02342414855957,
+      "total_prompt_tokens": 84314,
+      "max_prompt_tokens": 2304,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 9
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 52,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234112_645480/game.tw-pddl",
+      "won": true,
+      "n_steps": 71,
+      "elapsed": 86.12926816940308,
+      "total_prompt_tokens": 171773,
+      "max_prompt_tokens": 2575,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 53,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 101.09855008125305,
+      "total_prompt_tokens": 199505,
+      "max_prompt_tokens": 2317,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 54,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-CreditCard-None-ArmChair-201/trial_T20190908_124340_258012/game.tw-pddl",
+      "won": true,
+      "n_steps": 49,
+      "elapsed": 63.64878606796265,
+      "total_prompt_tokens": 86099,
+      "max_prompt_tokens": 1929,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 19
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 55,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-Pillow-None-DeskLamp-302/trial_T20190909_150916_682139/game.tw-pddl",
+      "won": true,
+      "n_steps": 9,
+      "elapsed": 9.619323253631592,
+      "total_prompt_tokens": 16561,
+      "max_prompt_tokens": 2040,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 9
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 56,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295/game.tw-pddl",
+      "won": true,
+      "n_steps": 10,
+      "elapsed": 12.504981517791748,
+      "total_prompt_tokens": 22192,
+      "max_prompt_tokens": 2355,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 57,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Plate-None-DiningTable-28/trial_T20190908_001247_096796/game.tw-pddl",
+      "won": true,
+      "n_steps": 9,
+      "elapsed": 10.266363143920898,
+      "total_prompt_tokens": 17027,
+      "max_prompt_tokens": 2071,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 9
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 58,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "won": true,
+      "n_steps": 44,
+      "elapsed": 53.51432991027832,
+      "total_prompt_tokens": 102408,
+      "max_prompt_tokens": 2484,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 59,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 96.37346148490906,
+      "total_prompt_tokens": 197454,
+      "max_prompt_tokens": 2267,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 60,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-CreditCard-None-Drawer-227/trial_T20190909_010644_297017/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 100.27789211273193,
+      "total_prompt_tokens": 169812,
+      "max_prompt_tokens": 2015,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 61,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-Pillow-None-DeskLamp-323/trial_T20190908_053153_077977/game.tw-pddl",
+      "won": true,
+      "n_steps": 8,
+      "elapsed": 9.283815860748291,
+      "total_prompt_tokens": 14621,
+      "max_prompt_tokens": 2060,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 8
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 62,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Fork-None-Drawer-8/trial_T20190908_132152_999725/game.tw-pddl",
+      "won": true,
+      "n_steps": 14,
+      "elapsed": 16.822892427444458,
+      "total_prompt_tokens": 32059,
+      "max_prompt_tokens": 2483,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 63,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "won": true,
+      "n_steps": 15,
+      "elapsed": 15.283712148666382,
+      "total_prompt_tokens": 30311,
+      "max_prompt_tokens": 2246,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 64,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605/game.tw-pddl",
+      "won": true,
+      "n_steps": 48,
+      "elapsed": 63.1067955493927,
+      "total_prompt_tokens": 110982,
+      "max_prompt_tokens": 2434,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 65,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 95.15563035011292,
+      "total_prompt_tokens": 190016,
+      "max_prompt_tokens": 2255,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 66,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Egg-None-Microwave-4/trial_T20190906_234406_356490/game.tw-pddl",
+      "won": true,
+      "n_steps": 12,
+      "elapsed": 10.925654172897339,
+      "total_prompt_tokens": 20163,
+      "max_prompt_tokens": 1886,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 67,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-Statue-None-DeskLamp-216/trial_T20190909_193045_208933/game.tw-pddl",
+      "won": true,
+      "n_steps": 43,
+      "elapsed": 39.264697551727295,
+      "total_prompt_tokens": 83791,
+      "max_prompt_tokens": 2108,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 13
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 68,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747/game.tw-pddl",
+      "won": true,
+      "n_steps": 10,
+      "elapsed": 12.804862976074219,
+      "total_prompt_tokens": 21441,
+      "max_prompt_tokens": 2455,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 69,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-12/trial_T20190908_014451_271080/game.tw-pddl",
+      "won": true,
+      "n_steps": 16,
+      "elapsed": 16.466071128845215,
+      "total_prompt_tokens": 33014,
+      "max_prompt_tokens": 2275,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 16
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 70,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366/game.tw-pddl",
+      "won": true,
+      "n_steps": 7,
+      "elapsed": 10.393671035766602,
+      "total_prompt_tokens": 16101,
+      "max_prompt_tokens": 2422,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 7
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 71,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 102.10530495643616,
+      "total_prompt_tokens": 190230,
+      "max_prompt_tokens": 2192,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 72,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Knife-None-SideTable-3/trial_T20190918_184236_557252/game.tw-pddl",
+      "won": true,
+      "n_steps": 15,
+      "elapsed": 14.119585275650024,
+      "total_prompt_tokens": 25500,
+      "max_prompt_tokens": 2057,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 73,
+      "task_type": "look_at_obj_in_light",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150418_457594/game.tw-pddl",
+      "won": true,
+      "n_steps": 9,
+      "elapsed": 10.220906734466553,
+      "total_prompt_tokens": 16506,
+      "max_prompt_tokens": 2056,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 9
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 74,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603/game.tw-pddl",
+      "won": true,
+      "n_steps": 14,
+      "elapsed": 17.547168016433716,
+      "total_prompt_tokens": 31794,
+      "max_prompt_tokens": 2489,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 75,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086/game.tw-pddl",
+      "won": true,
+      "n_steps": 23,
+      "elapsed": 26.715456247329712,
+      "total_prompt_tokens": 51000,
+      "max_prompt_tokens": 2433,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 23
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 76,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 102.65307116508484,
+      "total_prompt_tokens": 217869,
+      "max_prompt_tokens": 2541,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 77,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023/game.tw-pddl",
+      "won": true,
+      "n_steps": 14,
+      "elapsed": 17.04798412322998,
+      "total_prompt_tokens": 27384,
+      "max_prompt_tokens": 2144,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 78,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Mug-None-Dresser-311/trial_T20190909_152837_739016/game.tw-pddl",
+      "won": true,
+      "n_steps": 11,
+      "elapsed": 9.753660440444946,
+      "total_prompt_tokens": 17400,
+      "max_prompt_tokens": 1794,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 79,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 122.87834286689758,
+      "total_prompt_tokens": 220051,
+      "max_prompt_tokens": 2651,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 80,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020200_054379/game.tw-pddl",
+      "won": true,
+      "n_steps": 20,
+      "elapsed": 19.547839641571045,
+      "total_prompt_tokens": 40019,
+      "max_prompt_tokens": 2217,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 20
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 81,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181023_216915/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 108.39352560043335,
+      "total_prompt_tokens": 214386,
+      "max_prompt_tokens": 2560,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 82,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880/game.tw-pddl",
+      "won": true,
+      "n_steps": 13,
+      "elapsed": 15.310256004333496,
+      "total_prompt_tokens": 25161,
+      "max_prompt_tokens": 2137,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 13
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 83,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032318_169393/game.tw-pddl",
+      "won": true,
+      "n_steps": 6,
+      "elapsed": 6.014347553253174,
+      "total_prompt_tokens": 9035,
+      "max_prompt_tokens": 1642,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 6
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 84,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-27/trial_T20190911_131350_027076/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 116.70232844352722,
+      "total_prompt_tokens": 209950,
+      "max_prompt_tokens": 2478,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 85,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350/game.tw-pddl",
+      "won": true,
+      "n_steps": 27,
+      "elapsed": 28.254639387130737,
+      "total_prompt_tokens": 55128,
+      "max_prompt_tokens": 2212,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 27
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 86,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pan-None-StoveBurner-23/trial_T20190906_215856_374127/game.tw-pddl",
+      "won": true,
+      "n_steps": 7,
+      "elapsed": 8.853585243225098,
+      "total_prompt_tokens": 14337,
+      "max_prompt_tokens": 2154,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 7
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 87,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888/game.tw-pddl",
+      "won": true,
+      "n_steps": 41,
+      "elapsed": 54.94881343841553,
+      "total_prompt_tokens": 92481,
+      "max_prompt_tokens": 2430,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 88,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147/game.tw-pddl",
+      "won": true,
+      "n_steps": 40,
+      "elapsed": 43.853354930877686,
+      "total_prompt_tokens": 70579,
+      "max_prompt_tokens": 1901,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 89,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-4/trial_T20190909_164840_568811/game.tw-pddl",
+      "won": true,
+      "n_steps": 12,
+      "elapsed": 13.49977707862854,
+      "total_prompt_tokens": 25911,
+      "max_prompt_tokens": 2465,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 90,
+      "task_type": "pick_heat_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Tomato-None-Fridge-24/trial_T20190908_033721_967359/game.tw-pddl",
+      "won": true,
+      "n_steps": 21,
+      "elapsed": 21.268556594848633,
+      "total_prompt_tokens": 44593,
+      "max_prompt_tokens": 2358,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 21
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 91,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Plate-None-Cabinet-27/trial_T20190906_173120_350651/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 96.18345475196838,
+      "total_prompt_tokens": 213949,
+      "max_prompt_tokens": 2507,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 92,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 106.7626383304596,
+      "total_prompt_tokens": 190153,
+      "max_prompt_tokens": 2186,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 93,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Newspaper-None-Sofa-224/trial_T20190909_111324_949106/game.tw-pddl",
+      "won": true,
+      "n_steps": 21,
+      "elapsed": 21.239831686019897,
+      "total_prompt_tokens": 37477,
+      "max_prompt_tokens": 2013,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 21
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 94,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Lettuce-None-CounterTop-16/trial_T20190909_051630_092360/game.tw-pddl",
+      "won": true,
+      "n_steps": 12,
+      "elapsed": 15.16434907913208,
+      "total_prompt_tokens": 27962,
+      "max_prompt_tokens": 2601,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 95,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Plate-None-Cabinet-7/trial_T20190907_231206_512424/game.tw-pddl",
+      "won": true,
+      "n_steps": 10,
+      "elapsed": 11.744088649749756,
+      "total_prompt_tokens": 21853,
+      "max_prompt_tokens": 2337,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 96,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264/game.tw-pddl",
+      "won": true,
+      "n_steps": 21,
+      "elapsed": 23.960825443267822,
+      "total_prompt_tokens": 41119,
+      "max_prompt_tokens": 2150,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 21
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 97,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334/game.tw-pddl",
+      "won": true,
+      "n_steps": 7,
+      "elapsed": 6.898299217224121,
+      "total_prompt_tokens": 10541,
+      "max_prompt_tokens": 1702,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 7
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 98,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Lettuce-None-Fridge-19/trial_T20190908_100138_446072/game.tw-pddl",
+      "won": true,
+      "n_steps": 67,
+      "elapsed": 83.97322034835815,
+      "total_prompt_tokens": 162072,
+      "max_prompt_tokens": 2547,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 7
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 99,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Plate-None-CounterTop-1/trial_T20190906_205324_559361/game.tw-pddl",
+      "won": true,
+      "n_steps": 15,
+      "elapsed": 16.768577575683594,
+      "total_prompt_tokens": 34380,
+      "max_prompt_tokens": 2493,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 100,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "won": true,
+      "n_steps": 44,
+      "elapsed": 49.210527658462524,
+      "total_prompt_tokens": 91513,
+      "max_prompt_tokens": 2202,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 101,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Pencil-None-Dresser-330/trial_T20190909_071128_012892/game.tw-pddl",
+      "won": true,
+      "n_steps": 18,
+      "elapsed": 15.747257232666016,
+      "total_prompt_tokens": 30519,
+      "max_prompt_tokens": 1955,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 102,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-26/trial_T20190907_233056_022802/game.tw-pddl",
+      "won": true,
+      "n_steps": 75,
+      "elapsed": 95.13896369934082,
+      "total_prompt_tokens": 175215,
+      "max_prompt_tokens": 2447,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 103,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 101.37066793441772,
+      "total_prompt_tokens": 205893,
+      "max_prompt_tokens": 2427,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 104,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544/game.tw-pddl",
+      "won": true,
+      "n_steps": 15,
+      "elapsed": 18.157353162765503,
+      "total_prompt_tokens": 29040,
+      "max_prompt_tokens": 2128,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 105,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-RemoteControl-None-ArmChair-230/trial_T20190909_021000_274398/game.tw-pddl",
+      "won": true,
+      "n_steps": 7,
+      "elapsed": 7.213312149047852,
+      "total_prompt_tokens": 10794,
+      "max_prompt_tokens": 1655,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 7
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 106,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212725_836398/game.tw-pddl",
+      "won": true,
+      "n_steps": 15,
+      "elapsed": 18.10110855102539,
+      "total_prompt_tokens": 33662,
+      "max_prompt_tokens": 2529,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 107,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063754_216554/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 103.91707754135132,
+      "total_prompt_tokens": 218996,
+      "max_prompt_tokens": 2507,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 108,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962/game.tw-pddl",
+      "won": true,
+      "n_steps": 44,
+      "elapsed": 46.57550668716431,
+      "total_prompt_tokens": 91389,
+      "max_prompt_tokens": 2208,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 109,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-RemoteControl-None-Sofa-207/trial_T20190909_153609_373481/game.tw-pddl",
+      "won": true,
+      "n_steps": 7,
+      "elapsed": 7.467747211456299,
+      "total_prompt_tokens": 11005,
+      "max_prompt_tokens": 1692,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 7
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 110,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112854_740612/game.tw-pddl",
+      "won": true,
+      "n_steps": 13,
+      "elapsed": 14.913484573364258,
+      "total_prompt_tokens": 29546,
+      "max_prompt_tokens": 2477,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 13
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 111,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063844_274181/game.tw-pddl",
+      "won": true,
+      "n_steps": 22,
+      "elapsed": 24.00744342803955,
+      "total_prompt_tokens": 50813,
+      "max_prompt_tokens": 2492,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 22
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 112,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099/game.tw-pddl",
+      "won": true,
+      "n_steps": 48,
+      "elapsed": 59.798579692840576,
+      "total_prompt_tokens": 102175,
+      "max_prompt_tokens": 2218,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 113,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-SoapBar-None-Cart-401/trial_T20190907_054906_608944/game.tw-pddl",
+      "won": true,
+      "n_steps": 10,
+      "elapsed": 10.11556100845337,
+      "total_prompt_tokens": 15897,
+      "max_prompt_tokens": 1779,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 114,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-SoapBar-None-Cabinet-402/trial_T20190908_055221_984342/game.tw-pddl",
+      "won": true,
+      "n_steps": 72,
+      "elapsed": 84.72197079658508,
+      "total_prompt_tokens": 162252,
+      "max_prompt_tokens": 2366,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 115,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "won": true,
+      "n_steps": 11,
+      "elapsed": 12.303693056106567,
+      "total_prompt_tokens": 24591,
+      "max_prompt_tokens": 2448,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 116,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780/game.tw-pddl",
+      "won": true,
+      "n_steps": 14,
+      "elapsed": 16.79607105255127,
+      "total_prompt_tokens": 27158,
+      "max_prompt_tokens": 2150,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 117,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110131_524518/game.tw-pddl",
+      "won": true,
+      "n_steps": 24,
+      "elapsed": 20.690399408340454,
+      "total_prompt_tokens": 42472,
+      "max_prompt_tokens": 1944,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 24
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 118,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336/game.tw-pddl",
+      "won": true,
+      "n_steps": 16,
+      "elapsed": 17.943480014801025,
+      "total_prompt_tokens": 34778,
+      "max_prompt_tokens": 2375,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 16
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 119,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-Microwave-13/trial_T20190910_173916_331859/game.tw-pddl",
+      "won": true,
+      "n_steps": 14,
+      "elapsed": 17.03266453742981,
+      "total_prompt_tokens": 32768,
+      "max_prompt_tokens": 2569,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 120,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961/game.tw-pddl",
+      "won": true,
+      "n_steps": 53,
+      "elapsed": 57.409796953201294,
+      "total_prompt_tokens": 111624,
+      "max_prompt_tokens": 2187,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 23
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 121,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384/game.tw-pddl",
+      "won": true,
+      "n_steps": 15,
+      "elapsed": 12.271018981933594,
+      "total_prompt_tokens": 24697,
+      "max_prompt_tokens": 1883,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 122,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-SoapBar-None-Toilet-410/trial_T20190906_201106_979461/game.tw-pddl",
+      "won": true,
+      "n_steps": 38,
+      "elapsed": 39.68456411361694,
+      "total_prompt_tokens": 85435,
+      "max_prompt_tokens": 2393,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 8
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 123,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092/game.tw-pddl",
+      "won": true,
+      "n_steps": 46,
+      "elapsed": 55.71900200843811,
+      "total_prompt_tokens": 107477,
+      "max_prompt_tokens": 2505,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 16
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 124,
+      "task_type": "pick_two_obj_and_place",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010/game.tw-pddl",
+      "won": true,
+      "n_steps": 12,
+      "elapsed": 12.387810230255127,
+      "total_prompt_tokens": 22789,
+      "max_prompt_tokens": 2109,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 125,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-Cabinet-413/trial_T20190907_114931_692464/game.tw-pddl",
+      "won": true,
+      "n_steps": 55,
+      "elapsed": 57.737990617752075,
+      "total_prompt_tokens": 97213,
+      "max_prompt_tokens": 1929,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 25
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 126,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106/game.tw-pddl",
+      "won": true,
+      "n_steps": 11,
+      "elapsed": 12.445504903793335,
+      "total_prompt_tokens": 22808,
+      "max_prompt_tokens": 2240,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 127,
+      "task_type": "pick_cool_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-WineBottle-None-DiningTable-17/trial_T20190908_024426_412044/game.tw-pddl",
+      "won": true,
+      "n_steps": 28,
+      "elapsed": 33.51447415351868,
+      "total_prompt_tokens": 66831,
+      "max_prompt_tokens": 2584,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 28
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 128,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364/game.tw-pddl",
+      "won": true,
+      "n_steps": 14,
+      "elapsed": 11.173650741577148,
+      "total_prompt_tokens": 22677,
+      "max_prompt_tokens": 1838,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 129,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "won": true,
+      "n_steps": 26,
+      "elapsed": 29.382742404937744,
+      "total_prompt_tokens": 57816,
+      "max_prompt_tokens": 2437,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 26
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 130,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-Toilet-415/trial_T20190909_075955_678702/game.tw-pddl",
+      "won": true,
+      "n_steps": 16,
+      "elapsed": 15.12485384941101,
+      "total_prompt_tokens": 26471,
+      "max_prompt_tokens": 1880,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 16
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 131,
+      "task_type": "pick_clean_then_place_in_recep",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Tomato-None-CounterTop-25/trial_T20190909_012550_586494/game.tw-pddl",
+      "won": true,
+      "n_steps": 12,
+      "elapsed": 14.258770942687988,
+      "total_prompt_tokens": 25958,
+      "max_prompt_tokens": 2466,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 12
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 132,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190942_706186/game.tw-pddl",
+      "won": true,
+      "n_steps": 36,
+      "elapsed": 36.321125984191895,
+      "total_prompt_tokens": 63357,
+      "max_prompt_tokens": 1918,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 6
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 133,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-TissueBox-None-Toilet-426/trial_T20190910_155319_795672/game.tw-pddl",
+      "won": true,
+      "n_steps": 10,
+      "elapsed": 9.598840713500977,
+      "total_prompt_tokens": 15763,
+      "max_prompt_tokens": 1745,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 134,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-406/trial_T20190908_122858_883968/game.tw-pddl",
+      "won": true,
+      "n_steps": 7,
+      "elapsed": 7.18295431137085,
+      "total_prompt_tokens": 10575,
+      "max_prompt_tokens": 1653,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 7
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 135,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510/game.tw-pddl",
+      "won": true,
+      "n_steps": 78,
+      "elapsed": 111.42882132530212,
+      "total_prompt_tokens": 138223,
+      "max_prompt_tokens": 1909,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 136,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Tomato-None-Microwave-13/trial_T20190908_124829_632660/game.tw-pddl",
+      "won": true,
+      "n_steps": 11,
+      "elapsed": 11.568551063537598,
+      "total_prompt_tokens": 19863,
+      "max_prompt_tokens": 1997,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 137,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Vase-None-CoffeeTable-207/trial_T20190909_091246_807206/game.tw-pddl",
+      "won": true,
+      "n_steps": 75,
+      "elapsed": 74.79172945022583,
+      "total_prompt_tokens": 130969,
+      "max_prompt_tokens": 1891,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 138,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Watch-None-SideTable-222/trial_T20190909_051813_197569/game.tw-pddl",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 88.09009790420532,
+      "total_prompt_tokens": 159580,
+      "max_prompt_tokens": 1917,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true
+    },
+    {
+      "idx": 139,
+      "task_type": "pick_and_place_simple",
+      "gamefile": "/workspace/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "won": true,
+      "n_steps": 46,
+      "elapsed": 49.584290504455566,
+      "total_prompt_tokens": 87881,
+      "max_prompt_tokens": 2095,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 16
+        }
+      ],
+      "init_state_identical": true
+    }
+  ],
+  "stall_guard": {
+    "variant": "G2",
+    "think": 6,
+    "rep": 4
+  },
+  "trials": 3,
+  "max_steps_per_trial": 30,
+  "total_elapsed": 6129.178269147873
+}

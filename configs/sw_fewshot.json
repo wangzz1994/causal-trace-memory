@@ -1,0 +1,27 @@
+{
+ "examples": [
+  {
+   "task_type": "find-non-living-thing",
+   "variation": 0,
+   "split": "train",
+   "n_actions": 5,
+   "text": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)\n\tA door to the workshop (that is closed)\nYour task is to: find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the kitchen.\n> open door to kitchen\nThe door is now open.\n> go to kitchen\nYou move to the kitchen.\n> look around\nThis room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta red box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n> focus on cupboard\nYou focus on the cupboard.\n> move cupboard to red box\nYou move the cupboard to the red box."
+  },
+  {
+   "task_type": "power-component",
+   "variation": 0,
+   "split": "train",
+   "n_actions": 11,
+   "text": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)\n\tA door to the workshop (that is closed)\nYour task is to: turn on the red light bulb. First, focus on the red light bulb. Then, create an electrical circuit that powers it on.\n> open door to workshop\nThe door is now open.\n> go to workshop\nYou move to the workshop.\n> look around\nThis room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue light bulb, which is off\n\ta electric buzzer, which is off\n\ta electric motor, which is off\n\ta gas generator, which is off\n\ta red light bulb, which is off\n\ta solar panel, which is off\n\ta table. On the table is: a battery, a black wire, a blue wire, a green light bulb, which is off, a orange wire, a switch, which is off, a violet light bulb, which is off, a yellow light bulb, which is off.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \nYou also see:\n\tA door to the hallway (that is open)\n> focus on red light bulb\nYou focus on the red light bulb.\n> connect battery anode to black wire terminal 1\nanode on battery is now connected to terminal 1 on black wire\n> connect battery cathode to orange wire terminal 1\ncathode on battery is now connected to terminal 1 on orange wire\n> connect black wire terminal 2 to cathode in red light bulb\nterminal 2 on black wire is now connected to cathode on red light bulb\n> connect orange wire terminal 2 to anode in red light bulb\nterminal 2 on orange wire is now connected to anode on red light bulb\n> wait1\nYou decide to wait for 1 iterations.\n> wait1\nYou decide to wait for 1 iterations.\n> look around\nThis room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue light bulb, which is off\n\ta electric buzzer, which is off\n\ta electric motor, which is off\n\ta gas generator, which is off\n\ta red light bulb, which is on\n\ta solar panel, which is off\n\ta table. On the table is: a battery, a black wire, a blue wire, a green light bulb, which is off, a orange wire, a switch, which is off, a violet light bulb, which is off, a yellow light bulb, which is off.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \nYou also see:\n\tA door to the hallway (that is open)"
+  }
+ ],
+ "audit": {
+  "n_actions": 16,
+  "not_in_valid": [
+   [
+    "power-component",
+    "connect battery anode to black wire terminal 1"
+   ]
+  ]
+ }
+}

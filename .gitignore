@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+models/
+cache/
+tmp/
+logs/
+data/alfworld/json_2.1.1/
+data/alfworld/detectors/
+tools/textcraft/agentenv_textcraft/recipes/
+results/*/episodes/
+results/*/records.json
+results/_*
+*.lock
+*.pid

@@ -1,0 +1,26 @@
+[
+ {
+  "gamefile": "sw:boil:27",
+  "task_type": "boil",
+  "gold_len_train0": 39,
+  "max_steps": 78
+ },
+ {
+  "gamefile": "sw:boil:29",
+  "task_type": "boil",
+  "gold_len_train0": 39,
+  "max_steps": 78
+ },
+ {
+  "gamefile": "sw:find-animal:242",
+  "task_type": "find-animal",
+  "gold_len_train0": 10,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:chemistry-mix:27",
+  "task_type": "chemistry-mix",
+  "gold_len_train0": 23,
+  "max_steps": 46
+ }
+]

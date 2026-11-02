@@ -1,0 +1,1849 @@
+[
+ {
+  "game": "ep_0000",
+  "task": "put a mug in sidetable.",
+  "calls": 5,
+  "parse_fail": 4,
+  "skipped": 2,
+  "time_s": 11.6,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0000",
+     "cellphone 1",
+     "drawer 1"
+    ],
+    [
+     "ep_0000",
+     "creditcard 1",
+     "drawer 2"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0000",
+     "mug 1",
+     "diningtable 1"
+    ],
+    [
+     "ep_0000",
+     "mug 2",
+     "diningtable 1"
+    ],
+    [
+     "ep_0000",
+     "mug 3",
+     "diningtable 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0000",
+     "drawer 1"
+    ],
+    [
+     "ep_0000",
+     "drawer 2"
+    ],
+    [
+     "ep_0000",
+     "drawer 3"
+    ],
+    [
+     "ep_0000",
+     "drawer 4"
+    ],
+    [
+     "ep_0000",
+     "sidetable 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0001",
+  "task": "examine the bowl with the desklamp.",
+  "calls": 13,
+  "parse_fail": 8,
+  "skipped": 4,
+  "time_s": 33.1,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0001",
+     "bowl",
+     "desk 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0001",
+     "desklamp 1",
+     "dresser 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0001",
+     "drawer 10"
+    ],
+    [
+     "ep_0001",
+     "drawer 11"
+    ],
+    [
+     "ep_0001",
+     "drawer 12"
+    ],
+    [
+     "ep_0001",
+     "drawer 13"
+    ],
+    [
+     "ep_0001",
+     "drawer 7"
+    ],
+    [
+     "ep_0001",
+     "drawer 8"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0001",
+     "go to drawer 9"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0001",
+     "go to drawer 9",
+     "unknown"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0003",
+  "task": "put a hot mug in cabinet.",
+  "calls": 38,
+  "parse_fail": 36,
+  "skipped": 18,
+  "time_s": 92.9,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [
+    [
+     "ep_0003",
+     "go to cabinet 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0003",
+     "go to cabinet 1",
+     "already_at"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0003",
+     "mug 2",
+     "countertop 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0003",
+     "cabinet 1"
+    ],
+    [
+     "ep_0003",
+     "cabinet 2"
+    ],
+    [
+     "ep_0003",
+     "cabinet 3"
+    ],
+    [
+     "ep_0003",
+     "cabinet 4"
+    ],
+    [
+     "ep_0003",
+     "drawer 1"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0003",
+     "close cabinet 1"
+    ],
+    [
+     "ep_0003",
+     "close cabinet 2"
+    ],
+    [
+     "ep_0003",
+     "close cabinet 3"
+    ],
+    [
+     "ep_0003",
+     "heat mug 1 with microwave 1"
+    ],
+    [
+     "ep_0003",
+     "put mug 1 in/on cabinet 2"
+    ],
+    [
+     "ep_0003",
+     "put mug 1 in/on cabinet 3"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0003",
+     "close cabinet 1",
+     "unknown"
+    ],
+    [
+     "ep_0003",
+     "close cabinet 2",
+     "unknown"
+    ],
+    [
+     "ep_0003",
+     "close cabinet 3",
+     "unknown"
+    ],
+    [
+     "ep_0003",
+     "heat mug 1 with microwave 1",
+     "not_at:microwave 1"
+    ],
+    [
+     "ep_0003",
+     "put mug 1 in/on cabinet 2",
+     "not_holding:mug 1"
+    ],
+    [
+     "ep_0003",
+     "put mug 1 in/on cabinet 3",
+     "not_holding:mug 1"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0005",
+  "task": "put two soapbar in garbagecan.",
+  "calls": 39,
+  "parse_fail": 38,
+  "skipped": 19,
+  "time_s": 99.8,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0005",
+     "soapbar 1",
+     "garbagecan 1"
+    ],
+    [
+     "ep_0005",
+     "soapbar 2",
+     "sinkbasin 1"
+    ],
+    [
+     "ep_0005",
+     "soapbar 3",
+     "sinkbasin 1"
+    ],
+    [
+     "ep_0005",
+     "soapbar 4",
+     "countertop 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0005",
+     "cabinet 1"
+    ],
+    [
+     "ep_0005",
+     "cabinet 2"
+    ],
+    [
+     "ep_0005",
+     "cabinet 3"
+    ],
+    [
+     "ep_0005",
+     "garbagecan 1"
+    ],
+    [
+     "ep_0005",
+     "handtowelholder 1"
+    ],
+    [
+     "ep_0005",
+     "handtowelholder 2"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0005",
+     "go to cabinet 2"
+    ],
+    [
+     "ep_0005",
+     "open cabinet 2"
+    ],
+    [
+     "ep_0005",
+     "put soapbar 2 in/on garbagecan 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0005",
+     "go to cabinet 2",
+     "unknown"
+    ],
+    [
+     "ep_0005",
+     "open cabinet 2",
+     "not_at:cabinet 2"
+    ],
+    [
+     "ep_0005",
+     "put soapbar 2 in/on garbagecan 1",
+     "not_at:garbagecan 1"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0006",
+  "task": "put a spraybottle in garbagecan.",
+  "calls": 5,
+  "parse_fail": 0,
+  "skipped": 0,
+  "time_s": 7.7,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0006",
+     "cabinet 1"
+    ],
+    [
+     "ep_0006",
+     "cabinet 2"
+    ],
+    [
+     "ep_0006",
+     "cabinet 3"
+    ],
+    [
+     "ep_0006",
+     "cabinet 4"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0006",
+     "drawer 5"
+    ],
+    [
+     "ep_0006",
+     "drawer 6"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0006",
+     "go to cabinet 1"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 2"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 3"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 4"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 5"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 6"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0006",
+     "go to cabinet 1",
+     "no_such_location"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 2",
+     "no_such_location"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 3",
+     "no_such_location"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 4",
+     "no_such_location"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 5",
+     "no_such_location"
+    ],
+    [
+     "ep_0006",
+     "go to cabinet 6",
+     "no_such_location"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0007",
+  "task": "examine the statue with the desklamp.",
+  "calls": 4,
+  "parse_fail": 2,
+  "skipped": 1,
+  "time_s": 8.7,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0007",
+     "desklamp",
+     "sidetable 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0007",
+     "desklamp 1",
+     "sidetable 1"
+    ],
+    [
+     "ep_0007",
+     "statue 2",
+     "sidetable 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0007",
+     "shelf 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0008",
+  "task": "put a clean soapbar in drawer.",
+  "calls": 5,
+  "parse_fail": 4,
+  "skipped": 2,
+  "time_s": 8.1,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0008",
+     "drawer 1"
+    ],
+    [
+     "ep_0008",
+     "sinkbasin 1"
+    ],
+    [
+     "ep_0008",
+     "sinkbasin 2"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0009",
+  "task": "put a hot potato in fridge.",
+  "calls": 3,
+  "parse_fail": 2,
+  "skipped": 1,
+  "time_s": 5.5,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0010",
+  "task": "put a cool plate in cabinet.",
+  "calls": 5,
+  "parse_fail": 4,
+  "skipped": 2,
+  "time_s": 7.1,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0010",
+     "cabinet 1"
+    ],
+    [
+     "ep_0010",
+     "countertop 1"
+    ],
+    [
+     "ep_0010",
+     "countertop 2"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0011",
+  "task": "find two spraybottle and put them in toilet.",
+  "calls": 39,
+  "parse_fail": 38,
+  "skipped": 19,
+  "time_s": 84.0,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0011",
+     "tissuebox 2",
+     "cabinet 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0011",
+     "spraybottle 2",
+     "cabinet 3"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0011",
+     "bathtubbasin 1"
+    ],
+    [
+     "ep_0011",
+     "cabinet 1"
+    ],
+    [
+     "ep_0011",
+     "cabinet 2"
+    ],
+    [
+     "ep_0011",
+     "cabinet 4"
+    ],
+    [
+     "ep_0011",
+     "countertop 1"
+    ],
+    [
+     "ep_0011",
+     "handtowelholder 1"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0011",
+     "put spraybottle 2 in/on toilet 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0011",
+     "put spraybottle 2 in/on toilet 1",
+     "not_at:toilet 1"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0012",
+  "task": "put a spraybottle in cabinet.",
+  "calls": 37,
+  "parse_fail": 34,
+  "skipped": 17,
+  "time_s": 82.3,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0012",
+     "cloth 1",
+     "cabinet 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [
+    [
+     "ep_0012",
+     "since i couldn't find a spraybottle in any of the locations, i cannot complete the task as instructed"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0012",
+     "since i couldn't find a spraybottle in any of the locations, i cannot complete the task as instructed",
+     "unknown"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0012",
+     "cabinet 1"
+    ],
+    [
+     "ep_0012",
+     "cabinet 2"
+    ],
+    [
+     "ep_0012",
+     "cabinet 3"
+    ],
+    [
+     "ep_0012",
+     "cabinet 4"
+    ],
+    [
+     "ep_0012",
+     "countertop 1"
+    ],
+    [
+     "ep_0012",
+     "garbagecan 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0013",
+  "task": "look at alarmclock under the desklamp.",
+  "calls": 7,
+  "parse_fail": 2,
+  "skipped": 1,
+  "time_s": 12.4,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0013",
+     "drawer 7"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0013",
+     "go to drawer 8"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0013",
+     "go to drawer 8",
+     "not_at:drawer 8"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0013",
+     "alarmclock 3",
+     "sidetable 1"
+    ],
+    [
+     "ep_0013",
+     "desklamp 2",
+     "sidetable 2"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0013",
+     "drawer 1"
+    ],
+    [
+     "ep_0013",
+     "drawer 11"
+    ],
+    [
+     "ep_0013",
+     "drawer 3"
+    ],
+    [
+     "ep_0013",
+     "drawer 6"
+    ],
+    [
+     "ep_0013",
+     "drawer 8"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0013",
+     "go to drawer 7"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0013",
+     "go to drawer 7",
+     "unknown"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0014",
+  "task": "clean some spatula and put it in diningtable.",
+  "calls": 11,
+  "parse_fail": 10,
+  "skipped": 5,
+  "time_s": 17.8,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0014",
+     "saltshaker 1",
+     "drawer 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0014",
+     "spatula 1",
+     "countertop 2"
+    ],
+    [
+     "ep_0014",
+     "spatula 2",
+     "diningtable 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0014",
+     "countertop 1"
+    ],
+    [
+     "ep_0014",
+     "drawer 1"
+    ],
+    [
+     "ep_0014",
+     "drawer 2"
+    ],
+    [
+     "ep_0014",
+     "drawer 3"
+    ],
+    [
+     "ep_0014",
+     "drawer 5"
+    ],
+    [
+     "ep_0014",
+     "drawer 6"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0014",
+     "go to drawer 4"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0014",
+     "go to drawer 4",
+     "unknown"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0015",
+  "task": "put a hot egg in fridge.",
+  "calls": 23,
+  "parse_fail": 6,
+  "skipped": 3,
+  "time_s": 75.0,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0015",
+     "cabinet 9",
+     "closed"
+    ],
+    [
+     "ep_0015",
+     "fridge 1",
+     "closed"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0015",
+     "cabinet 9"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0015",
+     "given that i couldn't find an egg in any location, i cannot complete the task of putting a hot egg in the fridge"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0015",
+     "given that i couldn't find an egg in any location, i cannot complete the task of putting a hot egg in the fridge",
+     "no_such_location"
+    ],
+    [
+     "ep_0015",
+     "open cabinet 9",
+     "already_at"
+    ],
+    [
+     "ep_0015",
+     "open fridge 1",
+     "already_at"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0015",
+     "cabinet 1"
+    ],
+    [
+     "ep_0015",
+     "cabinet 2"
+    ],
+    [
+     "ep_0015",
+     "cabinet 3"
+    ],
+    [
+     "ep_0015",
+     "cabinet 4"
+    ],
+    [
+     "ep_0015",
+     "cabinet 5"
+    ],
+    [
+     "ep_0015",
+     "countertop 1"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0015",
+     "go to cabinet 9"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0015",
+     "go to cabinet 9",
+     "no_such_location"
+    ],
+    [
+     "ep_0015",
+     "open cabinet 9",
+     "not_at:cabinet 9"
+    ],
+    [
+     "ep_0015",
+     "open fridge 1",
+     "not_at:fridge 1"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0016",
+  "task": "put a cool mug in coffeemachine.",
+  "calls": 38,
+  "parse_fail": 36,
+  "skipped": 18,
+  "time_s": 92.6,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [
+    [
+     "ep_0016",
+     "put mug 1 on countertop 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0016",
+     "put mug 1 on countertop 1",
+     "not_at:countertop 1"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0016",
+     "countertop 1"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0016",
+     "cool mug 1 with fridge 1"
+    ],
+    [
+     "ep_0016",
+     "open fridge 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0016",
+     "cool mug 1 with fridge 1",
+     "not_at:fridge 1"
+    ],
+    [
+     "ep_0016",
+     "open fridge 1",
+     "not_at:fridge 1"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0017",
+  "task": "put two spatula in drawer.",
+  "calls": 5,
+  "parse_fail": 4,
+  "skipped": 2,
+  "time_s": 9.6,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0017",
+     "spatula 1",
+     "drawer 1"
+    ],
+    [
+     "ep_0017",
+     "spatula 2",
+     "countertop 2"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0017",
+     "drawer 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0018",
+  "task": "put some bowl on coffeetable.",
+  "calls": 34,
+  "parse_fail": 28,
+  "skipped": 14,
+  "time_s": 90.3,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [
+    [
+     "ep_0018",
+     "clear book 1 from coffeetable 1"
+    ],
+    [
+     "ep_0018",
+     "clear book 2 from coffeetable 1"
+    ],
+    [
+     "ep_0018",
+     "put bowl 1 on sidetable 2"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0018",
+     "clear book 1 from coffeetable 1",
+     "not_at:coffeetable 1"
+    ],
+    [
+     "ep_0018",
+     "clear book 2 from coffeetable 1",
+     "not_at:coffeetable 1"
+    ],
+    [
+     "ep_0018",
+     "put bowl 1 on sidetable 2",
+     "not_at:sidetable 2"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0018",
+     "diningtable 1"
+    ],
+    [
+     "ep_0018",
+     "drawer 1"
+    ],
+    [
+     "ep_0018",
+     "drawer 2"
+    ],
+    [
+     "ep_0018",
+     "sidetable 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0019",
+  "task": "look at cd under the desklamp.",
+  "calls": 5,
+  "parse_fail": 4,
+  "skipped": 2,
+  "time_s": 8.4,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0019",
+     "creditcard 1",
+     "drawer 1"
+    ],
+    [
+     "ep_0019",
+     "pen 1",
+     "drawer 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0019",
+     "cd 2",
+     "drawer 5"
+    ],
+    [
+     "ep_0019",
+     "cd 3",
+     "drawer 5"
+    ],
+    [
+     "ep_0019",
+     "desklamp 1",
+     "desk 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0019",
+     "drawer 1"
+    ],
+    [
+     "ep_0019",
+     "drawer 3"
+    ],
+    [
+     "ep_0019",
+     "drawer 4"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0020",
+  "task": "clean some butterknife and put it in drawer.",
+  "calls": 5,
+  "parse_fail": 4,
+  "skipped": 2,
+  "time_s": 9.5,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0020",
+     "countertop 1"
+    ],
+    [
+     "ep_0020",
+     "countertop 2"
+    ],
+    [
+     "ep_0020",
+     "countertop 3"
+    ],
+    [
+     "ep_0020",
+     "drawer 1"
+    ],
+    [
+     "ep_0020",
+     "sinkbasin 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0021",
+  "task": "heat some tomato and put it in fridge.",
+  "calls": 4,
+  "parse_fail": 2,
+  "skipped": 1,
+  "time_s": 11.6,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0021",
+     "bowl 1",
+     "countertop 1"
+    ],
+    [
+     "ep_0021",
+     "cup 3",
+     "countertop 1"
+    ],
+    [
+     "ep_0021",
+     "dishesponge 3",
+     "countertop 1"
+    ],
+    [
+     "ep_0021",
+     "pan 1",
+     "countertop 1"
+    ],
+    [
+     "ep_0021",
+     "plate 1",
+     "countertop 1"
+    ],
+    [
+     "ep_0021",
+     "soapbottle 1",
+     "countertop 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": [
+    [
+     "ep_0021",
+     "open fridge 1",
+     "unknown"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0021",
+     "tomato 2",
+     "fridge 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0021",
+     "countertop 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": [
+    [
+     "ep_0021",
+     "open fridge 1",
+     "not_at:fridge 1"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0022",
+  "task": "put a cool cup in microwave.",
+  "calls": 38,
+  "parse_fail": 36,
+  "skipped": 18,
+  "time_s": 85.4,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0022",
+     "cellphone 2",
+     "countertop 2"
+    ],
+    [
+     "ep_0022",
+     "knife 1",
+     "countertop 2"
+    ],
+    [
+     "ep_0022",
+     "potato 2",
+     "countertop 2"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [
+    [
+     "ep_0022",
+     "open microwave 1"
+    ],
+    [
+     "ep_0022",
+     "take cup 1 from microwave 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0022",
+     "open microwave 1",
+     "unknown"
+    ],
+    [
+     "ep_0022",
+     "take cup 1 from microwave 1",
+     "not_holding:cup 1"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0022",
+     "cabinet 1"
+    ],
+    [
+     "ep_0022",
+     "cabinet 2"
+    ],
+    [
+     "ep_0022",
+     "cabinet 4"
+    ],
+    [
+     "ep_0022",
+     "cabinet 5"
+    ],
+    [
+     "ep_0022",
+     "cabinet 6"
+    ],
+    [
+     "ep_0022",
+     "diningtable 1"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0022",
+     "cool cup 1 with fridge 1"
+    ],
+    [
+     "ep_0022",
+     "go to cabinet 3"
+    ],
+    [
+     "ep_0022",
+     "go to drawer 6"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0022",
+     "cool cup 1 with fridge 1",
+     "not_at:fridge 1"
+    ],
+    [
+     "ep_0022",
+     "go to cabinet 3",
+     "unknown"
+    ],
+    [
+     "ep_0022",
+     "go to drawer 6",
+     "unknown"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0023",
+  "task": "find two knife and put them in drawer.",
+  "calls": 36,
+  "parse_fail": 32,
+  "skipped": 16,
+  "time_s": 87.1,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0023",
+     "bread 1",
+     "countertop 2"
+    ],
+    [
+     "ep_0023",
+     "kettle 1",
+     "countertop 2"
+    ],
+    [
+     "ep_0023",
+     "mug 1",
+     "countertop 2"
+    ],
+    [
+     "ep_0023",
+     "pan 1",
+     "countertop 2"
+    ],
+    [
+     "ep_0023",
+     "papertowelroll 1",
+     "countertop 2"
+    ],
+    [
+     "ep_0023",
+     "potato 1",
+     "countertop 2"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0023",
+     "knife 1",
+     "diningtable 1"
+    ],
+    [
+     "ep_0023",
+     "knife 2",
+     "diningtable 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0023",
+     "cabinet 1"
+    ],
+    [
+     "ep_0023",
+     "cabinet 2"
+    ],
+    [
+     "ep_0023",
+     "cabinet 3"
+    ],
+    [
+     "ep_0023",
+     "cabinet 4"
+    ],
+    [
+     "ep_0023",
+     "countertop 1"
+    ],
+    [
+     "ep_0023",
+     "countertop 2"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0023",
+     "put knife 1 in/on drawer 1"
+    ],
+    [
+     "ep_0023",
+     "put knife 1 in/on drawer 2"
+    ],
+    [
+     "ep_0023",
+     "put knife 1 in/on drawer 4"
+    ],
+    [
+     "ep_0023",
+     "put knife 1 in/on drawer 5"
+    ],
+    [
+     "ep_0023",
+     "put knife 2 in/on cabinet 1"
+    ],
+    [
+     "ep_0023",
+     "put knife 2 in/on cabinet 2"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0023",
+     "put knife 1 in/on drawer 1",
+     "not_holding:knife 1"
+    ],
+    [
+     "ep_0023",
+     "put knife 1 in/on drawer 2",
+     "not_holding:knife 1"
+    ],
+    [
+     "ep_0023",
+     "put knife 1 in/on drawer 4",
+     "not_at:drawer 4"
+    ],
+    [
+     "ep_0023",
+     "put knife 1 in/on drawer 5",
+     "not_at:drawer 5"
+    ],
+    [
+     "ep_0023",
+     "put knife 2 in/on cabinet 1",
+     "not_holding:knife 2"
+    ],
+    [
+     "ep_0023",
+     "put knife 2 in/on cabinet 2",
+     "not_holding:knife 2"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0024",
+  "task": "put a toiletpaper in toiletpaperhanger.",
+  "calls": 5,
+  "parse_fail": 4,
+  "skipped": 2,
+  "time_s": 8.3,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0024",
+     "soapbar 1",
+     "drawer 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0024",
+     "toiletpaper 1",
+     "drawer 3"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0024",
+     "drawer 1"
+    ],
+    [
+     "ep_0024",
+     "drawer 2"
+    ],
+    [
+     "ep_0024",
+     "toiletpaperhanger 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0025",
+  "task": "look at pillow under the desklamp.",
+  "calls": 3,
+  "parse_fail": 2,
+  "skipped": 1,
+  "time_s": 6.0,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0025",
+     "desklamp 1",
+     "sidetable 2"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0025",
+     "sidetable 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0026",
+  "task": "put a clean fork in countertop.",
+  "calls": 3,
+  "parse_fail": 2,
+  "skipped": 1,
+  "time_s": 6.4,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [
+    [
+     "ep_0026",
+     "clean fork 1 with sinkbasin 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0026",
+     "clean fork 1 with sinkbasin 1",
+     "not_at:sinkbasin 1"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0026",
+     "fork 2",
+     "diningtable 1"
+    ],
+    [
+     "ep_0026",
+     "fork 3",
+     "diningtable 1"
+    ],
+    [
+     "ep_0026",
+     "fork 4",
+     "diningtable 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0026",
+     "countertop 1"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0027",
+  "task": "put a hot cup in cabinet.",
+  "calls": 5,
+  "parse_fail": 4,
+  "skipped": 2,
+  "time_s": 9.3,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0027",
+     "cabinet 1"
+    ],
+    [
+     "ep_0027",
+     "countertop 1"
+    ],
+    [
+     "ep_0027",
+     "countertop 2"
+    ]
+   ],
+   "fail_action": [],
+   "fail_cause": []
+  }
+ },
+ {
+  "game": "ep_0028",
+  "task": "cool some plate and put it in countertop.",
+  "calls": 36,
+  "parse_fail": 32,
+  "skipped": 16,
+  "time_s": 77.3,
+  "fp": {
+   "sightings": [],
+   "searched_empty": [],
+   "fail_action": [],
+   "fail_cause": []
+  },
+  "fn": {
+   "sightings": [],
+   "searched_empty": [
+    [
+     "ep_0028",
+     "countertop 1"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0028",
+     "open fridge 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0028",
+     "open fridge 1",
+     "not_at:fridge 1"
+    ]
+   ]
+  }
+ },
+ {
+  "game": "ep_0029",
+  "task": "find two book and put them in desk.",
+  "calls": 38,
+  "parse_fail": 36,
+  "skipped": 18,
+  "time_s": 88.9,
+  "fp": {
+   "sightings": [
+    [
+     "ep_0029",
+     "alarmclock 1",
+     "desk 1"
+    ],
+    [
+     "ep_0029",
+     "laptop 1",
+     "desk 1"
+    ],
+    [
+     "ep_0029",
+     "pencil 2",
+     "desk 1"
+    ]
+   ],
+   "searched_empty": [],
+   "fail_action": [
+    [
+     "ep_0029",
+     "find two book"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0029",
+     "find two book",
+     "no_such_location"
+    ]
+   ]
+  },
+  "fn": {
+   "sightings": [
+    [
+     "ep_0029",
+     "book 1",
+     "bed 1"
+    ],
+    [
+     "ep_0029",
+     "book 2",
+     "bed 1"
+    ],
+    [
+     "ep_0029",
+     "book 3",
+     "desk 1"
+    ],
+    [
+     "ep_0029",
+     "book 3",
+     "sidetable 1"
+    ]
+   ],
+   "searched_empty": [
+    [
+     "ep_0029",
+     "desk 1"
+    ],
+    [
+     "ep_0029",
+     "drawer 2"
+    ],
+    [
+     "ep_0029",
+     "drawer 3"
+    ],
+    [
+     "ep_0029",
+     "shelf 1"
+    ],
+    [
+     "ep_0029",
+     "shelf 2"
+    ],
+    [
+     "ep_0029",
+     "shelf 3"
+    ]
+   ],
+   "fail_action": [
+    [
+     "ep_0029",
+     "put book 1 in/on desk 1"
+    ]
+   ],
+   "fail_cause": [
+    [
+     "ep_0029",
+     "put book 1 in/on desk 1",
+     "not_at:desk 1"
+    ]
+   ]
+  }
+ }
+]

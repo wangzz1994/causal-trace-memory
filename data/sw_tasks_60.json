@@ -1,0 +1,362 @@
+[
+ {
+  "gamefile": "sw:boil:27",
+  "task_type": "boil",
+  "gold_len_train0": 39,
+  "max_steps": 78
+ },
+ {
+  "gamefile": "sw:boil:29",
+  "task_type": "boil",
+  "gold_len_train0": 39,
+  "max_steps": 78
+ },
+ {
+  "gamefile": "sw:change-the-state-of-matter-of:21",
+  "task_type": "change-the-state-of-matter-of",
+  "gold_len_train0": 26,
+  "max_steps": 52
+ },
+ {
+  "gamefile": "sw:change-the-state-of-matter-of:25",
+  "task_type": "change-the-state-of-matter-of",
+  "gold_len_train0": 26,
+  "max_steps": 52
+ },
+ {
+  "gamefile": "sw:chemistry-mix:27",
+  "task_type": "chemistry-mix",
+  "gold_len_train0": 23,
+  "max_steps": 46
+ },
+ {
+  "gamefile": "sw:chemistry-mix:31",
+  "task_type": "chemistry-mix",
+  "gold_len_train0": 23,
+  "max_steps": 46
+ },
+ {
+  "gamefile": "sw:chemistry-mix-paint-secondary-color:31",
+  "task_type": "chemistry-mix-paint-secondary-color",
+  "gold_len_train0": 9,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:chemistry-mix-paint-secondary-color:34",
+  "task_type": "chemistry-mix-paint-secondary-color",
+  "gold_len_train0": 9,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:chemistry-mix-paint-tertiary-color:30",
+  "task_type": "chemistry-mix-paint-tertiary-color",
+  "gold_len_train0": 18,
+  "max_steps": 36
+ },
+ {
+  "gamefile": "sw:chemistry-mix-paint-tertiary-color:32",
+  "task_type": "chemistry-mix-paint-tertiary-color",
+  "gold_len_train0": 18,
+  "max_steps": 36
+ },
+ {
+  "gamefile": "sw:find-animal:242",
+  "task_type": "find-animal",
+  "gold_len_train0": 10,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:find-animal:289",
+  "task_type": "find-animal",
+  "gold_len_train0": 10,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:find-living-thing:242",
+  "task_type": "find-living-thing",
+  "gold_len_train0": 10,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:find-living-thing:261",
+  "task_type": "find-living-thing",
+  "gold_len_train0": 10,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:find-non-living-thing:237",
+  "task_type": "find-non-living-thing",
+  "gold_len_train0": 5,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:find-non-living-thing:257",
+  "task_type": "find-non-living-thing",
+  "gold_len_train0": 5,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:find-plant:243",
+  "task_type": "find-plant",
+  "gold_len_train0": 10,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:find-plant:293",
+  "task_type": "find-plant",
+  "gold_len_train0": 10,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:freeze:22",
+  "task_type": "freeze",
+  "gold_len_train0": 26,
+  "max_steps": 52
+ },
+ {
+  "gamefile": "sw:freeze:25",
+  "task_type": "freeze",
+  "gold_len_train0": 26,
+  "max_steps": 52
+ },
+ {
+  "gamefile": "sw:grow-fruit:97",
+  "task_type": "grow-fruit",
+  "gold_len_train0": 77,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:grow-fruit:114",
+  "task_type": "grow-fruit",
+  "gold_len_train0": 77,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:grow-plant:99",
+  "task_type": "grow-plant",
+  "gold_len_train0": 63,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:grow-plant:123",
+  "task_type": "grow-plant",
+  "gold_len_train0": 63,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:identify-life-stages-1:11",
+  "task_type": "identify-life-stages-1",
+  "gold_len_train0": 41,
+  "max_steps": 82
+ },
+ {
+  "gamefile": "sw:identify-life-stages-1:12",
+  "task_type": "identify-life-stages-1",
+  "gold_len_train0": 41,
+  "max_steps": 82
+ },
+ {
+  "gamefile": "sw:identify-life-stages-2:8",
+  "task_type": "identify-life-stages-2",
+  "gold_len_train0": 16,
+  "max_steps": 32
+ },
+ {
+  "gamefile": "sw:identify-life-stages-2:9",
+  "task_type": "identify-life-stages-2",
+  "gold_len_train0": 16,
+  "max_steps": 32
+ },
+ {
+  "gamefile": "sw:inclined-plane-determine-angle:139",
+  "task_type": "inclined-plane-determine-angle",
+  "gold_len_train0": 55,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:inclined-plane-determine-angle:166",
+  "task_type": "inclined-plane-determine-angle",
+  "gold_len_train0": 55,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:inclined-plane-friction-named-surfaces:1282",
+  "task_type": "inclined-plane-friction-named-surfaces",
+  "gold_len_train0": 51,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:inclined-plane-friction-named-surfaces:1320",
+  "task_type": "inclined-plane-friction-named-surfaces",
+  "gold_len_train0": 51,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:inclined-plane-friction-unnamed-surfaces:148",
+  "task_type": "inclined-plane-friction-unnamed-surfaces",
+  "gold_len_train0": 178,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:inclined-plane-friction-unnamed-surfaces:153",
+  "task_type": "inclined-plane-friction-unnamed-surfaces",
+  "gold_len_train0": 178,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:lifespan-longest-lived:96",
+  "task_type": "lifespan-longest-lived",
+  "gold_len_train0": 6,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:lifespan-longest-lived:109",
+  "task_type": "lifespan-longest-lived",
+  "gold_len_train0": 6,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:lifespan-longest-lived-then-shortest-lived:93",
+  "task_type": "lifespan-longest-lived-then-shortest-lived",
+  "gold_len_train0": 7,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:lifespan-longest-lived-then-shortest-lived:98",
+  "task_type": "lifespan-longest-lived-then-shortest-lived",
+  "gold_len_train0": 7,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:lifespan-shortest-lived:93",
+  "task_type": "lifespan-shortest-lived",
+  "gold_len_train0": 6,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:lifespan-shortest-lived:118",
+  "task_type": "lifespan-shortest-lived",
+  "gold_len_train0": 6,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:measure-melting-point-known-substance:390",
+  "task_type": "measure-melting-point-known-substance",
+  "gold_len_train0": 23,
+  "max_steps": 46
+ },
+ {
+  "gamefile": "sw:measure-melting-point-known-substance:405",
+  "task_type": "measure-melting-point-known-substance",
+  "gold_len_train0": 23,
+  "max_steps": 46
+ },
+ {
+  "gamefile": "sw:measure-melting-point-unknown-substance:256",
+  "task_type": "measure-melting-point-unknown-substance",
+  "gold_len_train0": 32,
+  "max_steps": 64
+ },
+ {
+  "gamefile": "sw:measure-melting-point-unknown-substance:267",
+  "task_type": "measure-melting-point-unknown-substance",
+  "gold_len_train0": 32,
+  "max_steps": 64
+ },
+ {
+  "gamefile": "sw:melt:22",
+  "task_type": "melt",
+  "gold_len_train0": 34,
+  "max_steps": 68
+ },
+ {
+  "gamefile": "sw:melt:26",
+  "task_type": "melt",
+  "gold_len_train0": 34,
+  "max_steps": 68
+ },
+ {
+  "gamefile": "sw:mendelian-genetics-known-plant:96",
+  "task_type": "mendelian-genetics-known-plant",
+  "gold_len_train0": 145,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:mendelian-genetics-known-plant:119",
+  "task_type": "mendelian-genetics-known-plant",
+  "gold_len_train0": 145,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:mendelian-genetics-unknown-plant:388",
+  "task_type": "mendelian-genetics-unknown-plant",
+  "gold_len_train0": 145,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:mendelian-genetics-unknown-plant:432",
+  "task_type": "mendelian-genetics-unknown-plant",
+  "gold_len_train0": 145,
+  "max_steps": 100
+ },
+ {
+  "gamefile": "sw:power-component:16",
+  "task_type": "power-component",
+  "gold_len_train0": 11,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:power-component:19",
+  "task_type": "power-component",
+  "gold_len_train0": 11,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "sw:power-component-renewable-vs-nonrenewable-energy:18",
+  "task_type": "power-component-renewable-vs-nonrenewable-energy",
+  "gold_len_train0": 26,
+  "max_steps": 52
+ },
+ {
+  "gamefile": "sw:power-component-renewable-vs-nonrenewable-energy:19",
+  "task_type": "power-component-renewable-vs-nonrenewable-energy",
+  "gold_len_train0": 26,
+  "max_steps": 52
+ },
+ {
+  "gamefile": "sw:test-conductivity:695",
+  "task_type": "test-conductivity",
+  "gold_len_train0": 25,
+  "max_steps": 50
+ },
+ {
+  "gamefile": "sw:test-conductivity:698",
+  "task_type": "test-conductivity",
+  "gold_len_train0": 25,
+  "max_steps": 50
+ },
+ {
+  "gamefile": "sw:test-conductivity-of-unknown-substances:531",
+  "task_type": "test-conductivity-of-unknown-substances",
+  "gold_len_train0": 25,
+  "max_steps": 50
+ },
+ {
+  "gamefile": "sw:test-conductivity-of-unknown-substances:580",
+  "task_type": "test-conductivity-of-unknown-substances",
+  "gold_len_train0": 25,
+  "max_steps": 50
+ },
+ {
+  "gamefile": "sw:use-thermometer:432",
+  "task_type": "use-thermometer",
+  "gold_len_train0": 22,
+  "max_steps": 44
+ },
+ {
+  "gamefile": "sw:use-thermometer:530",
+  "task_type": "use-thermometer",
+  "gold_len_train0": 22,
+  "max_steps": 44
+ }
+]

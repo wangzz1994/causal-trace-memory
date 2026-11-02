@@ -1,0 +1,89 @@
+[
+ {
+  "gamefile": "tc:199",
+  "task_type": "textcraft_d2",
+  "depth": 2,
+  "goal": "minecraft:white_concrete_powder",
+  "task": "craft white concrete powder",
+  "commands": "craft 2 pink dye using 1 red dye, 1 white dye\ncraft 3 bone meal using 1 bone\ncraft 1 white dye using 1 lily of the valley\ncraft 8 white concrete powder using 1 white dye, 4 sand, 4 gravel\ncraft 8 brown concrete powder using 1 brown dye, 4 sand, 4 gravel\ncraft 8 purple concrete powder using 1 purple dye, 4 sand, 4 gravel\ncraft 8 light gray concrete powder using 1 light gray dye, 4 sand, 4 gravel\ncraft 8 red concrete powder using 1 red dye, 4 sand, 4 gravel\ncraft 8 green concrete powder using 1 green dye, 4 sand, 4 gravel\ncraft 4 magenta dye using 1 blue dye, 2 red dye, 1 white dye\ncraft 1 white dye using 1 bone meal\ncraft 8 white terracotta using 8 terracotta, 1 white dye\ncraft 8 blue concrete powder using 1 blue dye, 4 sand, 4 gravel\ncraft 8 orange concrete powder using 1 orange dye, 4 sand, 4 gravel",
+  "gold": [
+   "get 1 lily of the valley",
+   "craft 1 white dye using 1 lily of the valley",
+   "get 4 sand",
+   "get 4 gravel",
+   "craft 8 white concrete powder using 1 white dye, 4 sand, 4 gravel"
+  ],
+  "gold_len": 5,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "tc:230",
+  "task_type": "textcraft_d2",
+  "depth": 2,
+  "goal": "minecraft:polished_blackstone_pressure_plate",
+  "task": "craft polished blackstone pressure plate",
+  "commands": "craft 4 polished blackstone bricks using 4 polished blackstone\ncraft 1 polished blackstone pressure plate using 2 polished blackstone\ncraft 6 polished blackstone wall using 6 polished blackstone\ncraft 4 polished blackstone using 4 blackstone\ncraft 6 blackstone wall using 6 blackstone\ncraft 6 polished blackstone slab using 3 polished blackstone\ncraft 6 blackstone slab using 3 blackstone\ncraft 4 polished blackstone stairs using 6 polished blackstone\ncraft 1 polished blackstone button using 1 polished blackstone\ncraft 4 blackstone stairs using 6 blackstone",
+  "gold": [
+   "get 4 blackstone",
+   "craft 4 polished blackstone using 4 blackstone",
+   "craft 1 polished blackstone pressure plate using 2 polished blackstone"
+  ],
+  "gold_len": 3,
+  "max_steps": 30
+ },
+ {
+  "gamefile": "tc:463",
+  "task_type": "textcraft_d3",
+  "depth": 3,
+  "goal": "minecraft:brown_bed",
+  "task": "craft brown bed",
+  "commands": "craft 1 brown bed using 3 brown wool, 3 planks\ncraft 1 grindstone using 2 stick, 1 stone slab, 2 planks\ncraft 4 birch planks using 1 birch logs\ncraft 1 purple bed using 1 white bed, 1 purple dye\ncraft 1 brown wool using 1 brown dye, 1 white wool\ncraft 1 white bed using 3 white wool, 3 planks\ncraft 1 brown bed using 1 white bed, 1 brown dye\ncraft 4 acacia planks using 1 acacia logs\ncraft 1 brown banner using 6 brown wool, 1 stick\ncraft 1 lime wool using 1 lime dye, 1 white wool\ncraft 1 green wool using 1 green dye, 1 white wool\ncraft 8 brown terracotta using 8 terracotta, 1 brown dye\ncraft 4 oak planks using 1 oak logs\ncraft 4 crimson planks using 1 crimson stems\ncraft 1 red bed using 3 red wool, 3 planks\ncraft 4 jungle planks using 1 jungle logs\ncraft 3 white carpet using 2 white wool\ncraft 1 loom using 2 planks, 2 string\ncraft 4 dark oak planks using 1 dark oak logs\ncraft 4 warped planks using 1 warped stems\ncraft 1 black wool using 1 black dye, 1 white wool\ncraft 1 white wool using 4 string\ncraft 4 spruce planks using 1 spruce logs\ncraft 1 brown dye using 1 cocoa beans",
+  "gold": [
+   "get 3 cocoa beans",
+   "craft 1 brown dye using 1 cocoa beans",
+   "craft 1 brown dye using 1 cocoa beans",
+   "craft 1 brown dye using 1 cocoa beans",
+   "get 12 string",
+   "craft 1 white wool using 4 string",
+   "craft 1 white wool using 4 string",
+   "craft 1 white wool using 4 string",
+   "craft 1 brown wool using 1 brown dye, 1 white wool",
+   "craft 1 brown wool using 1 brown dye, 1 white wool",
+   "craft 1 brown wool using 1 brown dye, 1 white wool",
+   "get 1 acacia logs",
+   "craft 4 acacia planks using 1 acacia logs",
+   "craft 1 brown bed using 3 brown wool, 3 acacia planks"
+  ],
+  "gold_len": 14,
+  "max_steps": 38
+ },
+ {
+  "gamefile": "tc:542",
+  "task_type": "textcraft_d4",
+  "depth": 4,
+  "goal": "minecraft:lectern",
+  "task": "craft lectern",
+  "commands": "craft 4 warped planks using 1 warped stems\ncraft 1 leather helmet using 5 leather\ncraft 1 creeper banner pattern using 1 paper, 1 creeper head\ncraft 4 acacia planks using 1 acacia logs\ncraft 1 book using 3 paper, 1 leather\ncraft 1 blue bed using 3 blue wool, 3 planks\ncraft 1 cartography table using 4 planks, 2 paper\ncraft 1 smithing table using 4 planks, 2 iron ingot\ncraft 1 lectern using 4 wooden slabs, 1 bookshelf\ncraft 4 spruce planks using 1 spruce logs\ncraft 4 oak planks using 1 oak logs\ncraft 1 chest using 8 planks\ncraft 1 composter using 7 wooden slabs\ncraft 1 bookshelf using 6 planks, 3 book\ncraft 3 paper using 3 sugar cane\ncraft 4 jungle planks using 1 jungle logs\ncraft 4 crimson planks using 1 crimson stems\ncraft 4 dark oak planks using 1 dark oak logs\ncraft 1 barrel using 6 planks, 2 wooden slabs\ncraft 1 enchanting table using 1 book, 4 obsidian, 2 diamond\ncraft 4 birch planks using 1 birch logs\ncraft 1 leather using 4 rabbit hide\ncraft 1 jukebox using 8 planks, 1 diamond",
+  "gold": [
+   "get 4 wooden slabs",
+   "get 2 acacia logs",
+   "craft 4 acacia planks using 1 acacia logs",
+   "craft 4 acacia planks using 1 acacia logs",
+   "get 9 sugar cane",
+   "craft 3 paper using 3 sugar cane",
+   "craft 3 paper using 3 sugar cane",
+   "craft 3 paper using 3 sugar cane",
+   "get 12 rabbit hide",
+   "craft 1 leather using 4 rabbit hide",
+   "craft 1 leather using 4 rabbit hide",
+   "craft 1 leather using 4 rabbit hide",
+   "craft 1 book using 3 paper, 1 leather",
+   "craft 1 book using 3 paper, 1 leather",
+   "craft 1 book using 3 paper, 1 leather",
+   "craft 1 bookshelf using 6 acacia planks, 3 book",
+   "craft 1 lectern using 4 wooden slabs, 1 bookshelf"
+  ],
+  "gold_len": 17,
+  "max_steps": 44
+ }
+]

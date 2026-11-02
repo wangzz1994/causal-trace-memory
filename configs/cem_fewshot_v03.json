@@ -1,0 +1,226 @@
+{
+  "examples": [
+    {
+      "game": "ep_0015",
+      "window_start": 25,
+      "covers": [
+        "no_such_location",
+        "not_at"
+      ],
+      "user": "Task: put a hot egg in fridge.\nRoom: You are in the middle of a room. Looking quickly around you, you see a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [\"countertop 1\", \"countertop 2\", \"cabinet 1\", \"cabinet 2\", \"cabinet 3\", \"cabinet 4\", \"cabinet 5\", \"cabinet 6\", \"cabinet 7\", \"cabinet 8\"], \"failures\": [{\"action\": \"open fridge 1\", \"cause\": \"unknown\"}]}\nNew steps:\n[25] > go to cabinet 9\nNothing happens.\n[26] > you arrive at cabinet 9. the cabinet 9 is closed\nNothing happens.\n[27] > open cabinet 9\nNothing happens.\n[28] > open cabinet 9\nNothing happens.\nJSON:",
+      "answer": {
+        "effects": [
+          {
+            "action": "go to cabinet 9",
+            "changed": false,
+            "location_after": "cabinet 8",
+            "holding_after": null
+          },
+          {
+            "action": "you arrive at cabinet 9. the cabinet 9 is closed",
+            "changed": false,
+            "location_after": "cabinet 8",
+            "holding_after": null
+          },
+          {
+            "action": "open cabinet 9",
+            "changed": false,
+            "location_after": "cabinet 8",
+            "holding_after": null
+          },
+          {
+            "action": "open cabinet 9",
+            "changed": false,
+            "location_after": "cabinet 8",
+            "holding_after": null
+          }
+        ],
+        "sightings": [],
+        "searched_empty": [],
+        "failures": [
+          {
+            "action": "go to cabinet 9",
+            "cause": "unknown",
+            "next_action": "open cabinet 9"
+          },
+          {
+            "action": "open cabinet 9",
+            "cause": "unknown"
+          }
+        ],
+        "trial_outcome": null
+      }
+    },
+    {
+      "game": "ep_0003",
+      "window_start": 20,
+      "covers": [
+        "close",
+        "not_holding"
+      ],
+      "user": "Task: put a hot mug in cabinet.\nRoom: You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\nCurrent ledger: {\"sightings\": [{\"entity\": \"mug 2\", \"location\": \"countertop 1\"}, {\"entity\": \"mug 1\", \"location\": \"countertop 1\"}], \"searched_empty\": [\"cabinet 1\", \"cabinet 2\", \"cabinet 3\", \"cabinet 4\"], \"failures\": [{\"action\": \"heat mug 1 with microwave 1\", \"cause\": \"unknown\"}, {\"action\": \"put mug 1 in/on cabinet 2\", \"cause\": \"unknown\"}, {\"action\": \"put mug 1 in/on cabinet 3\", \"cause\": \"unknown\"}]}\nNew steps:\n[20] > put mug 1 in/on cabinet 4\nNothing happens.\n[21] > think: It seems like there's an issue with putting the mug in the cabinets as they are either full or the action is not supported. I will close the cabinets and try again later if needed.\nOK.\n[22] > close cabinet 4\nYou close the cabinet 4.\n[23] > close cabinet 3\nNothing happens.\nJSON:",
+      "answer": {
+        "effects": [
+          {
+            "action": "put mug 1 in/on cabinet 4",
+            "changed": false,
+            "location_after": "cabinet 4",
+            "holding_after": null
+          },
+          {
+            "action": "close cabinet 4",
+            "changed": true,
+            "location_after": "cabinet 4",
+            "holding_after": null
+          },
+          {
+            "action": "close cabinet 3",
+            "changed": false,
+            "location_after": "cabinet 4",
+            "holding_after": null
+          }
+        ],
+        "sightings": [],
+        "searched_empty": [],
+        "failures": [
+          {
+            "action": "put mug 1 in/on cabinet 4",
+            "cause": "unknown",
+            "next_action": "close cabinet 4"
+          },
+          {
+            "action": "close cabinet 3",
+            "cause": "unknown",
+            "next_action": "close cabinet 2"
+          }
+        ],
+        "trial_outcome": null
+      }
+    },
+    {
+      "game": "ep_0001",
+      "window_start": 31,
+      "covers": [
+        "already_at"
+      ],
+      "user": "Task: examine the bowl with the desklamp.\nRoom: You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 17, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [\"drawer 1\", \"drawer 2\", \"drawer 3\", \"drawer 4\", \"drawer 5\", \"drawer 6\", \"drawer 7\", \"drawer 8\", \"drawer 9\", \"drawer 10\", \"drawer 11\", \"drawer 12\", \"drawer 13\", \"drawer 14\", \"drawer 15\", \"drawer 16\", \"drawer 17\"], \"failures\": [{\"action\": \"go to drawer 6\", \"cause\": \"unknown\"}, {\"action\": \"go to drawer 9\", \"cause\": \"unknown\"}]}\nNew steps:\n[31] > go to desk 1\nYou arrive at desk 1. On the desk 1, you see a alarmclock 1, a bowl 1, a keychain 1, and a mug 1.\n[32] > take bowl 1 from desk 1\nYou pick up the bowl 1 from the desk 1.\n[33] > think: Now I have the bowl 1. Next, I need to find a desklamp to examine the bowl.\nOK.\n[34] > go to desk 1\nNothing happens.\nJSON:",
+      "answer": {
+        "effects": [
+          {
+            "action": "go to desk 1",
+            "changed": true,
+            "location_after": "desk 1",
+            "holding_after": null
+          },
+          {
+            "action": "take bowl 1 from desk 1",
+            "changed": true,
+            "location_after": "desk 1",
+            "holding_after": "bowl 1"
+          },
+          {
+            "action": "go to desk 1",
+            "changed": false,
+            "location_after": "desk 1",
+            "holding_after": "bowl 1"
+          }
+        ],
+        "sightings": [
+          {
+            "entity": "bowl 1",
+            "location": "desk 1"
+          }
+        ],
+        "searched_empty": [],
+        "failures": [
+          {
+            "action": "go to desk 1",
+            "cause": "unknown",
+            "next_action": "take bowl 1 from desk 1"
+          }
+        ],
+        "trial_outcome": null
+      }
+    },
+    {
+      "game": "ep_0001",
+      "window_start": 1,
+      "covers": [
+        "search_miss"
+      ],
+      "user": "Task: examine the bowl with the desklamp.\nRoom: You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 17, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [], \"failures\": []}\nNew steps:\n[1] > go to drawer 1\nYou arrive at drawer 1. The drawer 1 is closed.\n[2] > open drawer 1\nYou open the drawer 1. The drawer 1 is open. In it, you see nothing.\n[3] > go to drawer 2\nYou arrive at drawer 2. The drawer 2 is closed.\n[4] > open drawer 2\nYou open the drawer 2. The drawer 2 is open. In it, you see nothing.\nJSON:",
+      "answer": {
+        "effects": [
+          {
+            "action": "go to drawer 1",
+            "changed": true,
+            "location_after": "drawer 1",
+            "holding_after": null
+          },
+          {
+            "action": "open drawer 1",
+            "changed": true,
+            "location_after": "drawer 1",
+            "holding_after": null
+          },
+          {
+            "action": "go to drawer 2",
+            "changed": true,
+            "location_after": "drawer 2",
+            "holding_after": null
+          },
+          {
+            "action": "open drawer 2",
+            "changed": true,
+            "location_after": "drawer 2",
+            "holding_after": null
+          }
+        ],
+        "sightings": [],
+        "searched_empty": [
+          "drawer 1",
+          "drawer 2"
+        ],
+        "failures": [],
+        "trial_outcome": null
+      }
+    },
+    {
+      "game": "ep_0001",
+      "window_start": 13,
+      "covers": [
+        "search_miss_with_objects"
+      ],
+      "user": "Task: examine the bowl with the desklamp.\nRoom: You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 17, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [\"drawer 1\", \"drawer 2\", \"drawer 3\", \"drawer 4\", \"drawer 5\", \"drawer 6\"], \"failures\": [{\"action\": \"go to drawer 6\", \"cause\": \"unknown\"}]}\nNew steps:\n[13] > open drawer 7\nYou open the drawer 7. The drawer 7 is open. In it, you see nothing.\n[14] > think: I will continue checking the drawers for a bowl. Next, I'll try drawer 8.\nOK.\n[15] > go to drawer 8\nYou arrive at drawer 8. The drawer 8 is closed.\n[16] > open drawer 8\nYou open the drawer 8. The drawer 8 is open. In it, you see a tissuebox 1.\nJSON:",
+      "answer": {
+        "effects": [
+          {
+            "action": "open drawer 7",
+            "changed": true,
+            "location_after": "drawer 7",
+            "holding_after": null
+          },
+          {
+            "action": "go to drawer 8",
+            "changed": true,
+            "location_after": "drawer 8",
+            "holding_after": null
+          },
+          {
+            "action": "open drawer 8",
+            "changed": true,
+            "location_after": "drawer 8",
+            "holding_after": null
+          }
+        ],
+        "sightings": [],
+        "searched_empty": [
+          "drawer 7",
+          "drawer 8"
+        ],
+        "failures": [],
+        "trial_outcome": null
+      }
+    }
+  ]
+}

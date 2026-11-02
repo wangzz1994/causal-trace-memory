@@ -1,0 +1,181 @@
+{
+ "examples": [
+  {
+   "game": "sw:find-non-living-thing:0",
+   "split": "train",
+   "window_start": 0,
+   "covers": [
+    "closed-door failure",
+    "door then move",
+    "focus after looking"
+   ],
+   "user": "Task: find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the kitchen.\nRoom: This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)\n\tA door to the workshop (that is closed)\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [], \"failures\": []}\nNew steps:\n[0] > go to kitchen\nThe door is not open.\n[1] > open door to kitchen\nThe door is now open.\n[2] > go to kitchen\nYou move to the kitchen.\n[3] > look around\nThis room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta red box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n[4] > focus on cupboard\nYou focus on the cupboard.\nJSON:",
+   "answer": {
+    "effects": [
+     {
+      "action": "go to kitchen",
+      "changed": false,
+      "location_after": "hallway",
+      "holding_after": null
+     },
+     {
+      "action": "open door to kitchen",
+      "changed": true,
+      "location_after": "hallway",
+      "holding_after": null
+     },
+     {
+      "action": "go to kitchen",
+      "changed": true,
+      "location_after": "kitchen",
+      "holding_after": null
+     },
+     {
+      "action": "look around",
+      "changed": true,
+      "location_after": "kitchen",
+      "holding_after": null
+     },
+     {
+      "action": "focus on cupboard",
+      "changed": true,
+      "location_after": "kitchen",
+      "holding_after": null
+     }
+    ],
+    "failures": [
+     {
+      "action": "go to kitchen",
+      "cause": "unknown",
+      "next_action": "open door to kitchen"
+     }
+    ],
+    "sightings": [
+     {
+      "entity": "cupboard",
+      "location": "kitchen"
+     }
+    ],
+    "searched_empty": [],
+    "trial_outcome": null
+   }
+  },
+  {
+   "game": "sw:identify-life-stages-2:0",
+   "split": "train",
+   "window_start": 0,
+   "covers": [
+    "unparsed action as failure",
+    "multi-room exploration"
+   ],
+   "user": "Task: focus on the life stages of the apple plant, starting from earliest to latest. The plants are located outside.\nRoom: This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)\n\tA door to the workshop (that is closed)\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [], \"failures\": []}\nNew steps:\n[0] > open door to greenhouse\nThe door is now open.\n[1] > go to greenhouse\nYou move to the greenhouse.\n[2] > pick up apple seed\nNo known action matches that input.\n[3] > open door to outside\nThe door is now open.\n[4] > go to outside\nYou move to the outside.\nJSON:",
+   "answer": {
+    "effects": [
+     {
+      "action": "open door to greenhouse",
+      "changed": true,
+      "location_after": "hallway",
+      "holding_after": null
+     },
+     {
+      "action": "go to greenhouse",
+      "changed": true,
+      "location_after": "greenhouse",
+      "holding_after": null
+     },
+     {
+      "action": "pick up apple seed",
+      "changed": false,
+      "location_after": "greenhouse",
+      "holding_after": null
+     },
+     {
+      "action": "open door to outside",
+      "changed": true,
+      "location_after": "greenhouse",
+      "holding_after": null
+     },
+     {
+      "action": "go to outside",
+      "changed": true,
+      "location_after": "outside",
+      "holding_after": null
+     }
+    ],
+    "failures": [
+     {
+      "action": "pick up apple seed",
+      "cause": "unknown",
+      "next_action": "open door to outside"
+     }
+    ],
+    "sightings": [],
+    "searched_empty": [],
+    "trial_outcome": null
+   }
+  },
+  {
+   "game": "sw:power-component:0",
+   "split": "train",
+   "window_start": 0,
+   "covers": [
+    "sighting",
+    "pick up -> holding",
+    "connect failure"
+   ],
+   "user": "Task: turn on the red light bulb. First, focus on the red light bulb. Then, create an electrical circuit that powers it on.\nRoom: This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)\n\tA door to the workshop (that is closed)\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [], \"failures\": []}\nNew steps:\n[0] > open door to workshop\nThe door is now open.\n[1] > go to workshop\nYou move to the workshop.\n[2] > look around\nThis room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue light bulb, which is off\n\ta electric buzzer, which is off\n\ta electric motor, which is off\n\ta gas generator, which is off\n\ta red light bulb, which is off\n\ta solar panel, which is off\n\ta table. On the table is: a battery, a black wire, a blue wire, a green light bulb, which is off, a orange wire, a switch, which is off, a violet light bulb, which is off, a yellow light bulb, which is off.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \nYou also see:\n\tA door to the hallway (that is open)\n[3] > pick up red light bulb\nYou move the red light bulb to the inventory.\n[4] > connect red light bulb to orange wire terminal 1\nConnections must specify specific points of contact on polarized electrical components (e.g. anode, cathode)\nJSON:",
+   "answer": {
+    "effects": [
+     {
+      "action": "open door to workshop",
+      "changed": true,
+      "location_after": "hallway",
+      "holding_after": null
+     },
+     {
+      "action": "go to workshop",
+      "changed": true,
+      "location_after": "workshop",
+      "holding_after": null
+     },
+     {
+      "action": "look around",
+      "changed": true,
+      "location_after": "workshop",
+      "holding_after": null
+     },
+     {
+      "action": "pick up red light bulb",
+      "changed": true,
+      "location_after": "workshop",
+      "holding_after": "red light bulb"
+     },
+     {
+      "action": "connect red light bulb to orange wire terminal 1",
+      "changed": false,
+      "location_after": "workshop",
+      "holding_after": "red light bulb"
+     }
+    ],
+    "failures": [
+     {
+      "action": "connect red light bulb to orange wire terminal 1",
+      "cause": "unknown"
+     }
+    ],
+    "sightings": [
+     {
+      "entity": "red light bulb",
+      "location": "workshop"
+     },
+     {
+      "entity": "battery",
+      "location": "table"
+     }
+    ],
+    "searched_empty": [],
+    "trial_outcome": null
+   }
+  }
+ ]
+}

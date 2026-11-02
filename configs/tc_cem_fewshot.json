@@ -1,0 +1,199 @@
+{
+ "examples": [
+  {
+   "game": "tc:201",
+   "split": "train",
+   "covers": [
+    "get of a craftable item",
+    "crafting an intermediate"
+   ],
+   "user": "Task: craft target\nRoom: Crafting commands:\ncraft 1 hay block using 9 wheat\ncraft 1 observer using 1 quartz, 2 redstone, 6 cobblestone\ncraft 1 repeater using 2 redstone torch, 1 redstone, 3 stone\ncraft 6 powered rail using 1 redstone, 1 stick, 6 gold ingot\ncraft 1 compass using 4 iron ingot, 1 redstone\ncraft 1 redstone lamp using 4 redstone, 1 glowstone\ncraft 1 dropper using 1 redstone, 7 cobblestone\ncraft 1 redstone torch using 1 stick, 1 redstone\ncraft 1 target using 1 hay block, 4 redstone\ncraft 1 bread using 3 wheat\ncraft 1 dispenser using 1 redstone, 7 cobblestone, 1 bow\ncraft 1 note block using 8 planks, 1 redstone\n\nGoal: craft target.\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [], \"failures\": []}\nNew steps:\n[0] > get 1 hay block\nCould not find hay block\n[1] > think: hay block must be crafted from 9 wheat.\nOK.\n[2] > get 9 wheat\nGot 9 wheat\n[3] > craft 1 hay block using 9 wheat\nCrafted 1 minecraft:hay_block\n[4] > get 4 redstone\nGot 4 redstone\nJSON:",
+   "answer": {
+    "sightings": [
+     {
+      "entity": "wheat",
+      "location": "inventory"
+     },
+     {
+      "entity": "hay block",
+      "location": "inventory"
+     },
+     {
+      "entity": "redstone",
+      "location": "inventory"
+     }
+    ],
+    "searched_empty": [],
+    "effects": [
+     {
+      "action": "get 1 hay block",
+      "changed": false,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "get 9 wheat",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "craft 1 hay block using 9 wheat",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "get 4 redstone",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     }
+    ],
+    "failures": [
+     {
+      "action": "get 1 hay block",
+      "cause": "unknown",
+      "next_action": "get 9 wheat"
+     }
+    ],
+    "trial_outcome": null
+   }
+  },
+  {
+   "game": "tc:497",
+   "split": "train",
+   "covers": [
+    "generic ingredient",
+    "wrong count",
+    "inventory"
+   ],
+   "user": "Task: craft trapped chest\nRoom: Crafting commands:\ncraft 4 dark oak planks using 1 dark oak logs\ncraft 4 birch planks using 1 birch logs\ncraft 4 crimson planks using 1 crimson stems\ncraft 4 spruce planks using 1 spruce logs\ncraft 4 jungle planks using 1 jungle logs\ncraft 3 dark oak fence using 2 stick, 4 dark oak planks\ncraft 1 diamond sword using 1 stick, 2 diamond\ncraft 4 stick using 2 planks\ncraft 4 oak planks using 1 oak logs\ncraft 1 piston using 1 redstone, 4 cobblestone, 3 planks, 1 iron ingot\ncraft 1 stick using 2 bamboo\ncraft 1 chest using 8 planks\ncraft 4 warped planks using 1 warped stems\ncraft 1 item frame using 8 stick, 1 leather\ncraft 1 yellow bed using 3 yellow wool, 3 planks\ncraft 2 tripwire hook using 1 planks, 1 stick, 1 iron ingot\ncraft 1 wooden hoe using 2 stick, 2 planks\ncraft 1 bow using 3 stick, 3 string\ncraft 1 trapped chest using 1 chest, 1 tripwire hook\ncraft 4 acacia planks using 1 acacia logs\ncraft 6 scaffolding using 1 string, 6 bamboo\ncraft 1 red bed using 3 red wool, 3 planks\ncraft 1 purple bed using 3 purple wool, 3 planks\n\nGoal: craft trapped chest.\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [], \"failures\": []}\nNew steps:\n[0] > get 3 oak logs\nGot 3 oak logs\n[1] > craft 4 oak planks using 1 oak logs\nCrafted 4 minecraft:oak_planks\n[2] > craft 4 stick using 2 planks\nCould not find enough items to craft minecraft:stick\n[3] > craft 4 stick using 1 oak planks\nCould not find a valid recipe for ItemTagWithCount(item_tag=ItemTag(tag=None, item_id='minecraft:stick'), count=4)\n[4] > craft 4 stick using 2 oak planks\nCrafted 4 minecraft:stick\n[5] > inventory\nInventory: [oak logs] (2) [oak planks] (2) [stick] (4)\nJSON:",
+   "answer": {
+    "sightings": [
+     {
+      "entity": "oak logs",
+      "location": "inventory"
+     },
+     {
+      "entity": "oak planks",
+      "location": "inventory"
+     },
+     {
+      "entity": "stick",
+      "location": "inventory"
+     }
+    ],
+    "searched_empty": [],
+    "effects": [
+     {
+      "action": "get 3 oak logs",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "craft 4 oak planks using 1 oak logs",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "craft 4 stick using 2 planks",
+      "changed": false,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "craft 4 stick using 1 oak planks",
+      "changed": false,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "craft 4 stick using 2 oak planks",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "inventory",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     }
+    ],
+    "failures": [
+     {
+      "action": "craft 4 stick using 2 planks",
+      "cause": "unknown",
+      "next_action": "craft 4 stick using 1 oak planks"
+     },
+     {
+      "action": "craft 4 stick using 1 oak planks",
+      "cause": "unknown",
+      "next_action": "craft 4 stick using 2 oak planks"
+     }
+    ],
+    "trial_outcome": null
+   }
+  },
+  {
+   "game": "tc:201",
+   "split": "train",
+   "covers": [
+    "missing ingredient",
+    "repeated failure",
+    "trial end"
+   ],
+   "user": "Task: craft target\nRoom: Crafting commands:\ncraft 1 hay block using 9 wheat\ncraft 1 observer using 1 quartz, 2 redstone, 6 cobblestone\ncraft 1 repeater using 2 redstone torch, 1 redstone, 3 stone\ncraft 6 powered rail using 1 redstone, 1 stick, 6 gold ingot\ncraft 1 compass using 4 iron ingot, 1 redstone\ncraft 1 redstone lamp using 4 redstone, 1 glowstone\ncraft 1 dropper using 1 redstone, 7 cobblestone\ncraft 1 redstone torch using 1 stick, 1 redstone\ncraft 1 target using 1 hay block, 4 redstone\ncraft 1 bread using 3 wheat\ncraft 1 dispenser using 1 redstone, 7 cobblestone, 1 bow\ncraft 1 note block using 8 planks, 1 redstone\n\nGoal: craft target.\nCurrent ledger: {\"sightings\": [], \"searched_empty\": [], \"failures\": []}\nNew steps:\n[24] > get 9 wheat\nGot 9 wheat\n[25] > craft 1 hay block using 9 wheat\nCrafted 1 minecraft:hay_block\n[26] > craft 1 target using 1 hay block, 4 redstone\nCould not find enough items to craft minecraft:target\n[27] > craft 1 target using 1 hay block, 4 redstone\nCould not find enough items to craft minecraft:target\n[28] Trial 1 ended without success. The environment has been reset to the same initial state. Trial 2 begins.\nJSON:",
+   "answer": {
+    "sightings": [
+     {
+      "entity": "wheat",
+      "location": "inventory"
+     },
+     {
+      "entity": "hay block",
+      "location": "inventory"
+     }
+    ],
+    "searched_empty": [],
+    "effects": [
+     {
+      "action": "get 9 wheat",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "craft 1 hay block using 9 wheat",
+      "changed": true,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "craft 1 target using 1 hay block, 4 redstone",
+      "changed": false,
+      "location_after": null,
+      "holding_after": null
+     },
+     {
+      "action": "craft 1 target using 1 hay block, 4 redstone",
+      "changed": false,
+      "location_after": null,
+      "holding_after": null
+     }
+    ],
+    "failures": [
+     {
+      "action": "craft 1 target using 1 hay block, 4 redstone",
+      "cause": "unknown",
+      "next_action": null
+     }
+    ],
+    "trial_outcome": "Trial failed: got 9 wheat and crafted 1 hay block, but never fetched the 4 redstone needed to craft the target."
+   }
+  }
+ ]
+}

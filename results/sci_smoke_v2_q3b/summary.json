@@ -1,0 +1,132 @@
+{
+  "env": "sciworld",
+  "sw_prompt": "v2",
+  "memory": "full",
+  "model": "/workspace/models/Qwen2.5-3B-Instruct",
+  "show_admissible": false,
+  "episodes": [
+    {
+      "idx": 0,
+      "task_type": "boil",
+      "gamefile": "sw:boil:27",
+      "won": false,
+      "n_steps": 31,
+      "elapsed": 16.445247411727905,
+      "total_prompt_tokens": 47752,
+      "max_prompt_tokens": 1761,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 4
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 14
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 13
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 78
+    },
+    {
+      "idx": 1,
+      "task_type": "boil",
+      "gamefile": "sw:boil:29",
+      "won": false,
+      "n_steps": 234,
+      "elapsed": 141.98243522644043,
+      "total_prompt_tokens": 631150,
+      "max_prompt_tokens": 4022,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 78
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 78
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 78
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 78
+    },
+    {
+      "idx": 2,
+      "task_type": "find-animal",
+      "gamefile": "sw:find-animal:242",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 67.5733847618103,
+      "total_prompt_tokens": 189848,
+      "max_prompt_tokens": 2937,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 3,
+      "task_type": "chemistry-mix",
+      "gamefile": "sw:chemistry-mix:27",
+      "won": false,
+      "n_steps": 80,
+      "elapsed": 38.997838735580444,
+      "total_prompt_tokens": 156185,
+      "max_prompt_tokens": 2540,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 29
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 28
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 23
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 46
+    }
+  ],
+  "trials": 3,
+  "max_steps_per_trial": 50,
+  "total_elapsed": 266.3081932067871
+}

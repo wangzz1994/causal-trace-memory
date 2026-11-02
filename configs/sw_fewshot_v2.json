@@ -1,0 +1,57 @@
+{
+ "templates": [
+  "activate OBJ",
+  "close OBJ",
+  "connect OBJ to OBJ",
+  "deactivate OBJ",
+  "disconnect OBJ",
+  "dunk OBJ in OBJ",
+  "eat OBJ",
+  "flush OBJ",
+  "focus on OBJ",
+  "go OBJ",
+  "inventory",
+  "look around",
+  "look at OBJ",
+  "look in OBJ",
+  "mix OBJ",
+  "move OBJ to OBJ",
+  "open OBJ",
+  "pick up OBJ",
+  "pour OBJ in OBJ",
+  "put down OBJ",
+  "read OBJ",
+  "use OBJ on OBJ",
+  "wait",
+  "wait1"
+ ],
+ "examples": [
+  {
+   "task_type": "find-non-living-thing",
+   "variation": 0,
+   "split": "train",
+   "n_actions": 5,
+   "truncated_at_focus": false,
+   "final_score": 100,
+   "text": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)\n\tA door to the workshop (that is closed)\nYour task is to: find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the kitchen.\n> open door to kitchen\nThe door is now open.\n> go to kitchen\nYou move to the kitchen.\n> look around\nThis room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta red box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n> focus on cupboard\nYou focus on the cupboard.\n> move cupboard to red box\nYou move the cupboard to the red box."
+  },
+  {
+   "task_type": "identify-life-stages-2",
+   "variation": 0,
+   "split": "train",
+   "n_actions": 6,
+   "truncated_at_focus": true,
+   "final_score": 33,
+   "text": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)\n\tA door to the workshop (that is closed)\nYour task is to: focus on the life stages of the apple plant, starting from earliest to latest. The plants are located outside.\n> open door to kitchen\nThe door is now open.\n> go to kitchen\nYou move to the kitchen.\n> open door to outside\nThe door is now open.\n> go to outside\nYou move to the outside.\n> look around\nThis outside location is called the outside. Here you see: \n\tthe agent\n\ta substance called air\n\tan axe\n\ta blue jay egg\n\ta juvenile blue jay\n\ta adult blue jay\n\ta hatchling blue jay\n\ta dead blue jay\n\ta fire pit (containing nothing)\n\ta fountain (containing a substance called water)\n\tthe ground\n\ta self watering flower pot 4 (containing a apple seed, soil, a substance called water)\n\ta self watering flower pot 5 (containing a dead apple tree, soil, a substance called water)\n\ta self watering flower pot 6 (containing a apple tree in the seedling stage, soil, a substance called water)\n\ta self watering flower pot 7 (containing a apple tree in the adult stage, soil)\n\ta self watering flower pot 9 (containing a apple tree in the reproducing stage, soil)\n\ta substance called wood\nYou also see:\n\tA door to the foundry (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is open)\n> focus on apple seed in the seed stage in self watering flower pot 4\nYou focus on the apple seed."
+  }
+ ],
+ "audit": {
+  "n_actions": 11,
+  "not_verbatim": [
+   [
+    "identify-life-stages-2",
+    "focus on apple seed in the seed stage in self watering flower pot 4"
+   ]
+  ]
+ }
+}

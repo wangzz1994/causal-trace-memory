@@ -1,0 +1,71 @@
+{
+  "env": "sciworld",
+  "memory": "full",
+  "model": "/workspace/models/Qwen2.5-7B-Instruct",
+  "show_admissible": false,
+  "episodes": [
+    {
+      "idx": 0,
+      "task_type": "boil",
+      "gamefile": "sw:boil:27",
+      "won": false,
+      "n_steps": 3,
+      "elapsed": 5.360703468322754,
+      "total_prompt_tokens": 4242,
+      "max_prompt_tokens": 1453,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 1
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 1
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 1
+        }
+      ],
+      "init_state_identical": false,
+      "max_steps_per_trial": 78
+    },
+    {
+      "idx": 1,
+      "task_type": "boil",
+      "gamefile": "sw:boil:29",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 117.85559320449829,
+      "total_prompt_tokens": 222801,
+      "max_prompt_tokens": 3516,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 7
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 78
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 5
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 78
+    }
+  ],
+  "trials": 3,
+  "max_steps_per_trial": 40,
+  "total_elapsed": 124.06210780143738
+}
