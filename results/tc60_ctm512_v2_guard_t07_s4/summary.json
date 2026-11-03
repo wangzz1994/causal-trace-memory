@@ -1,0 +1,1611 @@
+{
+  "temperature": 0.7,
+  "seed": 4,
+  "env": "textcraft",
+  "sw_prompt": null,
+  "sw_action_align": false,
+  "memory": "ctm",
+  "model": "/workspace/models/Qwen2.5-7B-Instruct",
+  "show_admissible": false,
+  "episodes": [
+    {
+      "idx": 0,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:199",
+      "won": true,
+      "n_steps": 47,
+      "elapsed": 57.03285837173462,
+      "total_prompt_tokens": 87243,
+      "max_prompt_tokens": 2025,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 17
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 1,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:230",
+      "won": true,
+      "n_steps": 9,
+      "elapsed": 7.258983850479126,
+      "total_prompt_tokens": 14134,
+      "max_prompt_tokens": 1692,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 9
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 2,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:395",
+      "won": true,
+      "n_steps": 8,
+      "elapsed": 9.466394424438477,
+      "total_prompt_tokens": 12727,
+      "max_prompt_tokens": 1729,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 8
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 3,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:224",
+      "won": true,
+      "n_steps": 6,
+      "elapsed": 7.111155271530151,
+      "total_prompt_tokens": 9194,
+      "max_prompt_tokens": 1638,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 6
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 4,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:271",
+      "won": true,
+      "n_steps": 49,
+      "elapsed": 63.14773631095886,
+      "total_prompt_tokens": 88910,
+      "max_prompt_tokens": 1954,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 19
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 5,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:154",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 142.6389286518097,
+      "total_prompt_tokens": 177548,
+      "max_prompt_tokens": 2069,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 6,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:187",
+      "won": true,
+      "n_steps": 13,
+      "elapsed": 16.775213956832886,
+      "total_prompt_tokens": 23054,
+      "max_prompt_tokens": 2013,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 13
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 7,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:226",
+      "won": true,
+      "n_steps": 24,
+      "elapsed": 27.60823345184326,
+      "total_prompt_tokens": 41721,
+      "max_prompt_tokens": 1907,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 24
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 8,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:182",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 155.54669451713562,
+      "total_prompt_tokens": 175957,
+      "max_prompt_tokens": 2049,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 9,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:258",
+      "won": true,
+      "n_steps": 78,
+      "elapsed": 160.75878596305847,
+      "total_prompt_tokens": 140005,
+      "max_prompt_tokens": 1893,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 10,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:411",
+      "won": true,
+      "n_steps": 8,
+      "elapsed": 15.032973289489746,
+      "total_prompt_tokens": 13487,
+      "max_prompt_tokens": 1856,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 8
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 11,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:215",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 165.0404508113861,
+      "total_prompt_tokens": 178276,
+      "max_prompt_tokens": 2071,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 12,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:149",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 154.11197972297668,
+      "total_prompt_tokens": 158823,
+      "max_prompt_tokens": 1865,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 13,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:206",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 97.13580131530762,
+      "total_prompt_tokens": 150129,
+      "max_prompt_tokens": 1844,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 14,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:336",
+      "won": true,
+      "n_steps": 30,
+      "elapsed": 43.163471698760986,
+      "total_prompt_tokens": 53199,
+      "max_prompt_tokens": 1865,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 15,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:161",
+      "won": true,
+      "n_steps": 10,
+      "elapsed": 13.982034683227539,
+      "total_prompt_tokens": 16857,
+      "max_prompt_tokens": 1878,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 10
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 16,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:406",
+      "won": true,
+      "n_steps": 30,
+      "elapsed": 34.13597774505615,
+      "total_prompt_tokens": 54923,
+      "max_prompt_tokens": 1961,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 17,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:327",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 135.52669668197632,
+      "total_prompt_tokens": 182006,
+      "max_prompt_tokens": 2134,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 18,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:403",
+      "won": true,
+      "n_steps": 44,
+      "elapsed": 62.398207664489746,
+      "total_prompt_tokens": 85341,
+      "max_prompt_tokens": 2072,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 14
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 19,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:260",
+      "won": true,
+      "n_steps": 18,
+      "elapsed": 21.142045497894287,
+      "total_prompt_tokens": 29681,
+      "max_prompt_tokens": 1811,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 20,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:326",
+      "won": true,
+      "n_steps": 15,
+      "elapsed": 18.8000967502594,
+      "total_prompt_tokens": 24935,
+      "max_prompt_tokens": 1835,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 15
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 21,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:375",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 153.36080861091614,
+      "total_prompt_tokens": 178406,
+      "max_prompt_tokens": 2078,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 22,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:194",
+      "won": true,
+      "n_steps": 48,
+      "elapsed": 68.47817182540894,
+      "total_prompt_tokens": 89168,
+      "max_prompt_tokens": 1955,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 18
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 23,
+      "task_type": "textcraft_d2",
+      "gamefile": "tc:279",
+      "won": true,
+      "n_steps": 9,
+      "elapsed": 14.724364519119263,
+      "total_prompt_tokens": 14244,
+      "max_prompt_tokens": 1814,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 9
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 24,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:463",
+      "won": false,
+      "n_steps": 114,
+      "elapsed": 160.73283767700195,
+      "total_prompt_tokens": 228495,
+      "max_prompt_tokens": 2114,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 38
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 38
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 38
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 38
+    },
+    {
+      "idx": 25,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:424",
+      "won": false,
+      "n_steps": 168,
+      "elapsed": 235.54851269721985,
+      "total_prompt_tokens": 341769,
+      "max_prompt_tokens": 2118,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 56
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 56
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 56
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 56
+    },
+    {
+      "idx": 26,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:494",
+      "won": true,
+      "n_steps": 71,
+      "elapsed": 96.04446315765381,
+      "total_prompt_tokens": 135958,
+      "max_prompt_tokens": 2017,
+      "won_at_trial": 3,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 27,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:523",
+      "won": true,
+      "n_steps": 17,
+      "elapsed": 28.657314777374268,
+      "total_prompt_tokens": 30951,
+      "max_prompt_tokens": 1989,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 17
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 28,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:440",
+      "won": true,
+      "n_steps": 43,
+      "elapsed": 51.59968638420105,
+      "total_prompt_tokens": 82252,
+      "max_prompt_tokens": 2011,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 13
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 29,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:501",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 102.37176489830017,
+      "total_prompt_tokens": 169733,
+      "max_prompt_tokens": 2021,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 30,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:453",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 125.47631931304932,
+      "total_prompt_tokens": 165769,
+      "max_prompt_tokens": 1938,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 31,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:469",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 69.5439920425415,
+      "total_prompt_tokens": 176902,
+      "max_prompt_tokens": 2085,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 32,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:467",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 72.56338858604431,
+      "total_prompt_tokens": 171013,
+      "max_prompt_tokens": 2010,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 33,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:489",
+      "won": false,
+      "n_steps": 96,
+      "elapsed": 118.9495141506195,
+      "total_prompt_tokens": 190990,
+      "max_prompt_tokens": 2103,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 32
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 32
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 32
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 32
+    },
+    {
+      "idx": 34,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:507",
+      "won": false,
+      "n_steps": 114,
+      "elapsed": 180.7276530265808,
+      "total_prompt_tokens": 240320,
+      "max_prompt_tokens": 2218,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 38
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 38
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 38
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 38
+    },
+    {
+      "idx": 35,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:447",
+      "won": false,
+      "n_steps": 102,
+      "elapsed": 140.47857284545898,
+      "total_prompt_tokens": 207776,
+      "max_prompt_tokens": 2174,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 34
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 34
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 34
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 34
+    },
+    {
+      "idx": 36,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:479",
+      "won": true,
+      "n_steps": 21,
+      "elapsed": 29.05190086364746,
+      "total_prompt_tokens": 38858,
+      "max_prompt_tokens": 2013,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 21
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 37,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:482",
+      "won": true,
+      "n_steps": 28,
+      "elapsed": 37.78889489173889,
+      "total_prompt_tokens": 55181,
+      "max_prompt_tokens": 2083,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 28
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 38,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:502",
+      "won": false,
+      "n_steps": 96,
+      "elapsed": 139.85512351989746,
+      "total_prompt_tokens": 178900,
+      "max_prompt_tokens": 1964,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 32
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 32
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 32
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 32
+    },
+    {
+      "idx": 39,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:485",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 108.08399200439453,
+      "total_prompt_tokens": 166174,
+      "max_prompt_tokens": 1966,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 40,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:519",
+      "won": true,
+      "n_steps": 22,
+      "elapsed": 23.155664682388306,
+      "total_prompt_tokens": 41108,
+      "max_prompt_tokens": 2044,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 22
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 41,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:514",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 112.74673771858215,
+      "total_prompt_tokens": 160816,
+      "max_prompt_tokens": 1941,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 42,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:465",
+      "won": true,
+      "n_steps": 59,
+      "elapsed": 76.18030762672424,
+      "total_prompt_tokens": 103235,
+      "max_prompt_tokens": 1862,
+      "won_at_trial": 2,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": true,
+          "n_steps": 29
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 43,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:439",
+      "won": false,
+      "n_steps": 126,
+      "elapsed": 235.05003881454468,
+      "total_prompt_tokens": 288474,
+      "max_prompt_tokens": 2371,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 42
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 42
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 42
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 42
+    },
+    {
+      "idx": 44,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:490",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 130.45324444770813,
+      "total_prompt_tokens": 169543,
+      "max_prompt_tokens": 1976,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 45,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:515",
+      "won": false,
+      "n_steps": 180,
+      "elapsed": 278.99522733688354,
+      "total_prompt_tokens": 407569,
+      "max_prompt_tokens": 2351,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 60
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 60
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 60
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 60
+    },
+    {
+      "idx": 46,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:477",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 126.12243247032166,
+      "total_prompt_tokens": 169108,
+      "max_prompt_tokens": 2010,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 47,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:517",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 144.5807785987854,
+      "total_prompt_tokens": 242615,
+      "max_prompt_tokens": 2825,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 48,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:432",
+      "won": false,
+      "n_steps": 144,
+      "elapsed": 220.1177396774292,
+      "total_prompt_tokens": 312936,
+      "max_prompt_tokens": 2253,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 48
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 48
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 48
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 48
+    },
+    {
+      "idx": 49,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:457",
+      "won": true,
+      "n_steps": 24,
+      "elapsed": 33.074790716171265,
+      "total_prompt_tokens": 46645,
+      "max_prompt_tokens": 2080,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 24
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 50,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:450",
+      "won": false,
+      "n_steps": 120,
+      "elapsed": 227.80368757247925,
+      "total_prompt_tokens": 231109,
+      "max_prompt_tokens": 1996,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 40
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 40
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 40
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 40
+    },
+    {
+      "idx": 51,
+      "task_type": "textcraft_d3",
+      "gamefile": "tc:435",
+      "won": true,
+      "n_steps": 11,
+      "elapsed": 17.600667715072632,
+      "total_prompt_tokens": 19309,
+      "max_prompt_tokens": 1955,
+      "won_at_trial": 1,
+      "trials": [
+        {
+          "trial": 1,
+          "won": true,
+          "n_steps": 11
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 52,
+      "task_type": "textcraft_d4",
+      "gamefile": "tc:542",
+      "won": false,
+      "n_steps": 132,
+      "elapsed": 194.73597359657288,
+      "total_prompt_tokens": 264202,
+      "max_prompt_tokens": 2094,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 44
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 44
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 44
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 44
+    },
+    {
+      "idx": 53,
+      "task_type": "textcraft_d4",
+      "gamefile": "tc:539",
+      "won": false,
+      "n_steps": 102,
+      "elapsed": 150.32170343399048,
+      "total_prompt_tokens": 194053,
+      "max_prompt_tokens": 1992,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 34
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 34
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 34
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 34
+    },
+    {
+      "idx": 54,
+      "task_type": "textcraft_d4",
+      "gamefile": "tc:543",
+      "won": false,
+      "n_steps": 144,
+      "elapsed": 254.26603627204895,
+      "total_prompt_tokens": 277888,
+      "max_prompt_tokens": 2017,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 48
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 48
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 48
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 48
+    },
+    {
+      "idx": 55,
+      "task_type": "textcraft_d4",
+      "gamefile": "tc:533",
+      "won": false,
+      "n_steps": 180,
+      "elapsed": 240.53652048110962,
+      "total_prompt_tokens": 370855,
+      "max_prompt_tokens": 2143,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 60
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 60
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 60
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 60
+    },
+    {
+      "idx": 56,
+      "task_type": "textcraft_d4",
+      "gamefile": "tc:540",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 128.73582768440247,
+      "total_prompt_tokens": 178669,
+      "max_prompt_tokens": 2095,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 57,
+      "task_type": "textcraft_d4",
+      "gamefile": "tc:538",
+      "won": false,
+      "n_steps": 180,
+      "elapsed": 323.16250801086426,
+      "total_prompt_tokens": 376219,
+      "max_prompt_tokens": 2212,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 60
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 60
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 60
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 60
+    },
+    {
+      "idx": 58,
+      "task_type": "textcraft_d4",
+      "gamefile": "tc:536",
+      "won": false,
+      "n_steps": 90,
+      "elapsed": 137.63167929649353,
+      "total_prompt_tokens": 169913,
+      "max_prompt_tokens": 2001,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 30
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 30
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 30
+    },
+    {
+      "idx": 59,
+      "task_type": "textcraft_d4",
+      "gamefile": "tc:534",
+      "won": false,
+      "n_steps": 180,
+      "elapsed": 255.12445402145386,
+      "total_prompt_tokens": 374104,
+      "max_prompt_tokens": 2164,
+      "won_at_trial": null,
+      "trials": [
+        {
+          "trial": 1,
+          "won": false,
+          "n_steps": 60
+        },
+        {
+          "trial": 2,
+          "won": false,
+          "n_steps": 60
+        },
+        {
+          "trial": 3,
+          "won": false,
+          "n_steps": 60
+        }
+      ],
+      "init_state_identical": true,
+      "max_steps_per_trial": 60
+    }
+  ],
+  "ledger_fit": "v2",
+  "stall_guard": {
+    "variant": "G2",
+    "think": 6,
+    "rep": 4
+  },
+  "trials": 3,
+  "max_steps_per_trial": 50,
+  "total_elapsed": 6652.425945043564
+}

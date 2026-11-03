@@ -1532,3 +1532,217 @@ One section per finished segment (strict SR = env win + completing action). McNe
 - McNemar vs full (mt140_q3b_full): +41 / -13, p = 0.000
 - McNemar vs sw512 (mt140_q3b_sw512): +35 / -13, p = 0.002
 - McNemar vs ctm512 (mt140_q3b_ctm512): +7 / -4, p = 0.549
+
+## tc60_ctm512_v2_t07_s5 — DONE — 2026-11-02 06:46 UTC
+- games: 60; strict SR 33.3% [95% CI 21.7, 45.0]; elapsed 1.16 h
+- env SR@k: @1 28.3%, @2 30.0%, @3 33.3%
+- McNemar vs full (tc60_full): +10 / -3, p = 0.092
+- McNemar vs sw512 (tc60_sw512): +9 / -7, p = 0.804
+- McNemar vs ctm512 (tc60_ctm512): +5 / -6, p = 1.000
+- McNemar vs tc60_ctm512_cem4 (tc60_ctm512_cem4): +5 / -6, p = 1.000
+- McNemar vs tc60_ctm512_v2 (tc60_ctm512_v2): +5 / -7, p = 0.774
+
+## tc60_ctm512_v2_guard_t07_s4 — DONE — 2026-11-02 07:17 UTC
+- games: 60; strict SR 43.3% [95% CI 30.0, 56.7]; elapsed 1.85 h
+- env SR@k: @1 30.0%, @2 40.0%, @3 43.3%
+- McNemar vs full (tc60_full): +15 / -2, p = 0.002
+- McNemar vs sw512 (tc60_sw512): +11 / -3, p = 0.057
+- McNemar vs ctm512 (tc60_ctm512): +8 / -3, p = 0.227
+- McNemar vs tc60_ctm512_cem4 (tc60_ctm512_cem4): +8 / -3, p = 0.227
+- McNemar vs tc60_ctm512_v2 (tc60_ctm512_v2): +8 / -4, p = 0.388
+- McNemar vs tc60_ctm512_v2_t07_s4 (tc60_ctm512_v2_t07_s4): +4 / -1, p = 0.375
+
+## tc60_retry_nomem_t07_s5 — DONE — 2026-11-02 07:48 UTC
+- games: 60; strict SR 31.7% [95% CI 20.0, 43.3]; elapsed 1.00 h
+- env SR@k: @1 15.0%, @2 26.7%, @3 31.7%
+- McNemar vs full (tc60_full): +8 / -2, p = 0.109
+- McNemar vs sw512 (tc60_sw512): +5 / -4, p = 1.000
+- McNemar vs ctm512 (tc60_ctm512): +6 / -8, p = 0.791
+- McNemar vs tc60_ctm512_cem4 (tc60_ctm512_cem4): +4 / -6, p = 0.754
+- McNemar vs tc60_ctm512_v2 (tc60_ctm512_v2): +4 / -7, p = 0.549
+
+## mt140_rs512_a1_t07_s1 — DONE — 2026-11-02 09:07 UTC
+- games: 140; strict SR 51.4% [95% CI 42.9, 60.0]; elapsed 1.30 h
+- env SR@k: @1 54.3%, @2 54.3%, @3 54.3%
+- McNemar vs full (mt140_full): +17 / -23, p = 0.430
+- McNemar vs sw512 (mt140_sw512): +7 / -32, p = 0.000
+- McNemar vs ctm512 (mt140_ctm512): +3 / -42, p = 0.000
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +4 / -43, p = 0.000
+- McNemar vs mt140_ctm512_t07_s1 (mt140_ctm512_t07_s1): +2 / -38, p = 0.000
+- McNemar vs mt140_sw512_t07_s1 (mt140_sw512_t07_s1): +1 / -23, p = 0.000
+
+## tc60_ctm512_v2_guard_t07_s5 — DONE — 2026-11-02 09:14 UTC
+- games: 60; strict SR 33.3% [95% CI 21.7, 45.0]; elapsed 1.93 h
+- env SR@k: @1 28.3%, @2 31.7%, @3 33.3%
+- McNemar vs full (tc60_full): +10 / -3, p = 0.092
+- McNemar vs sw512 (tc60_sw512): +9 / -7, p = 0.804
+- McNemar vs ctm512 (tc60_ctm512): +6 / -7, p = 1.000
+- McNemar vs tc60_ctm512_cem4 (tc60_ctm512_cem4): +5 / -6, p = 1.000
+- McNemar vs tc60_ctm512_v2 (tc60_ctm512_v2): +6 / -8, p = 0.791
+- McNemar vs tc60_ctm512_v2_t07_s5 (tc60_ctm512_v2_t07_s5): +2 / -2, p = 1.000
+
+## mt140_q3b_ctm512_guard_t07_s1 — DONE — 2026-11-02 10:06 UTC
+- games: 140; strict SR 49.3% [95% CI 40.7, 57.9]; elapsed 3.93 h
+- env SR@k: @1 24.3%, @2 40.7%, @3 52.1%
+- McNemar vs full (mt140_q3b_full): +40 / -15, p = 0.001
+- McNemar vs sw512 (mt140_q3b_sw512): +34 / -15, p = 0.009
+- McNemar vs ctm512 (mt140_q3b_ctm512): +23 / -23, p = 1.000
+
+## mt140_rs512_a1_t07_s2 — DONE — 2026-11-02 10:29 UTC
+- games: 140; strict SR 51.4% [95% CI 42.9, 60.0]; elapsed 1.34 h
+- env SR@k: @1 52.9%, @2 52.9%, @3 52.9%
+- McNemar vs full (mt140_full): +18 / -24, p = 0.441
+- McNemar vs sw512 (mt140_sw512): +8 / -33, p = 0.000
+- McNemar vs ctm512 (mt140_ctm512): +6 / -45, p = 0.000
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +5 / -44, p = 0.000
+- McNemar vs mt140_ctm512_t07_s2 (mt140_ctm512_t07_s2): +5 / -41, p = 0.000
+- McNemar vs mt140_sw512_t07_s2 (mt140_sw512_t07_s2): +0 / -23, p = 0.000
+
+## mt140_ctm256_t07_s1 — DONE — 2026-11-02 11:53 UTC
+- games: 140; strict SR 72.9% [95% CI 65.7, 80.0]; elapsed 2.62 h
+- env SR@k: @1 62.9%, @2 72.9%, @3 77.1%
+- McNemar vs full (mt140_full): +34 / -10, p = 0.000
+- McNemar vs sw512 (mt140_sw512): +16 / -11, p = 0.442
+- McNemar vs ctm512 (mt140_ctm512): +7 / -16, p = 0.093
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +11 / -20, p = 0.150
+
+## mt140_sw256_t07_s1 — DONE — 2026-11-02 12:10 UTC
+- games: 140; strict SR 73.6% [95% CI 66.4, 80.7]; elapsed 1.65 h
+- env SR@k: @1 58.6%, @2 74.3%, @3 77.1%
+- McNemar vs full (mt140_full): +33 / -8, p = 0.000
+- McNemar vs sw512 (mt140_sw512): +15 / -9, p = 0.307
+- McNemar vs ctm512 (mt140_ctm512): +6 / -14, p = 0.115
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +10 / -18, p = 0.185
+
+## mt140_q3b_ctm512_guard_t07_s2 — DONE — 2026-11-02 14:13 UTC
+- games: 140; strict SR 44.3% [95% CI 36.4, 52.1]; elapsed 4.08 h
+- env SR@k: @1 17.9%, @2 32.1%, @3 46.4%
+- McNemar vs full (mt140_q3b_full): +37 / -19, p = 0.022
+- McNemar vs sw512 (mt140_q3b_sw512): +32 / -20, p = 0.126
+- McNemar vs ctm512 (mt140_q3b_ctm512): +21 / -28, p = 0.392
+
+## mt140_sw1024_t07_s1 — DONE — 2026-11-02 14:24 UTC
+- games: 140; strict SR 62.9% [95% CI 55.0, 70.0]; elapsed 2.21 h
+- env SR@k: @1 55.0%, @2 62.1%, @3 65.7%
+- McNemar vs full (mt140_full): +24 / -14, p = 0.143
+- McNemar vs sw512 (mt140_sw512): +12 / -21, p = 0.163
+- McNemar vs ctm512 (mt140_ctm512): +7 / -30, p = 0.000
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +4 / -27, p = 0.000
+
+## mt140_ctm1024_t07_s1 — DONE — 2026-11-02 15:26 UTC
+- games: 140; strict SR 68.6% [95% CI 61.4, 75.7]; elapsed 3.52 h
+- env SR@k: @1 60.7%, @2 67.1%, @3 70.7%
+- McNemar vs full (mt140_full): +31 / -13, p = 0.010
+- McNemar vs sw512 (mt140_sw512): +14 / -15, p = 1.000
+- McNemar vs ctm512 (mt140_ctm512): +8 / -23, p = 0.011
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +10 / -25, p = 0.017
+
+## mt_ood_ctm256_t07_s1 — DONE — 2026-11-02 16:00 UTC
+- games: 134; strict SR 69.4% [95% CI 60.4, 76.9]; elapsed 1.57 h
+- env SR@k: @1 59.0%, @2 73.9%, @3 75.4%
+- McNemar vs full (mt_ood_full): +28 / -12, p = 0.017
+- McNemar vs sw512 (mt_ood_sw512): +12 / -12, p = 1.000
+- McNemar vs ctm512 (mt_ood_ctm512): +9 / -19, p = 0.087
+- McNemar vs mt_ood_ctm512_cem4 (mt_ood_ctm512_cem4): +11 / -18, p = 0.265
+
+## mt_ood_q3b_ctm512_guard — DONE — 2026-11-02 17:49 UTC
+- games: 134; strict SR 48.5% [95% CI 40.3, 56.7]; elapsed 3.57 h
+- env SR@k: @1 20.1%, @2 36.6%, @3 50.0%
+
+## mt_ood_ctm1024_t07_s1 — DONE — 2026-11-02 17:52 UTC
+- games: 134; strict SR 71.6% [95% CI 63.4, 79.1]; elapsed 1.85 h
+- env SR@k: @1 67.2%, @2 72.4%, @3 75.4%
+- McNemar vs full (mt_ood_full): +31 / -12, p = 0.005
+- McNemar vs sw512 (mt_ood_sw512): +17 / -14, p = 0.720
+- McNemar vs ctm512 (mt_ood_ctm512): +9 / -16, p = 0.230
+- McNemar vs mt_ood_ctm512_cem4 (mt_ood_ctm512_cem4): +14 / -18, p = 0.597
+
+## mt_ood_sw256_t07_s1 — DONE — 2026-11-02 18:19 UTC
+- games: 134; strict SR 67.9% [95% CI 59.7, 75.4]; elapsed 2.86 h
+- env SR@k: @1 49.3%, @2 61.2%, @3 73.1%
+- McNemar vs full (mt_ood_full): +28 / -14, p = 0.044
+- McNemar vs sw512 (mt_ood_sw512): +11 / -13, p = 0.839
+- McNemar vs ctm512 (mt_ood_ctm512): +7 / -19, p = 0.029
+- McNemar vs mt_ood_ctm512_cem4 (mt_ood_ctm512_cem4): +11 / -20, p = 0.150
+
+## mt_ood_sw1024_t07_s1 — DONE — 2026-11-02 20:07 UTC
+- games: 134; strict SR 52.2% [95% CI 44.0, 60.4]; elapsed 2.22 h
+- env SR@k: @1 53.0%, @2 54.5%, @3 54.5%
+- McNemar vs full (mt_ood_full): +14 / -21, p = 0.311
+- McNemar vs sw512 (mt_ood_sw512): +5 / -28, p = 0.000
+- McNemar vs ctm512 (mt_ood_ctm512): +8 / -41, p = 0.000
+- McNemar vs mt_ood_ctm512_cem4 (mt_ood_ctm512_cem4): +8 / -38, p = 0.000
+
+## mt140_ctm256_t07_s2 — DONE — 2026-11-02 20:51 UTC
+- games: 140; strict SR 75.7% [95% CI 68.6, 82.9]; elapsed 2.50 h
+- env SR@k: @1 65.0%, @2 75.0%, @3 80.0%
+- McNemar vs full (mt140_full): +36 / -8, p = 0.000
+- McNemar vs sw512 (mt140_sw512): +17 / -8, p = 0.108
+- McNemar vs ctm512 (mt140_ctm512): +8 / -13, p = 0.383
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +11 / -16, p = 0.442
+
+## mt_ood_q3b_ctm512_guard_t07_s1 — DONE — 2026-11-02 21:38 UTC
+- games: 134; strict SR 47.0% [95% CI 39.6, 55.2]; elapsed 3.77 h
+- env SR@k: @1 22.4%, @2 41.8%, @3 50.0%
+
+## runner bf_gpu1s finished — 2026-11-02 21:38 UTC
+
+## mt140_sw256_t07_s2 — DONE — 2026-11-02 21:47 UTC
+- games: 140; strict SR 76.4% [95% CI 69.3, 83.6]; elapsed 1.64 h
+- env SR@k: @1 60.0%, @2 74.3%, @3 80.0%
+- McNemar vs full (mt140_full): +35 / -6, p = 0.000
+- McNemar vs sw512 (mt140_sw512): +17 / -7, p = 0.064
+- McNemar vs ctm512 (mt140_ctm512): +8 / -12, p = 0.503
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +9 / -13, p = 0.523
+
+## mt140_ctm1024_t07_s2 — DONE — 2026-11-02 23:10 UTC
+- games: 140; strict SR 71.4% [95% CI 63.6, 78.6]; elapsed 2.29 h
+- env SR@k: @1 65.7%, @2 70.0%, @3 74.3%
+- McNemar vs full (mt140_full): +30 / -8, p = 0.000
+- McNemar vs sw512 (mt140_sw512): +14 / -11, p = 0.690
+- McNemar vs ctm512 (mt140_ctm512): +9 / -20, p = 0.061
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +9 / -20, p = 0.061
+
+## mt140_sw1024_t07_s2 — DONE — 2026-11-03 00:06 UTC
+- games: 140; strict SR 60.7% [95% CI 52.9, 68.6]; elapsed 2.30 h
+- env SR@k: @1 55.7%, @2 60.7%, @3 62.9%
+- McNemar vs full (mt140_full): +23 / -16, p = 0.337
+- McNemar vs sw512 (mt140_sw512): +9 / -21, p = 0.043
+- McNemar vs ctm512 (mt140_ctm512): +7 / -33, p = 0.000
+- McNemar vs mt140_ctm512_cem4 (mt140_ctm512_cem4): +6 / -32, p = 0.000
+
+## mt_ood_ctm256_t07_s2 — DONE — 2026-11-03 00:35 UTC
+- games: 134; strict SR 74.6% [95% CI 67.2, 82.1]; elapsed 1.40 h
+- env SR@k: @1 66.4%, @2 76.1%, @3 81.3%
+- McNemar vs full (mt_ood_full): +33 / -10, p = 0.001
+- McNemar vs sw512 (mt_ood_sw512): +18 / -11, p = 0.265
+- McNemar vs ctm512 (mt_ood_ctm512): +9 / -12, p = 0.664
+- McNemar vs mt_ood_ctm512_cem4 (mt_ood_ctm512_cem4): +14 / -14, p = 1.000
+
+## mt_ood_sw256_t07_s2 — DONE — 2026-11-03 01:43 UTC
+- games: 134; strict SR 70.1% [95% CI 61.9, 77.6]; elapsed 1.58 h
+- env SR@k: @1 59.0%, @2 69.4%, @3 73.1%
+- McNemar vs full (mt_ood_full): +25 / -8, p = 0.005
+- McNemar vs sw512 (mt_ood_sw512): +12 / -11, p = 1.000
+- McNemar vs ctm512 (mt_ood_ctm512): +6 / -15, p = 0.078
+- McNemar vs mt_ood_ctm512_cem4 (mt_ood_ctm512_cem4): +10 / -16, p = 0.327
+
+## mt_ood_ctm1024_t07_s2 — DONE — 2026-11-03 02:21 UTC
+- games: 134; strict SR 71.6% [95% CI 63.4, 79.1]; elapsed 1.74 h
+- env SR@k: @1 67.2%, @2 71.6%, @3 73.9%
+- McNemar vs full (mt_ood_full): +29 / -10, p = 0.003
+- McNemar vs sw512 (mt_ood_sw512): +18 / -15, p = 0.728
+- McNemar vs ctm512 (mt_ood_ctm512): +10 / -17, p = 0.248
+- McNemar vs mt_ood_ctm512_cem4 (mt_ood_ctm512_cem4): +13 / -17, p = 0.585
+
+## runner bf_gpu1m finished — 2026-11-03 02:21 UTC
+
+## mt_ood_sw1024_t07_s2 — DONE — 2026-11-03 03:41 UTC
+- games: 134; strict SR 64.9% [95% CI 56.7, 72.4]; elapsed 1.95 h
+- env SR@k: @1 61.2%, @2 64.2%, @3 66.4%
+- McNemar vs full (mt_ood_full): +22 / -12, p = 0.121
+- McNemar vs sw512 (mt_ood_sw512): +14 / -20, p = 0.392
+- McNemar vs ctm512 (mt_ood_ctm512): +8 / -24, p = 0.007
+- McNemar vs mt_ood_ctm512_cem4 (mt_ood_ctm512_cem4): +11 / -24, p = 0.041
+
+## runner bf_gpu0 finished — 2026-11-03 03:41 UTC

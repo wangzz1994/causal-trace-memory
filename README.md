@@ -80,7 +80,7 @@ Check each model card for the current license terms before use.
 
 ## Reproducing the paper
 
-**1. Runs.** `data/jobs_paper.txt` lists every run the paper uses (238 at the time of writing), one per line, with the
+**1. Runs.** `data/jobs_paper.txt` lists every run the paper uses (264), one per line, with the
 exact command (`@OUT` = `results/<name>`). A runner drains the list on one GPU; start one runner per GPU slot with
 `--shared` to split a list between slots:
 

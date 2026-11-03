@@ -44,7 +44,9 @@ PAIRS = [("ctm512_cem4", "sw512"), ("ctm512", "sw512"), ("ctm512_cem4", "ctm512"
          ("q3b_ctm512_guard", "q3b_ctm512"), ("q3b_ctm512_guard", "q3b_retry_nomem"),
          # 10/29: Qwen2.5-3B as agent (and CEM extractor)
          ("q3b_ctm512", "q3b_sw512"), ("q3b_ctm512", "q3b_full"), ("q3b_ctm512", "q3b_retry_nomem"),
-         ("q3b_ctm512", "q3b_reflexion512"), ("q3b_ctm512_cem4", "q3b_sw512"), ("q3b_ctm512_cem4", "q3b_ctm512")]
+         ("q3b_ctm512", "q3b_reflexion512"), ("q3b_ctm512_cem4", "q3b_sw512"), ("q3b_ctm512_cem4", "q3b_ctm512"),
+         # budget sweep seeds s1-s2 (pairs only the runs both sides have)
+         ("ctm256", "sw256"), ("ctm1024", "sw1024"), ("ctm256", "ctm512"), ("ctm1024", "ctm512")]
 SPLITS = {"ID": ["mt140"], "OOD": ["mt_ood"], "ID+OOD": ["mt140", "mt_ood"]}
 # TextCraft (10/28): ctm with ledger trimming v2 against the baselines, over every seed finished for both
 TC_PAIRS = [("ctm512_v2_guard", "ctm512_v2"), ("ctm512_v2_guard", "retry_nomem"),  # 11/02 B6
