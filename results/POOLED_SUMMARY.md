@@ -1,4 +1,4 @@
-# Pooled seed test (stratified CMH over game × seed) — 2026-11-03 03:44 UTC
+# Pooled seed test (stratified CMH over game × seed) — 2026-11-04 08:10 UTC
 
 Strata: (game, seed); seeds = greedy + every T=0.7 seed finished for both methods. Δ = mean paired SR difference (A − B, percentage points), 95% CI = bootstrap over games.
 
@@ -110,6 +110,45 @@ p (perm) = sign-flip permutation test clustered by game (main test); p (GEE) / G
 | ctm1024 vs ctm512 | ID | mt140: greedy,s1,s2 | 420 | 21 / 52 | 70.5 / 77.9 | -7.4 [-11.4, -3.3] | 12.33 | 0.0004 | 0.40 | 0.0009 | 0.0006 | 0.68 |
 | ctm1024 vs ctm512 | OOD | mt_ood: s1,s2 | 268 | 15 / 29 | 71.6 / 76.9 | -5.2 [-10.4, +0.0] | 3.84 | 0.0500 | 0.52 | 0.0853 | 0.0579 | 0.76 |
 | ctm1024 vs ctm512 | ID+OOD | mt140: greedy,s1,s2; mt_ood: s1,s2 | 688 | 36 / 81 | 70.9 / 77.5 | -6.5 [-9.7, -3.5] | 16.55 | 0.0000 | 0.44 | 0.0002 | 0.0001 | 0.71 |
+| ctm512 vs retry_sw512 | ID | mt140: greedy,s1,s2,s3,s4,s5 | 840 | 95 / 68 | 76.5 / 73.3 | +3.2 [-1.0, +7.1] | 4.15 | 0.0417 | 1.40 | 0.1363 | 0.1120 | 1.19 |
+| ctm512 vs retry_sw512 | OOD | mt_ood: greedy,s1,s2,s3,s4,s5 | 804 | 67 / 66 | 77.5 / 77.4 | +0.1 [-3.4, +4.1] | 0.00 | 1.0000 | 1.02 | 1.0000 | 0.9495 | 1.01 |
+| ctm512 vs retry_sw512 | ID+OOD | mt140: greedy,s1,s2,s3,s4,s5; mt_ood: greedy,s1,s2,s3,s4,s5 | 1644 | 162 / 134 | 77.0 / 75.3 | +1.7 [-1.2, +4.4] | 2.46 | 0.1166 | 1.21 | 0.2534 | 0.2298 | 1.10 |
+| sw512 vs retry_sw512 | ID | mt140: greedy,s1,s2,s3,s4,s5 | 840 | 40 / 102 | 66.0 / 73.3 | -7.4 [-10.5, -4.4] | 26.20 | 0.0000 | 0.39 | 0.0001 | 0.0000 | 0.70 |
+| sw512 vs retry_sw512 | OOD | mt_ood: greedy,s1,s2,s3,s4,s5 | 804 | 37 / 109 | 68.4 / 77.4 | -9.0 [-12.6, -5.2] | 34.53 | 0.0000 | 0.34 | 0.0001 | 0.0000 | 0.63 |
+| sw512 vs retry_sw512 | ID+OOD | mt140: greedy,s1,s2,s3,s4,s5; mt_ood: greedy,s1,s2,s3,s4,s5 | 1644 | 77 / 211 | 67.2 / 75.3 | -8.2 [-10.6, -5.8] | 61.42 | 0.0000 | 0.36 | 0.0001 | 0.0000 | 0.67 |
+| retry_sw512 vs retry_nomem | ID | mt140: greedy,s1,s2,s3,s4,s5 | 840 | 18 / 16 | 73.3 / 73.1 | +0.2 [-1.1, +1.5] | 0.03 | 0.8638 | 1.12 | 0.8665 | 0.7315 | 1.01 |
+| retry_sw512 vs retry_nomem | OOD | mt_ood: greedy,s1,s2,s3,s4,s5 | 804 | 18 / 13 | 77.4 / 76.7 | +0.6 [-0.7, +2.1] | 0.52 | 0.4725 | 1.38 | 0.5245 | 0.4091 | 1.04 |
+| retry_sw512 vs retry_nomem | ID+OOD | mt140: greedy,s1,s2,s3,s4,s5; mt_ood: greedy,s1,s2,s3,s4,s5 | 1644 | 36 / 29 | 75.3 / 74.9 | +0.4 [-0.5, +1.5] | 0.55 | 0.4568 | 1.24 | 0.4835 | 0.4052 | 1.02 |
+| ctm_then_retry vs retry_sw512 | ID | mt140: greedy,s1,s2,s3,s4,s5 | 840 | 54 / 20 | 77.4 / 73.3 | +4.0 [+1.9, +6.2] | 14.72 | 0.0001 | 2.70 | 0.0003 | 0.0005 | 1.24 |
+| ctm_then_retry vs retry_sw512 | OOD | mt_ood: greedy,s1,s2,s3,s4,s5 | 804 | 39 / 29 | 78.6 / 77.4 | +1.2 [-1.0, +3.5] | 1.19 | 0.2751 | 1.34 | 0.3227 | 0.2681 | 1.08 |
+| ctm_then_retry vs retry_sw512 | ID+OOD | mt140: greedy,s1,s2,s3,s4,s5; mt_ood: greedy,s1,s2,s3,s4,s5 | 1644 | 93 / 49 | 78.0 / 75.3 | +2.7 [+1.2, +4.2] | 13.02 | 0.0003 | 1.90 | 0.0008 | 0.0010 | 1.16 |
+| ctm512_maskcause vs ctm512 | ID | mt140: greedy,s1,s2 | 420 | 17 / 36 | 73.3 / 77.9 | -4.5 [-8.3, -1.0] | 6.11 | 0.0134 | 0.47 | 0.0212 | 0.0165 | 0.78 |
+| ctm512_maskcause vs ctm512 | OOD | mt_ood: greedy,s1,s2 | 402 | 10 / 26 | 72.9 / 76.9 | -4.0 [-7.2, -1.0] | 6.25 | 0.0124 | 0.38 | 0.0168 | 0.0116 | 0.81 |
+| ctm512_maskcause vs ctm512 | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 27 / 62 | 73.1 / 77.4 | -4.3 [-6.7, -1.9] | 12.99 | 0.0003 | 0.44 | 0.0010 | 0.0006 | 0.80 |
+| sw512_cause vs sw512 | ID | mt140: greedy,s1,s2 | 420 | 52 / 8 | 78.6 / 68.1 | +10.5 [+6.7, +14.5] | 30.82 | 0.0000 | 6.50 | 0.0001 | 0.0000 | 1.72 |
+| sw512_cause vs sw512 | OOD | mt_ood: greedy,s1,s2 | 402 | 60 / 13 | 80.3 / 68.7 | +11.7 [+7.2, +16.4] | 28.99 | 0.0000 | 4.62 | 0.0001 | 0.0000 | 1.87 |
+| sw512_cause vs sw512 | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 112 / 21 | 79.4 / 68.4 | +11.1 [+8.0, +14.1] | 60.90 | 0.0000 | 5.33 | 0.0001 | 0.0000 | 1.79 |
+| ctm512 vs sw512_cause | ID | mt140: greedy,s1,s2 | 420 | 26 / 29 | 77.9 / 78.6 | -0.7 [-4.5, +3.1] | 0.07 | 0.7874 | 0.90 | 0.8027 | 0.7141 | 0.96 |
+| ctm512 vs sw512_cause | OOD | mt_ood: greedy,s1,s2 | 402 | 21 / 35 | 76.9 / 80.3 | -3.5 [-7.5, +0.5] | 3.02 | 0.0824 | 0.60 | 0.1164 | 0.0900 | 0.81 |
+| ctm512 vs sw512_cause | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 47 / 64 | 77.4 / 79.4 | -2.1 [-4.9, +0.5] | 2.31 | 0.1288 | 0.73 | 0.1665 | 0.1438 | 0.88 |
+| ctm512_maskcause vs sw512 | ID | mt140: greedy,s1,s2 | 420 | 53 / 31 | 73.3 / 68.1 | +5.2 [+0.7, +9.8] | 5.25 | 0.0219 | 1.71 | 0.0277 | 0.0190 | 1.29 |
+| ctm512_maskcause vs sw512 | OOD | mt_ood: greedy,s1,s2 | 402 | 54 / 37 | 72.9 / 68.7 | +4.2 [-0.7, +9.5] | 2.81 | 0.0935 | 1.46 | 0.1306 | 0.1057 | 1.23 |
+| ctm512_maskcause vs sw512 | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 107 / 68 | 73.1 / 68.4 | +4.7 [+1.3, +8.0] | 8.25 | 0.0041 | 1.57 | 0.0082 | 0.0056 | 1.26 |
+| sw512_cause vs retry_nomem | ID | mt140: greedy,s1,s2 | 420 | 46 / 20 | 78.6 / 72.4 | +6.2 [+1.4, +11.0] | 9.47 | 0.0021 | 2.30 | 0.0136 | 0.0096 | 1.40 |
+| sw512_cause vs retry_nomem | OOD | mt_ood: greedy,s1,s2 | 402 | 35 / 22 | 80.3 / 77.1 | +3.2 [-0.7, +7.2] | 2.53 | 0.1120 | 1.59 | 0.1635 | 0.1296 | 1.21 |
+| sw512_cause vs retry_nomem | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 81 / 42 | 79.4 / 74.7 | +4.7 [+1.7, +7.9] | 11.74 | 0.0006 | 1.93 | 0.0032 | 0.0032 | 1.31 |
+| swcause_then_retry vs retry_nomem | ID | mt140: greedy,s1,s2 | 420 | 20 / 5 | 76.0 / 72.4 | +3.6 [+1.4, +6.0] | 7.84 | 0.0051 | 4.00 | 0.0056 | 0.0036 | 1.21 |
+| swcause_then_retry vs retry_nomem | OOD | mt_ood: greedy,s1,s2 | 402 | 16 / 4 | 80.1 / 77.1 | +3.0 [+0.7, +5.5] | 6.05 | 0.0139 | 4.00 | 0.0213 | 0.0136 | 1.19 |
+| swcause_then_retry vs retry_nomem | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 36 / 9 | 78.0 / 74.7 | +3.3 [+1.7, +5.0] | 15.02 | 0.0001 | 4.00 | 0.0003 | 0.0001 | 1.20 |
+| swcause_then_retry vs retry_sw512 | ID | mt140: greedy,s1,s2 | 420 | 25 / 11 | 76.0 / 72.6 | +3.3 [+0.2, +6.4] | 4.69 | 0.0303 | 2.27 | 0.0575 | 0.0377 | 1.19 |
+| swcause_then_retry vs retry_sw512 | OOD | mt_ood: greedy,s1,s2 | 402 | 15 / 7 | 80.1 / 78.1 | +2.0 [+0.0, +4.2] | 2.23 | 0.1356 | 2.14 | 0.1136 | 0.0774 | 1.13 |
+| swcause_then_retry vs retry_sw512 | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 40 / 18 | 78.0 / 75.3 | +2.7 [+0.9, +4.6] | 7.60 | 0.0058 | 2.22 | 0.0093 | 0.0068 | 1.16 |
+| swcause_then_retry vs ctm_then_retry | ID | mt140: greedy,s1,s2 | 420 | 17 / 18 | 76.0 / 76.2 | -0.2 [-2.9, +2.4] | 0.00 | 1.0000 | 0.94 | 1.0000 | 0.8657 | 0.99 |
+| swcause_then_retry vs ctm_then_retry | OOD | mt_ood: greedy,s1,s2 | 402 | 11 / 11 | 80.1 / 80.1 | +0.0 [-2.2, +2.5] | 0.00 | 1.0000 | 1.00 | 1.0000 | 1.0000 | 1.00 |
+| swcause_then_retry vs ctm_then_retry | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 28 / 29 | 78.0 / 78.1 | -0.1 [-1.9, +1.8] | 0.00 | 1.0000 | 0.97 | 1.0000 | 0.8964 | 0.99 |
+| sw512_cause vs swcause_then_retry | ID | mt140: greedy,s1,s2 | 420 | 30 / 19 | 78.6 / 76.0 | +2.6 [-1.7, +6.9] | 2.04 | 0.1531 | 1.58 | 0.2759 | 0.2153 | 1.16 |
+| sw512_cause vs swcause_then_retry | OOD | mt_ood: greedy,s1,s2 | 402 | 20 / 19 | 80.3 / 80.1 | +0.2 [-2.7, +3.2] | 0.00 | 1.0000 | 1.05 | 1.0000 | 0.8789 | 1.02 |
+| sw512_cause vs swcause_then_retry | ID+OOD | mt140: greedy,s1,s2; mt_ood: greedy,s1,s2 | 822 | 50 / 38 | 79.4 / 78.0 | +1.5 [-1.2, +4.0] | 1.38 | 0.2410 | 1.32 | 0.3217 | 0.2793 | 1.09 |
 | ctm512_v2_guard vs ctm512_v2 | TextCraft | tc60: greedy,s1,s2,s3,s4,s5 | 360 | 22 / 14 | 38.3 / 36.1 | +2.2 [-0.8, +5.6] | 1.36 | 0.2433 | 1.57 | 0.2474 | 0.1631 | 1.10 |
 | ctm512_v2_guard vs retry_nomem | TextCraft | tc60: greedy,s1,s2,s3,s4,s5 | 360 | 43 / 32 | 38.3 / 35.3 | +3.1 [-4.4, +10.3] | 1.33 | 0.2482 | 1.34 | 0.4616 | 0.4055 | 1.14 |
 | ctm512_v2 vs retry_nomem | TextCraft | tc60: greedy,s1,s2,s3,s4,s5 | 360 | 40 / 37 | 36.1 / 35.3 | +0.8 [-6.1, +7.2] | 0.05 | 0.8197 | 1.08 | 0.8753 | 0.8074 | 1.04 |
@@ -146,6 +185,24 @@ Primary family: ctm512 vs retry_nomem, ctm512 vs sw512, sw512 vs retry_nomem, po
 | ctm512 vs sw512 | OOD | secondary (unseen) | 0.0002 | 0.0004 | 0.0001 | 0.0000 | 0.0000 |
 | sw512 vs retry_nomem | OOD | secondary (unseen) | 0.0001 | 0.0003 | 0.0001 | 0.0000 | 0.0000 |
 
+## Holm-adjusted p (C020 family, docs/protocols/07)
+
+| A vs B | split | p (perm) | p (Holm) | p (GEE) | p (CMH) |
+|---|---|---|---|---|---|
+| ctm512 vs retry_sw512 | ID+OOD | 0.2534 | 0.5067 | 0.2298 | 0.1166 |
+| sw512 vs retry_sw512 | ID+OOD | 0.0001 | 0.0004 | 0.0000 | 0.0000 |
+| retry_sw512 vs retry_nomem | ID+OOD | 0.4835 | 0.5067 | 0.4052 | 0.4568 |
+| ctm_then_retry vs retry_sw512 | ID+OOD | 0.0008 | 0.0024 | 0.0010 | 0.0003 |
+
+## Holm-adjusted p (C034 unseen family, docs/protocols/10)
+
+| A vs B | split | p (perm) | p (Holm) | p (GEE) | p (CMH) |
+|---|---|---|---|---|---|
+| sw512_cause vs sw512 | OOD | 0.0001 | 0.0004 | 0.0000 | 0.0000 |
+| ctm512_maskcause vs ctm512 | OOD | 0.0168 | 0.0504 | 0.0116 | 0.0124 |
+| ctm512 vs sw512_cause | OOD | 0.1164 | 0.2328 | 0.0900 | 0.0824 |
+| sw512_cause vs retry_nomem | OOD | 0.1635 | 0.2328 | 0.1296 | 0.1120 |
+
 ## Env-reported vs strict SR (ALFWorld runs used above)
 
 | run | games | strict SR | env SR | env − strict (pp) |
@@ -170,6 +227,9 @@ Primary family: ctm512 vs retry_nomem, ctm512 vs sw512, sw512 vs retry_nomem, po
 | mt140_ctm512_guard_t07_s3 | 140 | 81.4 | 85.0 | +3.6 |
 | mt140_ctm512_guard_t07_s4 | 140 | 80.0 | 83.6 | +3.6 |
 | mt140_ctm512_guard_t07_s5 | 140 | 77.1 | 81.4 | +4.3 |
+| mt140_ctm512_maskcause | 140 | 74.3 | 76.4 | +2.1 |
+| mt140_ctm512_maskcause_t07_s1 | 140 | 70.0 | 72.9 | +2.9 |
+| mt140_ctm512_maskcause_t07_s2 | 140 | 75.7 | 79.3 | +3.6 |
 | mt140_ctm512_t07_s1 | 140 | 77.1 | 79.3 | +2.1 |
 | mt140_ctm512_t07_s2 | 140 | 77.1 | 80.0 | +2.9 |
 | mt140_ctm512_t07_s3 | 140 | 78.6 | 81.4 | +2.9 |
@@ -234,6 +294,12 @@ Primary family: ctm512 vs retry_nomem, ctm512 vs sw512, sw512 vs retry_nomem, po
 | mt140_retry_nomem_t07_s3 | 140 | 72.9 | 75.7 | +2.9 |
 | mt140_retry_nomem_t07_s4 | 140 | 75.0 | 77.9 | +2.9 |
 | mt140_retry_nomem_t07_s5 | 140 | 73.6 | 76.4 | +2.9 |
+| mt140_retry_sw512 | 140 | 70.7 | 72.9 | +2.1 |
+| mt140_retry_sw512_t07_s1 | 140 | 73.6 | 76.4 | +2.9 |
+| mt140_retry_sw512_t07_s2 | 140 | 73.6 | 75.7 | +2.1 |
+| mt140_retry_sw512_t07_s3 | 140 | 74.3 | 77.1 | +2.9 |
+| mt140_retry_sw512_t07_s4 | 140 | 74.3 | 77.1 | +2.9 |
+| mt140_retry_sw512_t07_s5 | 140 | 73.6 | 76.4 | +2.9 |
 | mt140_sw1024 | 140 | 63.6 | 65.7 | +2.1 |
 | mt140_sw1024_t07_s1 | 140 | 62.9 | 65.7 | +2.9 |
 | mt140_sw1024_t07_s2 | 140 | 60.7 | 62.9 | +2.1 |
@@ -241,11 +307,17 @@ Primary family: ctm512 vs retry_nomem, ctm512 vs sw512, sw512 vs retry_nomem, po
 | mt140_sw256_t07_s1 | 140 | 73.6 | 77.1 | +3.6 |
 | mt140_sw256_t07_s2 | 140 | 76.4 | 80.0 | +3.6 |
 | mt140_sw512 | 140 | 69.3 | 72.1 | +2.9 |
+| mt140_sw512_cause | 140 | 81.4 | 84.3 | +2.9 |
+| mt140_sw512_cause_t07_s1 | 140 | 77.9 | 80.0 | +2.1 |
+| mt140_sw512_cause_t07_s2 | 140 | 76.4 | 79.3 | +2.9 |
 | mt140_sw512_t07_s1 | 140 | 67.1 | 70.0 | +2.9 |
 | mt140_sw512_t07_s2 | 140 | 67.9 | 70.0 | +2.1 |
 | mt140_sw512_t07_s3 | 140 | 64.3 | 67.9 | +3.6 |
 | mt140_sw512_t07_s4 | 140 | 60.7 | 64.3 | +3.6 |
 | mt140_sw512_t07_s5 | 140 | 66.4 | 69.3 | +2.9 |
+| mt140_swcause_then_retry | 140 | 75.7 | 78.6 | +2.9 |
+| mt140_swcause_then_retry_t07_s1 | 140 | 77.1 | 80.0 | +2.9 |
+| mt140_swcause_then_retry_t07_s2 | 140 | 75.0 | 77.9 | +2.9 |
 | mt_ood_ctm1024_t07_s1 | 134 | 71.6 | 75.4 | +3.7 |
 | mt_ood_ctm1024_t07_s2 | 134 | 71.6 | 73.9 | +2.2 |
 | mt_ood_ctm256_t07_s1 | 134 | 69.4 | 75.4 | +6.0 |
@@ -263,6 +335,9 @@ Primary family: ctm512 vs retry_nomem, ctm512 vs sw512, sw512 vs retry_nomem, po
 | mt_ood_ctm512_guard_t07_s3 | 134 | 80.6 | 82.8 | +2.2 |
 | mt_ood_ctm512_guard_t07_s4 | 134 | 79.1 | 82.8 | +3.7 |
 | mt_ood_ctm512_guard_t07_s5 | 134 | 81.3 | 84.3 | +3.0 |
+| mt_ood_ctm512_maskcause | 134 | 70.1 | 73.1 | +3.0 |
+| mt_ood_ctm512_maskcause_t07_s1 | 134 | 73.1 | 76.1 | +3.0 |
+| mt_ood_ctm512_maskcause_t07_s2 | 134 | 75.4 | 78.4 | +3.0 |
 | mt_ood_ctm512_t07_s1 | 134 | 74.6 | 79.9 | +5.2 |
 | mt_ood_ctm512_t07_s2 | 134 | 79.1 | 82.8 | +3.7 |
 | mt_ood_ctm512_t07_s3 | 134 | 76.9 | 79.1 | +2.2 |
@@ -319,13 +394,25 @@ Primary family: ctm512 vs retry_nomem, ctm512 vs sw512, sw512 vs retry_nomem, po
 | mt_ood_retry_nomem_t07_s3 | 134 | 76.1 | 77.6 | +1.5 |
 | mt_ood_retry_nomem_t07_s4 | 134 | 75.4 | 77.6 | +2.2 |
 | mt_ood_retry_nomem_t07_s5 | 134 | 77.6 | 79.9 | +2.2 |
+| mt_ood_retry_sw512 | 134 | 76.1 | 78.4 | +2.2 |
+| mt_ood_retry_sw512_t07_s1 | 134 | 79.9 | 82.1 | +2.2 |
+| mt_ood_retry_sw512_t07_s2 | 134 | 78.4 | 79.9 | +1.5 |
+| mt_ood_retry_sw512_t07_s3 | 134 | 78.4 | 79.9 | +1.5 |
+| mt_ood_retry_sw512_t07_s4 | 134 | 73.1 | 75.4 | +2.2 |
+| mt_ood_retry_sw512_t07_s5 | 134 | 78.4 | 80.6 | +2.2 |
 | mt_ood_sw1024_t07_s1 | 134 | 52.2 | 54.5 | +2.2 |
 | mt_ood_sw1024_t07_s2 | 134 | 64.9 | 66.4 | +1.5 |
 | mt_ood_sw256_t07_s1 | 134 | 67.9 | 73.1 | +5.2 |
 | mt_ood_sw256_t07_s2 | 134 | 70.1 | 73.1 | +3.0 |
 | mt_ood_sw512 | 134 | 69.4 | 71.6 | +2.2 |
+| mt_ood_sw512_cause | 134 | 79.9 | 82.8 | +3.0 |
+| mt_ood_sw512_cause_t07_s1 | 134 | 80.6 | 83.6 | +3.0 |
+| mt_ood_sw512_cause_t07_s2 | 134 | 80.6 | 82.1 | +1.5 |
 | mt_ood_sw512_t07_s1 | 134 | 65.7 | 68.7 | +3.0 |
 | mt_ood_sw512_t07_s2 | 134 | 70.9 | 72.4 | +1.5 |
 | mt_ood_sw512_t07_s3 | 134 | 70.9 | 72.4 | +1.5 |
 | mt_ood_sw512_t07_s4 | 134 | 68.7 | 70.1 | +1.5 |
 | mt_ood_sw512_t07_s5 | 134 | 64.9 | 67.2 | +2.2 |
+| mt_ood_swcause_then_retry | 134 | 79.1 | 82.1 | +3.0 |
+| mt_ood_swcause_then_retry_t07_s1 | 134 | 79.9 | 82.1 | +2.2 |
+| mt_ood_swcause_then_retry_t07_s2 | 134 | 81.3 | 82.8 | +1.5 |

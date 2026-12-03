@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this code or the released trajectories, please cite the paper and this software."
-title: "Does Memory Help LLM Agents That Retry? Budgeted Causal Memory, Causal Recall and Reflective Stalling"
+title: "Budgeted Causal-Trace Memory for LLM Agents with Retries: Causal Recall and Reflective Stalling"
 version: 1.0.0
-# date-released: YYYY-MM-DD   (fill in at release)
+date-released: 2026-12-03
 license: MIT
 type: software
 authors:
   - family-names: Wang
     given-names: Jiapei
     orcid: "https://orcid.org/0009-0004-8231-291X"
-    affiliation: "China Telecom Research Institute"
+    affiliation: "China Telecom Co., Ltd., Shanghai Research Institute"
     email: "wangjp5@chinatelecom.cn"
 keywords:
   - LLM agents

@@ -72,3 +72,27 @@ env SR@k = won within the first k attempts; P(2-3 | 1 failed) = share of games f
 | CTM attempt 1, then retry | unseen | s4 | 64.9 | 73.1 | 76.9 | 47 | 34.0 |
 | CTM attempt 1, then retry | unseen | s5 | 64.9 | 77.6 | 82.1 | 47 | 48.9 |
 | CTM attempt 1, then retry | unseen | **mean of 6** | 64.6 | 76.0 | 80.8 | | 46.0 |
+| CTM, causes masked | seen | greedy | 56.4 | 65.0 | 76.4 | 61 | 45.9 |
+| CTM, causes masked | seen | s1 | 57.1 | 67.9 | 72.9 | 60 | 36.7 |
+| CTM, causes masked | seen | s2 | 55.0 | 68.6 | 79.3 | 63 | 54.0 |
+| CTM, causes masked | seen | **mean of 3** | 56.2 | 67.1 | 76.2 | | 45.5 |
+| CTM, causes masked | unseen | greedy | 55.2 | 65.7 | 73.1 | 60 | 40.0 |
+| CTM, causes masked | unseen | s1 | 59.0 | 69.4 | 76.1 | 55 | 41.8 |
+| CTM, causes masked | unseen | s2 | 61.9 | 72.4 | 78.4 | 51 | 43.1 |
+| CTM, causes masked | unseen | **mean of 3** | 58.7 | 69.2 | 75.9 | | 41.7 |
+| Sliding window + inlined causes | seen | greedy | 70.0 | 78.6 | 84.3 | 42 | 47.6 |
+| Sliding window + inlined causes | seen | s1 | 67.1 | 76.4 | 80.0 | 46 | 39.1 |
+| Sliding window + inlined causes | seen | s2 | 67.1 | 75.7 | 79.3 | 46 | 37.0 |
+| Sliding window + inlined causes | seen | **mean of 3** | 68.1 | 76.9 | 81.2 | | 41.2 |
+| Sliding window + inlined causes | unseen | greedy | 72.4 | 80.6 | 82.8 | 37 | 37.8 |
+| Sliding window + inlined causes | unseen | s1 | 74.6 | 79.1 | 83.6 | 34 | 35.3 |
+| Sliding window + inlined causes | unseen | s2 | 73.1 | 79.1 | 82.1 | 36 | 33.3 |
+| Sliding window + inlined causes | unseen | **mean of 3** | 73.4 | 79.6 | 82.8 | | 35.5 |
+| Window + causes attempt 1, then retry | seen | greedy | 70.0 | 74.3 | 78.6 | 42 | 28.6 |
+| Window + causes attempt 1, then retry | seen | s1 | 67.1 | 77.1 | 80.0 | 46 | 39.1 |
+| Window + causes attempt 1, then retry | seen | s2 | 67.1 | 74.3 | 77.9 | 46 | 32.6 |
+| Window + causes attempt 1, then retry | seen | **mean of 3** | 68.1 | 75.2 | 78.8 | | 33.4 |
+| Window + causes attempt 1, then retry | unseen | greedy | 72.4 | 77.6 | 82.1 | 37 | 35.1 |
+| Window + causes attempt 1, then retry | unseen | s1 | 74.6 | 79.1 | 82.1 | 34 | 29.4 |
+| Window + causes attempt 1, then retry | unseen | s2 | 73.1 | 79.1 | 82.8 | 36 | 36.1 |
+| Window + causes attempt 1, then retry | unseen | **mean of 3** | 73.4 | 78.6 | 82.3 | | 33.6 |

@@ -40,6 +40,10 @@ def main():
     ap.add_argument("--configs", default=",".join(CONFIGS))
     ap.add_argument("--per-type", type=int, default=None, help="sample N games per task type (CR60: 10)")
     ap.add_argument("--select-seed", type=int, default=0)
+    ap.add_argument("--probe-type", choices=["edges", "failed_before"], default="edges",
+                    help="edges = CR60 probes on rule-v2 edges; failed_before = 'Did X fail in an earlier attempt? Why?' "
+                         "(11/03, review C023, docs/protocols/09; ALFWorld only)")
+    ap.add_argument("--same-selection-as", help="check that the --per-type selection equals DIR/selected.json")
     ap.add_argument("--negatives", action="store_true",
                     help="add one matched negative probe (answer: not mentioned) per positive probe (10/30)")
     args = ap.parse_args()
@@ -56,16 +60,32 @@ def main():
         picked = [x for k in sorted(by_type) for x in rng.sample(by_type[k], min(args.per_type, len(by_type[k])))]
         json.dump([f.name for f, _ in picked], open(out / "selected.json", "w"), indent=1)
         trajs = [t for _, t in picked]
+        if args.same_selection_as:
+            assert [f.name for f, _ in picked] == json.load(open(Path(args.same_selection_as) / "selected.json")), \
+                "selection differs from " + args.same_selection_as
     tc = bool(trajs) and trajs[0]["gamefile"].startswith("tc:")
     if tc:  # TextCraft: its own oracle and ledgers
         from ctm.causal.oracle_textcraft import extract_edges as tc_edges
         from ctm.memory.ctm_textcraft import CTMTextCraft
         CONFIGS["ctm512"] = (CTMTextCraft, 512)
+    fb = args.probe_type == "failed_before"
+    headers = {}
+    if fb:  # the probe's answer key needs the room's locations; C025 memories as extra replay configs
+        assert not tc, "--probe-type failed_before is ALFWorld only"
+        from ctm.env import AlfredTW
+        from ctm.eval.cr_failure_probe import CTMLiteMaskCause, build_failed_before_probes
+        from ctm.memory.sliding_cause import SlidingWindowCause
+        CONFIGS["sw512_cause"] = (SlidingWindowCause, 512)
+        CONFIGS["ctm512_maskcause"] = (CTMLiteMaskCause, 512)
+        env = AlfredTW()
+        headers = {gi: env.reset_to(t["gamefile"])[0] for gi, t in enumerate(trajs)}
     probes = []
     for gi, t in enumerate(trajs):
-        for p in build_probes_for_episode(t, (tc_edges if tc else extract_edges)(t)[0], seed=0):
+        ps = build_failed_before_probes(t, headers[gi], seed=0) if fb else \
+            build_probes_for_episode(t, (tc_edges if tc else extract_edges)(t)[0], seed=0)
+        for p in ps:
             probes.append((gi, p))
-    n_pos = len(probes)
+    n_pos = len(probes) - sum(bool(p.get("negative")) for _, p in probes)
     if args.negatives:  # same game, same decision point (same render); deterministic per edge
         import random as _r
         ents = {gi: sorted({e.get("entity", "") for e in (tc_edges if tc else extract_edges)(t)[0] if e["rel"] == "supplies"})
@@ -84,8 +104,7 @@ def main():
         CONFIGS["ctm512_cem5"] = (CTMCEM5TC if tc else CTMCEM5, 512)
         CONFIGS["ctm512_cem"] = (CTMCEM, 512)
         CONFIGS["ctm512_cem4"] = (CTMCEM4TC if tc else CTMCEM4, 512)
-    headers = {}
-    if any(c.startswith("ctm512") for c in args.configs.split(",")):
+    if not headers and any(c.startswith("ctm512") for c in args.configs.split(",")):
         if tc:
             from ctm.env_textcraft import TextCraft
             env = TextCraft()  # games are looked up in data/tc_tasks_60.json + tc_train.json
@@ -111,7 +130,8 @@ def main():
                             "bucket": bucket_of(e["dist"]), "cross_trial": e["trial_src"] != e["trial_dst"],
                             "correct": pred == p["correct_idx"], "pred": pred,
                             "pred_not_mentioned": p["options"][pred] == "Not mentioned in the memory.",
-                            "negative": bool(p.get("negative"))})
+                            "negative": bool(p.get("negative")), "pred_option": p["options"][pred],
+                            "correct_option": p["options"][p["correct_idx"]], "dst": e["dst"]})
         a, n = acc([r for r in records if r["config"] == name and not r["negative"]])
         print(f"[cr_probe] {name}: acc {a:.3f} over {n}", flush=True)
 

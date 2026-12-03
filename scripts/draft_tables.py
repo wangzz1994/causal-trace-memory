@@ -13,11 +13,18 @@ from pathlib import Path
 
 W = Path(__file__).resolve().parent.parent
 SPLIT = {"ID": "seen", "OOD": "unseen", "ID+OOD": "seen+unseen"}
-FAMILY = {("ctm512", "retry_nomem"), ("ctm512", "sw512"), ("sw512", "retry_nomem")}
+FAMILY = {("ctm512", "retry_nomem"), ("ctm512", "sw512"), ("sw512", "retry_nomem"),
+          # 11/04: the C020 family (docs/protocols/07), seen+unseen rows only
+          ("ctm512", "retry_sw512"), ("sw512", "retry_sw512"), ("retry_sw512", "retry_nomem"), ("ctm_then_retry", "retry_sw512"),
+          # 11/04: the C034 family (docs/protocols/10), unseen rows only
+          ("sw512_cause", "sw512"), ("ctm512_maskcause", "ctm512"), ("ctm512", "sw512_cause"), ("sw512_cause", "retry_nomem")}
+C034 = {("sw512_cause", "sw512"), ("ctm512_maskcause", "ctm512"), ("ctm512", "sw512_cause"), ("sw512_cause", "retry_nomem")}
 NAMES = {"sw512": "Sliding window", "retry_nomem": "No-memory retry", "reflexion512": "Reflexion",
          "reflexion_grounded512": "Grounded Reflexion", "om512": "Observation masking", "full": "Full history",
          "ctm512": "CTM (rule ledger)", "ctm512_cem5": "CTM-CEM v0.5", "ctm512_cem4": "CTM-CEM v0.4",
-         "ctm_then_retry": "CTM attempt 1, then retry", "ctm512_guard": "CTM + stall guard"}
+         "ctm_then_retry": "CTM attempt 1, then retry", "ctm512_guard": "CTM + stall guard",
+         "retry_sw512": "Budget-matched retry", "sw512_cause": "Sliding window + inlined causes",
+         "swcause_then_retry": "Window + causes attempt 1, then retry"}
 
 
 def fp(p, perm=False):
@@ -59,14 +66,23 @@ def load():
         if len(c) == 10 and " vs " in c[1] and ("primary" in c[3] or "secondary" in c[3]):
             a, b = c[1].split(" vs ")
             H[(a, b, c[2])] = c[5]
+        if len(c) == 8 and " vs " in c[1] and c[2] in ("ID+OOD", "OOD"):  # 11/04: "Holm-adjusted p (C020 family)", "(C034 unseen family)"
+            a, b = c[1].split(" vs ")
+            H[(a, b, c[2])] = c[4]
     return P, H
+
+
+def holm_cell(a, b, sp, H):
+    if (a, b) not in FAMILY or (a, b, sp) not in H:
+        return "—"
+    return f"{float(H[(a, b, sp)]):.4f}" if (a, b) in C034 else fp(H[(a, b, sp)], perm=True)  # C034: four decimals, the verdict sits at 0.05
 
 
 def row(label, a, b, sp, P, H):
     r = P.get((a, b, sp))
     if r is None:
         return None
-    h = fp(H[(a, b, sp)], perm=True) if (a, b) in FAMILY and (a, b, sp) in H else "—"
+    h = holm_cell(a, b, sp, H)
     return (f"| {label} | {SPLIT[sp]} | {r['seeds']} | {r['strata']} | {r['wl'].replace(' / ', ' / ')} | {r['sr']} | {r['d']} | "
             f"{fp(r['p_perm'], perm=True)} | {fp(r['p_gee'])} | {h} | {fp(r['p_cmh'])} | {r['orr']} |")
 
@@ -75,7 +91,7 @@ def tables(P, H):
     head = ("| {x} | Split | Runs | Strata | Wins / losses | SR {y} | Δ pp [95% CI] | p (perm) | p (GEE) | p (Holm) | "
             "p (CMH) | MH OR |\n|---|---|---|---|---|---|---|---|---|---|---|---|")
     t1 = [head.format(x="CTM vs.", y="CTM / other")]
-    for b in ("sw512", "retry_nomem", "ctm_then_retry", "reflexion512", "om512", "full", "reflexion_grounded512"):
+    for b in ("sw512", "retry_nomem", "retry_sw512", "ctm_then_retry", "reflexion512", "om512", "full", "reflexion_grounded512"):
         for sp in ("ID", "OOD", "ID+OOD"):
             x = row(NAMES[b], "ctm512", b, sp, P, H)
             if x:
@@ -88,27 +104,58 @@ def tables(P, H):
                 t1.append(x)
     t2 = [head.format(x="Memory vs. retry", y="memory / retry")]
     for a in ("full", "sw512", "om512", "reflexion512", "ctm_then_retry", "ctm512_cem4", "ctm512_cem5", "ctm512",
-              "ctm512_guard"):
+              "ctm512_guard", "sw512_cause", "swcause_then_retry"):
         for sp in ("ID", "OOD", "ID+OOD"):
             x = row(NAMES[a], a, "retry_nomem", sp, P, H)
             if x:
                 t2.append(x)
+    for a in ("retry_sw512",):  # 11/04 C020: the budget-matched retry against the retry, and the rows against it
+        for sp in ("ID", "OOD", "ID+OOD"):
+            x = row(NAMES[a], a, "retry_nomem", sp, P, H)
+            if x:
+                t2.append(x)
+    for a, lab in (("sw512", "Sliding window (vs. budget-matched retry)"), ("ctm_then_retry", "CTM attempt 1, then retry (vs. budget-matched retry)")):
+        for sp in ("ID", "OOD", "ID+OOD"):
+            x = row(lab, a, "retry_sw512", sp, P, H)
+            if x:
+                t2.append(x)
     # Table 5 (11/02, review C003): ledger ablations against the full ledger on the same runs (greedy, s1, s2)
-    t5 = ["| Variant (seen, greedy + s1 + s2) | SR variant / full ledger | Δ pp [95% CI] | Wins / losses | p (perm) | "
-          "p (GEE) |", "|---|---|---|---|---|---|"]
+    t5 = ["| Variant (greedy + s1 + s2) | Split | SR variant / reference | Δ pp [95% CI] | Wins / losses | p (perm) | "
+          "p (GEE) | p (Holm) |", "|---|---|---|---|---|---|---|---|"]
+
+    def rows5(a, b, lab, splits):
+        for sp in splits:
+            r = P.get((a, b, sp))
+            if r:
+                t5.append(f"| {lab} | {SPLIT[sp]} | {r['sr']} | {r['d']} | {r['wl']} | {fp(r['p_perm'], perm=True)} | {fp(r['p_gee'])} | "
+                          f"{holm_cell(a, b, sp, H) if sp == 'OOD' else '—'} |")
     for a, b, lab in (("ctm512_no_sightings", "ctm512", "− sightings"), ("ctm512_no_searched", "ctm512", "− searched-empty locations"),
                       ("ctm512_no_failures", "ctm512", "− failures and causes"), ("ctm512_no_outcomes", "ctm512", "− attempt outcomes"),
                       ("ctm512_only_failures", "ctm512", "failures only"),
                       ("ctm512_only_failures", "sw512", "failures only (vs. sliding window)")):
-        r = P.get((a, b, "ID"))
-        if r:
-            t5.append(f"| {lab} | {r['sr']} | {r['d']} | {r['wl']} | {fp(r['p_perm'], perm=True)} | {fp(r['p_gee'])} |")
-    return {"T_ctm": "\n".join(t1), "T_retry": "\n".join(t2), "T5": "\n".join(t5)}
+        rows5(a, b, lab, ("ID",))
+    for a, b, lab in (("ctm512_maskcause", "ctm512", "causes masked, same failure lines"),
+                      ("ctm512_maskcause", "sw512", "causes masked (vs. sliding window)"),
+                      ("sw512_cause", "sw512", "sliding window + inlined causes (vs. sliding window)"),
+                      ("ctm512", "sw512_cause", "full ledger (vs. sliding window + inlined causes)")):
+        rows5(a, b, lab, ("ID", "OOD", "ID+OOD"))
+    # Table A14 (11/04, C034): the window with causes followed by no-memory retries, exploratory
+    t14 = ["| Comparison (greedy + s1 + s2) | Split | SR A / B | Δ pp [95% CI] | Wins / losses | p (perm) | p (GEE) |", "|---|---|---|---|---|---|---|"]
+    for a, b, lab in (("swcause_then_retry", "retry_sw512", "Window + causes attempt 1, then retry vs. budget-matched retry"),
+                      ("swcause_then_retry", "ctm_then_retry", "Window + causes attempt 1, then retry vs. CTM attempt 1, then retry"),
+                      ("sw512_cause", "swcause_then_retry", "Sliding window + inlined causes vs. window + causes attempt 1, then retry")):
+        for sp in ("ID", "OOD", "ID+OOD"):
+            r = P[(a, b, sp)]
+            t14.append(f"| {lab} | {SPLIT[sp]} | {r['sr']} | {r['d']} | {r['wl']} | {fp(r['p_perm'], perm=True)} | {fp(r['p_gee'])} |")
+    return {"T_ctm": "\n".join(t1), "T_retry": "\n".join(t2), "T5": "\n".join(t5), "T_A14": "\n".join(t14)}
 
 
 T1_ROWS = [("Full history", "full"), ("Sliding window", "sw512"), ("Observation masking", "om512"),
            ("Recursive summary", "rs512"), ("Reflexion", "reflexion512"), ("Grounded Reflexion", "reflexion_grounded512"),
-           ("No-memory retry", "retry_nomem"), ("Full history + ledger (diagnostic)", "full_ledger"),
+           ("No-memory retry", "retry_nomem"), ("Budget-matched retry", "retry_sw512"),
+           ("Sliding window + inlined causes", "sw512_cause"), ("Window + causes attempt 1, then retry", "swcause_then_retry"),
+           ("CTM, causes masked", "ctm512_maskcause"),
+           ("Full history + ledger (diagnostic)", "full_ledger"),
            ("**CTM (rule ledger)**", "ctm512"), ("CTM-CEM v0.5", "ctm512_cem5"), ("CTM-CEM v0.4 (reference)", "ctm512_cem4"),
            ("CTM attempt 1, then retry", "ctm_then_retry"), ("CTM + stall guard (exploratory)", "ctm512_guard")]
 
@@ -213,6 +260,12 @@ def main():
     a3 = W / "results/ATTEMPT_STATS.md"  # scripts/attempt_stats.py
     if a3.exists():
         all_tables["T_A3"] = "\n".join(x for x in a3.read_text().splitlines() if x.startswith("|"))
+    sens = W / "results/SENSITIVITY_SUMMARY.md"  # 11/03 (review C019-C025): scripts/sensitivity_stats.py
+    if sens.exists():
+        for sec in re.split(r"(?m)^## ", sens.read_text(encoding="utf-8"))[1:]:
+            key = sec.split(None, 1)[0]
+            if key.startswith("T_A"):  # T_A6 ... T_A11
+                all_tables[key] = "\n".join(x for x in sec.splitlines() if x.startswith("|"))
     if not f.exists():  # release: no manuscript in the repository -> every generated table to results/PAPER_TABLES.md
         out = W / "results/PAPER_TABLES.md"
         out.write_text("# Paper tables (auto: scripts/draft_tables.py after scripts/pooled_test.py)\n\n"

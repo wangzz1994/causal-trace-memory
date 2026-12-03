@@ -103,7 +103,10 @@ def renders():
             fit_version = 2
         r = replay(ep, V2, 512, tokenizer=tok)[first_step_of(ep, 2)]
         out += ["", f"**TextCraft, rule ledger with trimming v2** (test game {j}, task: {ep['task'][:120]}; won in attempt 2):",
-                block(r)]
+                block(r), "",
+                # 11/03 (review C030): the render is what the agent saw, including the template fault
+                "The outcome line reads \"crafted nothing crafted\" because of a wording fault in the outcome template of the "
+                "TextCraft ledger (`src/ctm/memory/ctm_textcraft.py`, `_end_trial`); the render is reproduced as the agent saw it."]
     return "\n".join(out)
 
 

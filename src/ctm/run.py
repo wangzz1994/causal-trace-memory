@@ -82,6 +82,12 @@ def main():
     ap.add_argument("--guard-rep", type=int, default=4, help="stall guard: repetitions of one command that trigger it")
     ap.add_argument("--stop-after-trial", type=int, default=None,
                     help="play only attempts 1..k of the --trials K episode (same prompt and seeds; for SR@k baselines)")
+    ap.add_argument("--mask-cause", action="store_true",
+                    help="with --memory ctm: render every failure cause as 'cause unknown', nothing else changed "
+                         "(cause-masking ablation, review C025, 11/03)")
+    ap.add_argument("--inline-cause", action="store_true",
+                    help="with --memory sliding: append the rule-derived failure cause after each 'Nothing happens.' "
+                         "(sliding window + cause, review C025, 11/03)")
     ap.add_argument("--ledger-prefix", action="store_true",
                     help="with --memory full: prepend the CTM causal ledger to the full history (diagnostic)")
     args = ap.parse_args()
@@ -131,6 +137,11 @@ def main():
             MemCls = CTMTextCraft
     if args.first_trial_from and not args.retry_nomem:
         ap.error("--first-trial-from requires --retry-nomem")
+    if args.inline_cause:
+        if args.memory != "sliding" or args.env != "alfworld":
+            ap.error("--inline-cause only applies to --memory sliding on ALFWorld")
+        from .memory.sliding_cause import SlidingWindowCause
+        MemCls = SlidingWindowCause
     if args.ledger_prefix:
         if args.memory != "full":
             ap.error("--ledger-prefix only applies to --memory full")
@@ -148,6 +159,10 @@ def main():
     if args.env == "textcraft" and args.memory == "reflexion":  # the reflection prompt names the environment
         from .memory.reflexion import REFLECT_SYSTEM
         memory.reflect_system = REFLECT_SYSTEM.replace("a household environment", "a text crafting environment")
+    if args.mask_cause:
+        if args.memory != "ctm" or args.env != "alfworld":
+            ap.error("--mask-cause only applies to --memory ctm on ALFWorld")
+        memory.mask_cause = True
     if args.render_unsearched:
         if args.memory != "ctm" or args.env != "alfworld":
             ap.error("--render-unsearched only applies to --memory ctm on ALFWorld")
@@ -185,6 +200,10 @@ def main():
         summary["ledger_drop"] = ",".join(args.ledger_drop)
     if args.render_unsearched:
         summary["render_unsearched"] = True
+    if args.mask_cause:
+        summary["mask_cause"] = True
+    if args.inline_cause:
+        summary["inline_cause"] = True
     if args.ledger_fit != "v1":
         summary["ledger_fit"] = args.ledger_fit
     if args.retry_nomem:

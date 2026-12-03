@@ -1,4 +1,4 @@
-"""Figure 5: Causal-Trace Memory method diagram (vector PDF + PNG + SVG)."""
+"""Figure 1: Causal-Trace Memory method diagram (vector PDF + PNG + SVG)."""
 import os
 import matplotlib
 matplotlib.use("Agg")
@@ -6,7 +6,8 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
 plt.rcParams.update({
-    "font.family": "DejaVu Sans",
+    "font.family": "Times New Roman",
+    "mathtext.fontset": "stix",
     "font.size": 7,
     "pdf.fonttype": 42,
     "svg.fonttype": "none",
@@ -15,8 +16,8 @@ plt.rcParams.update({
 INK = "#1f2328"
 MUTED = "#57606a"
 LINE = "#8c959f"
-LEDGER = "#2f6db5"      # ledger / causal trace
-LEDGER_BG = "#e8f0fa"
+LEDGER = "#1c5cab"      # ledger / causal trace
+LEDGER_BG = "#eaf2fc"
 RECENT = "#b8860b"      # recent raw steps
 RECENT_BG = "#fbf3df"
 FIXED_BG = "#f1f3f5"
@@ -29,7 +30,7 @@ ax.set_ylim(0, 60)
 ax.axis("off")
 
 
-def box(x, y, w, h, fc="white", ec=LINE, lw=0.8, r=0.8, z=1):
+def box(x, y, w, h, fc="white", ec=LINE, lw=0.6, r=0.45, z=1):
     p = FancyBboxPatch((x, y), w, h, boxstyle=f"round,pad=0,rounding_size={r}",
                        fc=fc, ec=ec, lw=lw, zorder=z)
     ax.add_patch(p)
@@ -37,13 +38,13 @@ def box(x, y, w, h, fc="white", ec=LINE, lw=0.8, r=0.8, z=1):
 
 
 def text(x, y, s, size=7, color=INK, weight="normal", ha="left", va="center", style="normal", z=3):
-    ax.text(x, y, s, fontsize=size, color=color, weight=weight, ha=ha, va=va,
-            style=style, zorder=z, family="DejaVu Sans")
+    ax.text(x, y, s, fontsize=size * 1.18, color=color, weight=weight, ha=ha, va=va,
+            style=style, zorder=z)  # Times is narrower than the original face, so the sizes can grow
 
 
 def mono(x, y, s, size=6, color=INK, ha="left"):
     ax.text(x, y, s, fontsize=size, color=color, ha=ha, va="center",
-            family="DejaVu Sans Mono", zorder=3)
+            family=["Consolas", "DejaVu Sans Mono"], zorder=3)
 
 
 def arrow(x0, y0, x1, y1, color=MUTED, lw=0.9, style="-|>", ls="-", rad=0.0, z=2):

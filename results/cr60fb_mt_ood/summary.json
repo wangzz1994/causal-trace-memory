@@ -1,0 +1,632 @@
+{
+  "empty": {
+    "all": [
+      0.0,
+      15
+    ],
+    "minus_empty": 0.0,
+    "cross_trial": [
+      0.0,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        0.0,
+        4
+      ],
+      "6-15": [
+        0.0,
+        2
+      ],
+      ">15": [
+        0.0,
+        9
+      ]
+    },
+    "not_mentioned_rate": 1.0,
+    "negatives": {
+      "n": 6,
+      "false_recall": 1.0,
+      "false_recall_cross_trial": 1.0,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "full": {
+    "all": [
+      0.4,
+      15
+    ],
+    "minus_empty": 0.4,
+    "cross_trial": [
+      0.4,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        0.25,
+        4
+      ],
+      "6-15": [
+        0.5,
+        2
+      ],
+      ">15": [
+        0.4444444444444444,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.13333333333333333,
+    "negatives": {
+      "n": 6,
+      "false_recall": 0.5,
+      "false_recall_cross_trial": 0.5,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "sw512": {
+    "all": [
+      0.26666666666666666,
+      15
+    ],
+    "minus_empty": 0.26666666666666666,
+    "cross_trial": [
+      0.26666666666666666,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        0.25,
+        4
+      ],
+      "6-15": [
+        0.5,
+        2
+      ],
+      ">15": [
+        0.2222222222222222,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.2,
+    "negatives": {
+      "n": 6,
+      "false_recall": 0.6666666666666667,
+      "false_recall_cross_trial": 0.6666666666666667,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "om512": {
+    "all": [
+      0.13333333333333333,
+      15
+    ],
+    "minus_empty": 0.13333333333333333,
+    "cross_trial": [
+      0.13333333333333333,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        0.25,
+        4
+      ],
+      "6-15": [
+        0.5,
+        2
+      ],
+      ">15": [
+        0.0,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.13333333333333333,
+    "negatives": {
+      "n": 6,
+      "false_recall": 0.8333333333333334,
+      "false_recall_cross_trial": 0.8333333333333334,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "rs512": {
+    "all": [
+      0.4,
+      15
+    ],
+    "minus_empty": 0.4,
+    "cross_trial": [
+      0.4,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        0.25,
+        4
+      ],
+      "6-15": [
+        0.5,
+        2
+      ],
+      ">15": [
+        0.4444444444444444,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.2,
+    "negatives": {
+      "n": 6,
+      "false_recall": 0.5,
+      "false_recall_cross_trial": 0.5,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "ctm512": {
+    "all": [
+      0.6666666666666666,
+      15
+    ],
+    "minus_empty": 0.6666666666666666,
+    "cross_trial": [
+      0.6666666666666666,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        1.0,
+        4
+      ],
+      "6-15": [
+        1.0,
+        2
+      ],
+      ">15": [
+        0.4444444444444444,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.2,
+    "negatives": {
+      "n": 6,
+      "false_recall": 0.6666666666666667,
+      "false_recall_cross_trial": 0.6666666666666667,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "ctm512_cem4": {
+    "all": [
+      0.2,
+      15
+    ],
+    "minus_empty": 0.2,
+    "cross_trial": [
+      0.2,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        0.5,
+        4
+      ],
+      "6-15": [
+        0.5,
+        2
+      ],
+      ">15": [
+        0.0,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.2,
+    "negatives": {
+      "n": 6,
+      "false_recall": 0.8333333333333334,
+      "false_recall_cross_trial": 0.8333333333333334,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "reflexion512": {
+    "all": [
+      0.0,
+      15
+    ],
+    "minus_empty": 0.0,
+    "cross_trial": [
+      0.0,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        0.0,
+        4
+      ],
+      "6-15": [
+        0.0,
+        2
+      ],
+      ">15": [
+        0.0,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.7333333333333333,
+    "negatives": {
+      "n": 6,
+      "false_recall": 1.0,
+      "false_recall_cross_trial": 1.0,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "sw512_cause": {
+    "all": [
+      0.8,
+      15
+    ],
+    "minus_empty": 0.8,
+    "cross_trial": [
+      0.8,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        1.0,
+        4
+      ],
+      "6-15": [
+        1.0,
+        2
+      ],
+      ">15": [
+        0.6666666666666666,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.06666666666666667,
+    "negatives": {
+      "n": 6,
+      "false_recall": 0.6666666666666667,
+      "false_recall_cross_trial": 0.6666666666666667,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  },
+  "ctm512_maskcause": {
+    "all": [
+      0.13333333333333333,
+      15
+    ],
+    "minus_empty": 0.13333333333333333,
+    "cross_trial": [
+      0.13333333333333333,
+      15
+    ],
+    "by_rel": {
+      "enables": [
+        null,
+        0
+      ],
+      "causes_retry": [
+        null,
+        0
+      ],
+      "supplies": [
+        null,
+        0
+      ],
+      "informs": [
+        null,
+        0
+      ]
+    },
+    "by_bucket": {
+      "2-5": [
+        0.0,
+        4
+      ],
+      "6-15": [
+        0.0,
+        2
+      ],
+      ">15": [
+        0.2222222222222222,
+        9
+      ]
+    },
+    "not_mentioned_rate": 0.13333333333333333,
+    "negatives": {
+      "n": 6,
+      "false_recall": 0.6666666666666667,
+      "false_recall_cross_trial": 0.6666666666666667,
+      "by_rel": {
+        "enables": [
+          null,
+          0
+        ],
+        "causes_retry": [
+          null,
+          0
+        ],
+        "supplies": [
+          null,
+          0
+        ]
+      }
+    }
+  }
+}

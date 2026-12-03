@@ -13,9 +13,11 @@ from pathlib import Path
 
 R = Path("/workspace/results")
 METHODS = [("full", "Full history"), ("sw512", "Sliding window"), ("om512", "Observation masking"),
-           ("reflexion512", "Reflexion"), ("retry_nomem", "No-memory retry"), ("ctm512", "CTM (rule ledger)"),
+           ("reflexion512", "Reflexion"), ("retry_nomem", "No-memory retry"), ("retry_sw512", "Budget-matched retry"), ("ctm512", "CTM (rule ledger)"),
            ("ctm512_cem5", "CTM-CEM v0.5"), ("ctm_then_retry", "CTM attempt 1, then retry"),
-           ("ctm512_guard", "CTM + stall guard")]
+           ("ctm512_guard", "CTM + stall guard"), ("ctm512_maskcause", "CTM, causes masked"),
+           ("sw512_cause", "Sliding window + inlined causes"),  # 11/04: C020 / C025 runs
+           ("swcause_then_retry", "Window + causes attempt 1, then retry")]  # 11/04: C034
 SPLITS = [("mt140", "seen"), ("mt_ood", "unseen")]
 
 

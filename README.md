@@ -1,27 +1,12 @@
-# Does Memory Help LLM Agents That Retry?
+# Budgeted Causal-Trace Memory for LLM Agents with Retries: Causal Recall and Reflective Stalling
 
-Code, run commands and result summaries for the paper **"Does Memory Help LLM Agents That Retry? Budgeted Causal
-Memory, Causal Recall and Reflective Stalling"** (Jiapei Wang, China Telecom Research Institute;
-wangjp5@chinatelecom.cn). The per-episode trajectories of every run are released separately as
-**ctm-trajectories.zip** (Zenodo, DOI: _to be added at release_).
+This package contains code, job lists and results for the experiments reported by Jiapei Wang
+(China Telecom Co., Ltd., Shanghai Research Institute). The companion archive, **ctm-trajectories.zip**, contains the
+per-episode trajectories and Causal Recall probe records. Both archives accompany the [v1.0.0 release](https://github.com/wangzz1994/causal-trace-memory/releases/tag/v1.0.0).
 
 ## Abstract
 
-LLM agents in resettable settings (simulators, re-run test suites, deterministic web forms) can retry a failed task;
-a memory carried across attempts should let them learn from the failure. We test this under a fixed
-context budget against a no-memory retry. On a three-attempt version of ALFWorld
-(274 games) with Qwen2.5-7B-Instruct, the retry is a strong control: memories that keep raw trajectories are
-significantly worse than it — the sliding window by 7.7 percentage points, observation masking and full history by
-more — and so is Reflexion (game-clustered permutation tests, up to six decoding runs).
-Causal Recall, an offline-replay probe protocol, shows that these memories lose most of the cross-attempt causal
-information. A budgeted ledger of sightings, verified absences, failures with causes and attempt outcomes, Causal-Trace
-Memory (CTM), keeps nearly all of it and is never significantly worse than the retry, but not significantly better
-either; a control shows that its gain comes from the first attempt, and that carrying the ledger into later attempts
-adds nothing over a fresh retry. Later attempts are marked by reflective stalling: shown its earlier failure, the agent
-reasons about it or repeats a command, and stalled attempts almost never succeed. An exploratory stall guard, conceived
-post hoc, raises success by 2.6 points over CTM, mainly on seen games, but is not separable from a
-CTM-then-retry control. An LLM extractor
-filling the ledger from raw observations matches the rule-based ledger; a weaker GLM-4-9B agent benefits more from Reflexion than from any ledger.
+LLM agents in resettable settings (simulators, re-run test suites, web forms) can retry a failed task and carry observations forward in memory. We compare such memories, most rendered in at most 512 tokens, with a retry that enters each attempt with an empty memory. On three-attempt ALFWorld (274 games) with Qwen2.5-7B-Instruct, memories that keep raw trajectories are significantly worse than the retry: the sliding window by 7.7 percentage points, observation masking and unbudgeted full history by more (game-clustered permutation tests, up to six runs). The sliding window is below a retry held to the same budget. Causal Recall, an offline-replay probe protocol, shows that the budgeted baselines lose many object sightings later attempts use. Causal-Trace Memory (CTM), a budgeted ledger of sightings, searched locations, failures with causes and attempt outcomes, keeps nearly all of them and is not significantly worse than either retry, but not reliably better (1.7–2.1 points ahead). Using the ledger only in the first attempt, then retrying afresh, gains 2.7–3.1 points, mainly on seen games, and keeping it later adds nothing measurable. Failure causes explain much of this gain: on unseen games, in a test fixed before the runs, a sliding window with causes appended to failed commands gains 11.7 points and is not distinguished from CTM. Masking the causes costs CTM 4.0 points, missing the pre-set criterion (Holm-adjusted p = 0.0504). In later attempts the agent often stalls, reasoning about its failure or repeating a command, and stalled attempts succeed less often.
 
 ## Contents
 
@@ -80,7 +65,7 @@ Check each model card for the current license terms before use.
 
 ## Reproducing the paper
 
-**1. Runs.** `data/jobs_paper.txt` lists every run the paper uses (264), one per line, with the
+**1. Runs.** `data/jobs_paper.txt` lists every run the paper uses (296), one per line, with the
 exact command (`@OUT` = `results/<name>`). A runner drains the list on one GPU; start one runner per GPU slot with
 `--shared` to split a list between slots:
 
@@ -100,7 +85,7 @@ shipped `results/*.md` files are the versions the paper was written from.
 
 Measured GPU time on shared V100s (sum of the runs' wall-clock): main ALFWorld memories 156 h, CEM 92 h, ablations
 31 h, CTM-then-retry 10 h, stall guard 23 h (+ 17 h development), budget sweep 7 h (greedy; seeds add ~30 h), TextCraft
-81 h, Qwen2.5-3B 263 h, GLM-4-9B 104 h, Causal Recall replays ~20 h; about 800 GPU-hours in total. A single 7B ALFWorld
+81 h, Qwen2.5-3B 263 h, GLM-4-9B 104 h, Causal Recall replays ~20 h, budget-matched retry and cause ablations 44 h; about 845 GPU-hours in total. A single 7B ALFWorld
 run (140 games, 3 attempts) takes 1.5–2.5 h, a CEM run 5–12 h.
 
 **2. Tables and figures (CPU only, after the runs).** Run inside the container from `/workspace`:
@@ -109,7 +94,7 @@ run (140 games, 3 attempts) takes 1.5–2.5 h, a CEM run 5–12 h.
 |---|---|---|
 | Table 2 (success per method, runs, CI, env SR) | `python scripts/seeds_summary.py && python scripts/pooled_test.py` | `results/SEEDS_SUMMARY.md`; `results/PAPER_TABLES.md` § T1 |
 | Tables 3–4 (pooled clustered tests vs CTM / vs retry; Holm) | `python scripts/pooled_test.py` | `results/POOLED_SUMMARY.md`; `PAPER_TABLES.md` § T_ctm, T_retry |
-| Table 5 (ledger ablations, same three runs) | `python scripts/pooled_test.py` | `PAPER_TABLES.md` § T5 |
+| Table 5 (ledger and cause ablations, same three runs per split; unseen Holm family) | `python scripts/pooled_test.py` | `POOLED_SUMMARY.md`; `PAPER_TABLES.md` § T5 |
 | Table 6 (budget sweep) | runs `mt140_{ctm,sw}{256,1024}*` (summary lines in the runner's summary file); `python scripts/seeds_summary.py` | `results/SWEEP_SUMMARY.md`, `SEEDS_SUMMARY.md` |
 | Table 7 (Causal Recall, false recall) | runs `cr60_*`, `cr60neg_*` (`scripts/run_cr_probe.py`); `python scripts/cr60_summary.py` | `results/CR60_SUMMARY.md` |
 | Table 8 (reflective stalling) | `python scripts/stall_stats.py` | `results/STALL_STATS.md`; `PAPER_TABLES.md` § T8 |
@@ -119,31 +104,36 @@ run (140 games, 3 attempts) takes 1.5–2.5 h, a CEM run 5–12 h.
 | Tables A2–A3 (SR@k; within- vs cross-attempt) | `python scripts/attempt_stats.py` | `results/ATTEMPT_STATS.md` |
 | Table A4 (compute) | `python scripts/cost_stats.py` | `results/COST_STATS.md` |
 | Table A5 (stall thresholds) | `python scripts/stall_stats.py --sens` | `results/STALL_SENS.md` |
+| Tables A6–A11, A13 (render size, three scorings, seeds only, attempt decomposition, budget, first 12 steps) | `python scripts/sensitivity_stats.py` | `results/SENSITIVITY_SUMMARY.md`; `PAPER_TABLES.md` § T_A* |
+| Table A12 (failed-before probe) | runs `cr60fb_*` (`scripts/run_cr_probe.py --probe-type failed_before`); `python scripts/cr_fb_summary.py && python scripts/sensitivity_stats.py` | `results/CR60FB_SUMMARY.md`; `SENSITIVITY_SUMMARY.md` § T_A12 |
+| Table A14 (window with causes, then retry) | `python scripts/pooled_test.py` | `PAPER_TABLES.md` § T_A14 |
+| Section 7.3 and Appendix K: unseen cause family, pre-set test and exact enumeration | `python scripts/c034_summary.py; python scripts/sensitivity_stats.py` | `results/C034_SUMMARY.md`, `C034_ATTEMPTS.md`; `SENSITIVITY_SUMMARY.md` |
 | Appendix B–H (prompts, renders, per-type SR) | `python scripts/make_appendix.py` | `results/APPENDIX_AUTO.md` |
 | Section 7.1 desklamp diagnosis | `python scripts/desklamp_diag.py` | `results/DESKLAMP_DIAG.md` |
 | Section 7.2 in-episode summarisation baseline | `python scripts/sr1_compare.py` | `results/SR1_SUMMARY.md` |
 | Section 9 seen / unseen diagnosis | `python scripts/ood_retry_diag.py` (`DIAG_SPLIT=mt140` for seen) | `results/OOD_RETRY_DIAG.md`, `SEEN_RETRY_DIAG.md` |
-| Figures 1–4, 6 | `cd paper/figs && python fig1_budget.py` (and fig2_cr_distance, fig3_ablation, fig4_srk, fig6_stall) | `paper/figs/*.png`, `*.pdf` |
-| Figure 5 (method overview) | `cd paper/figs && python fig5_method.py` | `paper/figs/fig5_method.*` |
+| Neurocomputing Tables S6, S15 and the seen-only check in Section 5.2 | `python scripts/review_stats.py` | `results/REVIEW_STATS.md` (sections A and B) |
+| Figures 2–6 | `cd paper/figs && python fig4_srk.py` (Figure 2), `fig3_ablation.py` (3), `fig1_budget.py` (4), `fig2_cr_distance.py` (5), `fig6_stall.py` (6) | `paper/figs/*.png`, `*.pdf` |
+| Figure 1 (method overview) | `cd paper/figs && python fig5_method.py` | `paper/figs/fig5_method.*` |
 
-`scripts/pooled_test.py` also refreshes `ATTEMPT_STATS`, `COST_STATS`, `SR1_SUMMARY`, `B5_DEV_MCNEMAR` and
+Unqualified table numbers above refer to the extended analysis. In the Neurocomputing article, Figures 1 and 2 are produced by the method-overview and attempt-decomposition scripts. The script files keep their earlier numbers; the mapping to the paper's figures is the one above. `scripts/pooled_test.py` also refreshes `ATTEMPT_STATS`, `COST_STATS`, `SR1_SUMMARY`, `B5_DEV_MCNEMAR` and
 `PAPER_TABLES.md`. The statistics are described in Section 6.5 of the paper: game-clustered sign-flip permutation test
-(10,000 flips, seed 0), GEE (exchangeable) and CMH as sensitivity checks, Holm within the pre-specified families.
+(10,000 flips, seed 0), GEE (exchangeable) and CMH as sensitivity checks, Holm within the pre-specified families. The criteria of protocol 10 are judged on that test (10,000 flips, seed 0); the exact enumeration is a sensitivity check made afterwards.
 
-**3. Tests (CPU).** `python scripts/test_ctm.py`, `test_mt.py`, `test_textcraft.py` etc. run the memories and the
+**3. Tests (CPU).** `python scripts/test_ctm.py`, `test_mt.py`, `test_textcraft.py`, `test_v6_c020_c025.py`, `test_c034.py` etc. run the memories and the
 multi-attempt loop with a scripted fake LLM; they need the ALFWorld / TextCraft data and the Qwen tokenizer.
 
 ## Protocols (Appendix J)
 
 The runs of Appendix J were fixed in protocols committed to the original (private) project repository before the runs
-started. This repository starts with a fresh history; the protocol texts are in `docs/protocols/` (verbatim, with an
+started. The source snapshot omits Git metadata. The protocol texts are in `docs/protocols/` (verbatim; 01–06 with an
 English rendering), and the original commit hashes and UTC commit times cited in the paper are listed in
 `docs/protocols/PROVENANCE.md`.
 
 ## Citation
 
-See `CITATION.cff`. Paper: J. Wang, "Does Memory Help LLM Agents That Retry? Budgeted Causal Memory, Causal Recall and
-Reflective Stalling" (under review). Trajectories: ctm-trajectories.zip, Zenodo DOI _to be added_.
+See `CITATION.cff` for software citation metadata. The companion paper is J. Wang,
+“Budgeted Causal-Trace Memory for LLM Agents with Retries: Causal Recall and Reflective Stalling.” Cite the dataset by its record DOI after deposit.
 
 ## License
 

@@ -139,6 +139,7 @@ class _Ledger:
         self.outcomes: List[str] = []
         self.render_unsearched = False  # --render-unsearched (10/28, dev-only): see text()
         self.searched_ever: set = set()  # locations whose contents were listed in any attempt
+        self.mask_cause = False  # --mask-cause (11/03, C025): every failure cause is rendered as 'cause unknown'
 
     def _object_locations(self) -> Dict[str, str]:
         locs = {e: w for e, (w, _) in self.initial.items()}
@@ -190,7 +191,8 @@ class _Ledger:
             else:
                 self.fail_count[text] = self.fail_count.get(text, 0) + 1
                 self.fail_count.move_to_end(text)
-                self.fail_cause[text] = failure_cause(text, self.at, self.holding, self._object_locations(), self.room)
+                self.fail_cause[text] = "cause unknown" if getattr(self, "mask_cause", False) else \
+                    failure_cause(text, self.at, self.holding, self._object_locations(), self.room)
                 self._pending_fail = text
 
         # Sightings and searched-without-target from content listings.
@@ -357,12 +359,14 @@ class CTMLite(BaseMemory):
     ledger_drop: tuple = ()  # ablation: subset of {"sightings", "searched", "failures", "outcomes"}
     fit_version: int = 1     # 2 = knowledge-first trimming (--ledger-fit v2)
     render_unsearched: bool = False  # --render-unsearched (rule ledger only)
+    mask_cause: bool = False  # --mask-cause (C025 ablation)
 
     def reset(self, task: str) -> None:
         super().reset(task)
         self.ledger = _Ledger(task)
         self.ledger.drop = tuple(self.ledger_drop)
         self.ledger.render_unsearched = self.render_unsearched
+        self.ledger.mask_cause = self.mask_cause
         self.last_ledger_tokens = 0
         self.fail_trial: Dict[str, int] = {}
 

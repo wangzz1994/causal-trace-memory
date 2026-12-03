@@ -45,8 +45,17 @@ PAIRS = [("ctm512_cem4", "sw512"), ("ctm512", "sw512"), ("ctm512_cem4", "ctm512"
          # 10/29: Qwen2.5-3B as agent (and CEM extractor)
          ("q3b_ctm512", "q3b_sw512"), ("q3b_ctm512", "q3b_full"), ("q3b_ctm512", "q3b_retry_nomem"),
          ("q3b_ctm512", "q3b_reflexion512"), ("q3b_ctm512_cem4", "q3b_sw512"), ("q3b_ctm512_cem4", "q3b_ctm512"),
-         # budget sweep seeds s1-s2 (pairs only the runs both sides have)
-         ("ctm256", "sw256"), ("ctm1024", "sw1024"), ("ctm256", "ctm512"), ("ctm1024", "ctm512")]
+         # 11/03 B4 / C014: budget sweep seeds s1-s2 (pairs only the runs both sides have)
+         ("ctm256", "sw256"), ("ctm1024", "sw1024"), ("ctm256", "ctm512"), ("ctm1024", "ctm512"),
+         # 11/03 C020 (docs/protocols/07): retry with a B = 512 sliding window in every attempt
+         ("ctm512", "retry_sw512"), ("sw512", "retry_sw512"), ("retry_sw512", "retry_nomem"),
+         ("ctm_then_retry", "retry_sw512"),
+         # 11/03 C025 (protocols/08; seen) and 11/04 C034 (protocols/10; unseen + pooled): cause ablation
+         ("ctm512_maskcause", "ctm512"), ("sw512_cause", "sw512"), ("ctm512", "sw512_cause"),
+         ("ctm512_maskcause", "sw512"), ("sw512_cause", "retry_nomem"),
+         # 11/04 C034: window-with-cause attempt 1, then no-memory retries
+         ("swcause_then_retry", "retry_nomem"), ("swcause_then_retry", "retry_sw512"),
+         ("swcause_then_retry", "ctm_then_retry"), ("sw512_cause", "swcause_then_retry")]
 SPLITS = {"ID": ["mt140"], "OOD": ["mt_ood"], "ID+OOD": ["mt140", "mt_ood"]}
 # TextCraft (10/28): ctm with ledger trimming v2 against the baselines, over every seed finished for both
 TC_PAIRS = [("ctm512_v2_guard", "ctm512_v2"), ("ctm512_v2_guard", "retry_nomem"),  # 11/02 B6
@@ -62,6 +71,12 @@ ABL_SPLITS = {"ID": ["mt140"]}
 # 10/30: pre-specified primary hypothesis family (seen+unseen pooled), Holm-corrected; the same three comparisons
 # within each split form secondary families (also Holm-corrected); every other comparison is exploratory
 FAMILY = [("ctm512", "retry_nomem"), ("ctm512", "sw512"), ("sw512", "retry_nomem")]
+# 11/03 C020 (docs/protocols/07): the four budget-matched-retry comparisons on ID+OOD form their own Holm family
+# 11/04 C034 (docs/protocols/10): unseen (OOD) Holm family, fixed before the unseen runs
+FAMILY_C034 = [("sw512_cause", "sw512"), ("ctm512_maskcause", "ctm512"), ("ctm512", "sw512_cause"),
+               ("sw512_cause", "retry_nomem")]
+FAMILY_C020 = [("ctm512", "retry_sw512"), ("sw512", "retry_sw512"), ("retry_sw512", "retry_nomem"),
+               ("ctm_then_retry", "retry_sw512")]
 
 
 def holm(ps):
@@ -219,6 +234,18 @@ def main():
             continue
         for (a, b), (p, pp, gp), h, hc in zip(FAMILY, ps, holm([x[1] for x in ps]), holm([x[0] for x in ps])):
             lines.append(f"| {a} vs {b} | {label} | {fam} | {pp:.4f} | {h:.4f} | {gp:.4f} | {p:.4f} | {hc:.4f} |")
+    ps = [raw.get((a, b, "ID+OOD")) for a, b in FAMILY_C020]
+    if None not in ps:
+        lines += ["", "## Holm-adjusted p (C020 family, docs/protocols/07)", "",
+                  "| A vs B | split | p (perm) | p (Holm) | p (GEE) | p (CMH) |", "|---|---|---|---|---|---|"]
+        for (a, b), (p, pp, gp), h in zip(FAMILY_C020, ps, holm([x[1] for x in ps])):
+            lines.append(f"| {a} vs {b} | ID+OOD | {pp:.4f} | {h:.4f} | {gp:.4f} | {p:.4f} |")
+    ps = [raw.get((a, b, "OOD")) for a, b in FAMILY_C034]
+    if None not in ps:
+        lines += ["", "## Holm-adjusted p (C034 unseen family, docs/protocols/10)", "",
+                  "| A vs B | split | p (perm) | p (Holm) | p (GEE) | p (CMH) |", "|---|---|---|---|---|---|"]
+        for (a, b), (p, pp, gp), h in zip(FAMILY_C034, ps, holm([x[1] for x in ps])):
+            lines.append(f"| {a} vs {b} | OOD | {pp:.4f} | {h:.4f} | {gp:.4f} | {p:.4f} |")
     # env-reported vs strict SR of every ALFWorld run used above (strict = env win AND the completing action; e.g.
     # look_at_obj_in_light requires 'use desklamp' while holding the object)
     lines += ["", "## Env-reported vs strict SR (ALFWorld runs used above)", "",
